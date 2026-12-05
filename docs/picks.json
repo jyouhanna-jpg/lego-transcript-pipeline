@@ -1,489 +1,1877 @@
 {
-  "generated_at": "2026-12-05T15:07:39.309502+00:00",
+  "generated_at": "2026-12-05T15:33:04.485638+00:00",
   "videos_checked": 96,
-  "transcripts_fetched": 0,
-  "opinions": [],
-  "failures": [
+  "transcripts_fetched": 53,
+  "screened_in": 53,
+  "opinions": [
     {
-      "video_id": "eQweP4NUytQ",
-      "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] eQweP4NUytQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] eQweP4NUytQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] eQweP4NUytQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "creator": "Brick Investing",
+      "video_id": "eT-XaV4NJ1U",
+      "video_title": "This Lego Set Just Retired And In Stock - Is It Worth Paying Retail",
+      "video_url": "https://www.youtube.com/watch?v=eT-XaV4NJ1U",
+      "published_at": "2026-12-04T22:00:14+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "5000",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10337",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "8214",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "8169",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76923",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2299",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2199",
+          "stance": "neutral"
+        }
+      ]
     },
+    {
+      "creator": "Brick Investing",
+      "video_id": "tdUgSSQ66Ro",
+      "video_title": "Lego Cyber Week Deals At This Store & These Sets Are Back In Stock",
+      "video_url": "https://www.youtube.com/watch?v=tdUgSSQ66Ro",
+      "published_at": "2026-12-03T03:15:20+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "75337",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2838",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75019",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "7675",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "4482",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76329",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75414",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Valente Productions",
+      "video_id": "-w6dMEIvXH4",
+      "video_title": "LEAKED CHRISTMAS GWP! | Mini Poinsettia GWP Value! | Collecting and Investing News December 2026",
+      "video_url": "https://www.youtube.com/watch?v=-w6dMEIvXH4",
+      "published_at": "2026-12-02T18:00:29+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "40904",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40903",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Investing",
+      "video_id": "I90AxH-W9nc",
+      "video_title": "Lego Sales Post Black Friday & Cyber Monday - The Best Deals We Got",
+      "video_url": "https://www.youtube.com/watch?v=I90AxH-W9nc",
+      "published_at": "2026-12-02T03:15:26+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "10338",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21330",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75415",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75408",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75458",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21351",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75429",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "8705",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "9395",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "7450",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "8597",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "DG Bricks",
+      "video_id": "eQweP4NUytQ",
+      "video_title": "15 LEGO Investing Deals on Retiring Sets for December 2026: Which Are We Buying? | BRICKTALK Ep. 43",
+      "video_url": "https://www.youtube.com/watch?v=eQweP4NUytQ",
+      "published_at": "2026-12-01T17:11:45+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "2638",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76315",
+          "stance": "against"
+        },
+        {
+          "set_number": "75194",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "7128",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Valente Productions",
+      "video_id": "X7mMcGEagPU",
+      "video_title": "LEGO SOLD OUT MONDAY! | GONE FOREVER?! | Collecting, Investing & November News Update!",
+      "video_url": "https://www.youtube.com/watch?v=X7mMcGEagPU",
+      "published_at": "2026-11-30T18:35:45+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "10326",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76437",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21333",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10335",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21353",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Investing",
+      "video_id": "Hh-89Mm0k-s",
+      "video_title": "Lego Cyber Monday Deals Are Here - Do Not Miss Out On The Sales",
+      "video_url": "https://www.youtube.com/watch?v=Hh-89Mm0k-s",
+      "published_at": "2026-11-28T19:00:13+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "4799",
+          "stance": "recommends"
+        },
+        {
+          "set_number": "10338",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "6299",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Investing",
+      "video_id": "XrCkyx3Q5e8",
+      "video_title": "Lego Black Friday Is HERE - Score The Deals While You Can",
+      "video_url": "https://www.youtube.com/watch?v=XrCkyx3Q5e8",
+      "published_at": "2026-11-27T21:00:22+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "10338",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "43307",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76969",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "4199",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3499",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "4499",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Valente Productions",
+      "video_id": "ZgzdAuwKhBU",
+      "video_title": "LEAKED MINI POINSETTIA GWP! | Best GWP of the Year?! | Collecting and Investing News November 2026",
+      "video_url": "https://www.youtube.com/watch?v=ZgzdAuwKhBU",
+      "published_at": "2026-11-27T18:00:08+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "40903",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Valente Productions",
+      "video_id": "zHMtoiAzqSc",
+      "video_title": "LEGO BLACK FRIDAY PREDICTIONS | Retiring Sets! | Big Discounts?! | Collecting and Investing 2026",
+      "video_url": "https://www.youtube.com/watch?v=zHMtoiAzqSc",
+      "published_at": "2026-11-24T18:00:04+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "75192",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40752",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10326",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40819",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21348",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Investing",
+      "video_id": "3itF2pZIrUs",
+      "video_title": "Lego Walmart Black Friday Deals Just Dropped - Best Sale This Year?",
+      "video_url": "https://www.youtube.com/watch?v=3itF2pZIrUs",
+      "published_at": "2026-11-24T03:15:13+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "3748",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "6234",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "6582",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "5485",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "42173",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75433",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "7528",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "4949",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Valente Productions",
+      "video_id": "MMCTea41JoA",
+      "video_title": "LEGO MARKET SUNDAY! | Christmas GWPs & Sets! | Collecting, Investing November 2026 News Update",
+      "video_url": "https://www.youtube.com/watch?v=MMCTea41JoA",
+      "published_at": "2026-11-22T18:00:03+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "40776",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40778",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40499",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40746",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40701",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Investing",
+      "video_id": "iAGKw9hip9M",
+      "video_title": "Lego Sets Keep Getting Added At This Store - Are The Sales Worth It",
+      "video_url": "https://www.youtube.com/watch?v=iAGKw9hip9M",
+      "published_at": "2026-11-20T21:00:27+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "10361",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75646",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2894",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2148",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "71860",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2277",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "4886",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "12302",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "6999",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "mheaHd39ADo",
+      "video_title": "New Data for LEGO Insiders Week & Target/Amazon/Walmart/etc. Deals! | Awesome GWPs & Double Points!!",
+      "video_url": "https://www.youtube.com/watch?v=mheaHd39ADo",
+      "published_at": "2026-11-20T03:02:43+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "75428",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Valente Productions",
+      "video_id": "-L2A_pNv_Eg",
+      "video_title": "LEAKED INSIDERS WEEKEND SALE 2026! | Good or Bad?! | Collecting and Investing News November 2026",
+      "video_url": "https://www.youtube.com/watch?v=-L2A_pNv_Eg",
+      "published_at": "2026-11-19T18:01:14+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "21353",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21351",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75367",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40914",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40918",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Valente Productions",
+      "video_id": "vpArM51qxHE",
+      "video_title": "INSIDERS WEEKEND GWP REVEAL! | 4X Insider Points Sale! | Collecting and Investing News November 2026",
+      "video_url": "https://www.youtube.com/watch?v=vpArM51qxHE",
+      "published_at": "2026-11-16T17:51:03+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "40918",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Domain",
+      "video_id": "cWDEeCBAddE",
+      "video_title": "Ranking All Retiring Walmart Exclusive Sets for LEGO Investing",
+      "video_url": "https://www.youtube.com/watch?v=cWDEeCBAddE",
+      "published_at": "2026-11-15T15:00:35+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "75339",
+          "stance": "against"
+        },
+        {
+          "set_number": "76925",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "9740",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "5639",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "31156",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76329",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75415",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10548",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "60457",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "43278",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75406",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76974",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "43033",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "60495",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Valente Productions",
+      "video_id": "GritRX3elrE",
+      "video_title": "LEGO SOLD OUT SATURDAY! | TOO LATE TO GRAB?! | Collecting, Investing & November News Update!",
+      "video_url": "https://www.youtube.com/watch?v=GritRX3elrE",
+      "published_at": "2026-11-14T18:00:05+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "76294",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21360",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76340",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2122",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2120",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "60471",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Valente Productions",
+      "video_id": "BG8vqonEg_4",
+      "video_title": "MY LEGO BLACK FRIDAY PREDICTIONS | Big Discounts?! | Collecting and Investing 2026",
+      "video_url": "https://www.youtube.com/watch?v=BG8vqonEg_4",
+      "published_at": "2026-11-11T18:03:50+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "75415",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21351",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40803",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2499",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75413",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76329",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Domain",
+      "video_id": "sKb5LYBwReA",
+      "video_title": "Ranking All Retiring Target Exclusive LEGO Sets for Investing",
+      "video_url": "https://www.youtube.com/watch?v=sKb5LYBwReA",
+      "published_at": "2026-11-07T15:00:12+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "75428",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "43277",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "31171",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "7529",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76317",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10340",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "43032",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21360",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "72045",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21355",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "31378",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75430",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "31172",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Domain",
+      "video_id": "dS_yojjfQKk",
+      "video_title": "These LEGO Sets WILL Underperform for Investing",
+      "video_url": "https://www.youtube.com/watch?v=dS_yojjfQKk",
+      "published_at": "2026-10-30T14:00:20+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "77248",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "42154",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75382",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "42671",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10351",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40814",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21333",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "42674",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "60466",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21282",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Domain",
+      "video_id": "Vizpp4oLhj8",
+      "video_title": "The Year of Marvel for LEGO Investing",
+      "video_url": "https://www.youtube.com/watch?v=Vizpp4oLhj8",
+      "published_at": "2026-10-20T14:00:01+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "76294",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76326",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76327",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76321",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76313",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76308",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76329",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "11207",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76317",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76307",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76309",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76325",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "9099",
+          "stance": "recommends"
+        },
+        {
+          "set_number": "76323",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76322",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76315",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3079",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76316",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76320",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76340",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "11200",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "11198",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "XrLO-FuodPU",
+      "video_title": "LEGO Insiders Week Deals Info | Awesome GWPs & Double Points | Great Set In Stock!!",
+      "video_url": "https://www.youtube.com/watch?v=XrLO-FuodPU",
+      "published_at": "2026-10-11T01:04:54+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "2316",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3601",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3943",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2916",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3792",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3359",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "Gu9BMw8GlDo",
+      "video_title": "Huge LEGO DEALS Soon! 30%+ Off, Free Gifts, Double Points! Investing Guide.",
+      "video_url": "https://www.youtube.com/watch?v=Gu9BMw8GlDo",
+      "published_at": "2026-10-04T12:40:40+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "3943",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75414",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21360",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3601",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3500",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "5ic-9_gztd4",
+      "video_title": "Great 2026 Retiring LEGO Sets For Investment - New Data & Analysis!!! Star Wars, HP, Marvel",
+      "video_url": "https://www.youtube.com/watch?v=5ic-9_gztd4",
+      "published_at": "2026-08-31T13:00:03+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "2133",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2316",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10341",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3942",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75415",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "F966XnWJfD8",
+      "video_title": "LEGO Sets Almost Gone! - July Retirements LEGO Investing Analysis (under $100)",
+      "video_url": "https://www.youtube.com/watch?v=F966XnWJfD8",
+      "published_at": "2026-07-06T15:47:06+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "2500",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2425",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3936",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3100",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "2vS1qewwjuw",
+      "video_title": "Top 25 July 2026 Retiring LEGO Sets for Investing! (over $100)",
+      "video_url": "https://www.youtube.com/watch?v=2vS1qewwjuw",
+      "published_at": "2026-07-02T11:00:07+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "2500",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "4805",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "5400",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "5673",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2400",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "6001",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2100",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2387",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2651",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "u5R_kAQSZxY",
+      "video_title": "Top INVESTMENT LEGO SETS RETIRING this JULY - great data to MAXIMIZE returns!",
+      "video_url": "https://www.youtube.com/watch?v=u5R_kAQSZxY",
+      "published_at": "2026-06-21T14:00:37+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "2863",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Domain",
+      "video_id": "wyvVLCCJvxQ",
+      "video_title": "LEGO Deal Season Starts NOW!",
+      "video_url": "https://www.youtube.com/watch?v=wyvVLCCJvxQ",
+      "published_at": "2026-06-21T00:57:53+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "42130",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10280",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "72036",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76452",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40902",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "31173",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21347",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "77255",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Investabrick",
+      "video_id": "KNaiHrFgplU",
+      "video_title": "Top 5 LEGO Icons Sets Retiring in 2026 (Buy Before They're Gone!)",
+      "video_url": "https://www.youtube.com/watch?v=KNaiHrFgplU",
+      "published_at": "2026-05-29T17:00:06+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "10341",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10351",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10326",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10307",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Bucks",
+      "video_id": "npXdu-hHfGs",
+      "video_title": "I Made 300%+ From This LEGO Investment",
+      "video_url": "https://www.youtube.com/watch?v=npXdu-hHfGs",
+      "published_at": "2026-05-18T19:54:11+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "31126",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76991",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10996",
+          "stance": "recommends"
+        },
+        {
+          "set_number": "6819",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "31144",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21329",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21336",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "7467",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21340",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2600",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "tlM5XAKw2Ww",
+      "video_title": "AVOID These LEGO Sets In 2026 For Investing (But Not All!) | The latest NEWS and DATA",
+      "video_url": "https://www.youtube.com/watch?v=tlM5XAKw2Ww",
+      "published_at": "2026-05-18T14:01:24+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "2500",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "6243",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "fR0dj2JzPBw",
+      "video_title": "Top 2026 Retiring LEGO Sets For Investment - New Data & Analysis!!! | July Retirements - SW, HP, etc",
+      "video_url": "https://www.youtube.com/watch?v=fR0dj2JzPBw",
+      "published_at": "2026-05-04T14:01:05+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "3942",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75129",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2953",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21352",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2387",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Domain",
+      "video_id": "D9AIQ2DL914",
+      "video_title": "Ranking EVERY July Retiring LEGO Star Wars Set for Investing!",
+      "video_url": "https://www.youtube.com/watch?v=D9AIQ2DL914",
+      "published_at": "2026-04-28T22:04:09+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "75405",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75404",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75373",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75391",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75345",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75347",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75325",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75356",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75388",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75349",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75337",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75401",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75333",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "l-ZaA5fLz2U",
+      "video_title": "My LEGO Investments Are Paying Off! - 50 to over 100% ROI On LEGO Castle, Star Wars, HP, City & More",
+      "video_url": "https://www.youtube.com/watch?v=l-ZaA5fLz2U",
+      "published_at": "2026-04-20T14:01:12+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "10312",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21281",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "6389",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76391",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75330",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76960",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2750",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Domain",
+      "video_id": "RpwgS6sbFpQ",
+      "video_title": "Stop Sleeping! 5 Top Retiring July 2026 LEGO Investments",
+      "video_url": "https://www.youtube.com/watch?v=RpwgS6sbFpQ",
+      "published_at": "2026-04-17T14:01:00+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "31208",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76328",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "31149",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21352",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "42158",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "DG Bricks",
+      "video_id": "5XyC6nNDSyg",
+      "video_title": "10 LEGO Investing Picks Retiring July 2026: Underrated Investments or Trash? | BRICKTALK Episode 40",
+      "video_url": "https://www.youtube.com/watch?v=5XyC6nNDSyg",
+      "published_at": "2026-04-01T14:00:11+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "71426",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76191",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75349",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "43247",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2387",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76448",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "Kkq3oJkHVgg",
+      "video_title": "BAD LEGO Investments - I'm (mostly!) Avoiding These For 2026 [Star Wars, Marvel, Harry Potter, etc.]",
+      "video_url": "https://www.youtube.com/watch?v=Kkq3oJkHVgg",
+      "published_at": "2026-04-01T00:57:52+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "10331",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75192",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Domain",
+      "video_id": "0flllqrUimA",
+      "video_title": "My 2025 LEGO Investing Business Update",
+      "video_url": "https://www.youtube.com/watch?v=0flllqrUimA",
+      "published_at": "2026-03-25T14:00:02+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "40794",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75578",
+          "stance": "against"
+        },
+        {
+          "set_number": "21281",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "KDX Bricks Analytics",
+      "video_id": "WvjdgKNZikc",
+      "video_title": "Great 2026 Retiring LEGO Sets For Investment - New Data & Analysis!!!",
+      "video_url": "https://www.youtube.com/watch?v=WvjdgKNZikc",
+      "published_at": "2026-03-22T21:19:05+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "2503",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "60440",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3601",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3244",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2916",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2173",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2387",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Investabrick",
+      "video_id": "HfuMiLBiKIk",
+      "video_title": "10 Vintage LEGO Sets That Exploded in Value (LEGO Investing Guide)",
+      "video_url": "https://www.youtube.com/watch?v=HfuMiLBiKIk",
+      "published_at": "2026-03-05T18:00:06+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "10182",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Domain",
+      "video_id": "GS7MSi6g4jQ",
+      "video_title": "10 WORST LEGO Investments I Sold in 2025!",
+      "video_url": "https://www.youtube.com/watch?v=GS7MSi6g4jQ",
+      "published_at": "2026-02-24T15:00:35+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "75979",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75330",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75342",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "60378",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75577",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10497",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "71803",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75334",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40622",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76403",
+          "stance": "against"
+        }
+      ]
+    },
+    {
+      "creator": "Investabrick",
+      "video_id": "97I0J1YyGGs",
+      "video_title": "Best LEGO Investments 2025: Retired Sets Already Up 40–66%",
+      "video_url": "https://www.youtube.com/watch?v=97I0J1YyGGs",
+      "published_at": "2026-02-08T16:52:02+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "12325",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "12305",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "71436",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21344",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76261",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75304",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75978",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76391",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "43242",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "43222",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76178",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75355",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21335",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76423",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75357",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75354",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Domain",
+      "video_id": "poPWW8QcIaA",
+      "video_title": "Top 10 BEST LEGO Investments I Sold in 2025!",
+      "video_url": "https://www.youtube.com/watch?v=poPWW8QcIaA",
+      "published_at": "2026-01-28T17:30:31+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "60425",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "71817",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10996",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "60405",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "42633",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40651",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2246",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75368",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "42162",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2863",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40654",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2941",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40794",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "DG Bricks",
+      "video_id": "rACSWsR58RA",
+      "video_title": "2025 LEGO Investments with Huge Potential",
+      "video_url": "https://www.youtube.com/watch?v=rACSWsR58RA",
+      "published_at": "2026-01-12T17:14:49+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "2159",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "77052",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "17555",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "6350",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "60453",
+          "stance": "neutral"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "skipped": [
     {
       "video_id": "zXIp8mNCMhQ",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] zXIp8mNCMhQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] zXIp8mNCMhQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] zXIp8mNCMhQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "o7cP0-kXRoA",
-      "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] o7cP0-kXRoA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] o7cP0-kXRoA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] o7cP0-kXRoA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (podcast/live/vlog/unboxing)"
     },
     {
       "video_id": "NeyHYqalOjU",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] NeyHYqalOjU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] NeyHYqalOjU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] NeyHYqalOjU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (podcast/live/vlog/unboxing)"
     },
     {
       "video_id": "C9l23M2CNkE",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] C9l23M2CNkE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] C9l23M2CNkE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] C9l23M2CNkE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "5XyC6nNDSyg",
-      "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 5XyC6nNDSyg: Sign in to confirm you're human. This helps protect our community from bots. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 5XyC6nNDSyg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 5XyC6nNDSyg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: metadata already decisive"
     },
     {
       "video_id": "o3H1qkbEUrw",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] o3H1qkbEUrw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] o3H1qkbEUrw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] o3H1qkbEUrw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "a8Ttu_LsIDw",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] a8Ttu_LsIDw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] a8Ttu_LsIDw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] a8Ttu_LsIDw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (podcast/live/vlog/unboxing)"
     },
     {
       "video_id": "jVTIpuyIAes",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] jVTIpuyIAes: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] jVTIpuyIAes: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] jVTIpuyIAes: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (podcast/live/vlog/unboxing)"
     },
     {
       "video_id": "Bvc0PIuOt_A",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Bvc0PIuOt_A: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Bvc0PIuOt_A: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] Bvc0PIuOt_A: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (podcast/live/vlog/unboxing)"
     },
     {
       "video_id": "UqZMs9BIa4U",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] UqZMs9BIa4U: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] UqZMs9BIa4U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] UqZMs9BIa4U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (podcast/live/vlog/unboxing)"
     },
     {
       "video_id": "zKSYS4lhYHw",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] zKSYS4lhYHw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] zKSYS4lhYHw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] zKSYS4lhYHw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (podcast/live/vlog/unboxing)"
     },
     {
       "video_id": "vOBiIgyNDLE",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] vOBiIgyNDLE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] vOBiIgyNDLE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] vOBiIgyNDLE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "rACSWsR58RA",
-      "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] rACSWsR58RA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] rACSWsR58RA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] rACSWsR58RA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (podcast/live/vlog/unboxing)"
     },
     {
       "video_id": "4baJ_bvsHgs",
       "creator": "DG Bricks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 4baJ_bvsHgs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 4baJ_bvsHgs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 4baJ_bvsHgs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "mheaHd39ADo",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] mheaHd39ADo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] mheaHd39ADo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] mheaHd39ADo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "XrLO-FuodPU",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] XrLO-FuodPU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] XrLO-FuodPU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] XrLO-FuodPU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "Gu9BMw8GlDo",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Gu9BMw8GlDo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Gu9BMw8GlDo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] Gu9BMw8GlDo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "EiYjYhlCoUc",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] EiYjYhlCoUc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] EiYjYhlCoUc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] EiYjYhlCoUc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "5ic-9_gztd4",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 5ic-9_gztd4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 5ic-9_gztd4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 5ic-9_gztd4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "p3TyyD7i7bs",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] p3TyyD7i7bs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] p3TyyD7i7bs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] p3TyyD7i7bs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "33ONyy_NC34",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 33ONyy_NC34: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 33ONyy_NC34: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 33ONyy_NC34: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "F966XnWJfD8",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] F966XnWJfD8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] F966XnWJfD8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] F966XnWJfD8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "2vS1qewwjuw",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 2vS1qewwjuw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 2vS1qewwjuw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 2vS1qewwjuw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "u5R_kAQSZxY",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] u5R_kAQSZxY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] u5R_kAQSZxY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] u5R_kAQSZxY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "tlM5XAKw2Ww",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] tlM5XAKw2Ww: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] tlM5XAKw2Ww: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] tlM5XAKw2Ww: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "fR0dj2JzPBw",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] fR0dj2JzPBw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] fR0dj2JzPBw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] fR0dj2JzPBw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "l-ZaA5fLz2U",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] l-ZaA5fLz2U: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] l-ZaA5fLz2U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] l-ZaA5fLz2U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "Kkq3oJkHVgg",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Kkq3oJkHVgg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Kkq3oJkHVgg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] Kkq3oJkHVgg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "WvjdgKNZikc",
-      "creator": "KDX Bricks Analytics",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] WvjdgKNZikc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] WvjdgKNZikc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] WvjdgKNZikc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "cWDEeCBAddE",
-      "creator": "Brick Domain",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] cWDEeCBAddE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] cWDEeCBAddE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] cWDEeCBAddE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "sKb5LYBwReA",
-      "creator": "Brick Domain",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] sKb5LYBwReA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] sKb5LYBwReA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] sKb5LYBwReA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "dS_yojjfQKk",
-      "creator": "Brick Domain",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] dS_yojjfQKk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] dS_yojjfQKk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] dS_yojjfQKk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "Vizpp4oLhj8",
-      "creator": "Brick Domain",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Vizpp4oLhj8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Vizpp4oLhj8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] Vizpp4oLhj8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "wyvVLCCJvxQ",
-      "creator": "Brick Domain",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] wyvVLCCJvxQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] wyvVLCCJvxQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] wyvVLCCJvxQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "D9AIQ2DL914",
-      "creator": "Brick Domain",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] D9AIQ2DL914: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] D9AIQ2DL914: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] D9AIQ2DL914: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "RpwgS6sbFpQ",
-      "creator": "Brick Domain",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] RpwgS6sbFpQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] RpwgS6sbFpQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] RpwgS6sbFpQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "0flllqrUimA",
-      "creator": "Brick Domain",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 0flllqrUimA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 0flllqrUimA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 0flllqrUimA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "GS7MSi6g4jQ",
-      "creator": "Brick Domain",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] GS7MSi6g4jQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] GS7MSi6g4jQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] GS7MSi6g4jQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "poPWW8QcIaA",
-      "creator": "Brick Domain",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] poPWW8QcIaA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] poPWW8QcIaA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] poPWW8QcIaA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "eT-XaV4NJ1U",
-      "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] eT-XaV4NJ1U: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] eT-XaV4NJ1U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] eT-XaV4NJ1U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "PQZD7bInh3I",
       "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] PQZD7bInh3I: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] PQZD7bInh3I: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] PQZD7bInh3I: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "tdUgSSQ66Ro",
-      "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] tdUgSSQ66Ro: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] tdUgSSQ66Ro: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] tdUgSSQ66Ro: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "I90AxH-W9nc",
-      "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] I90AxH-W9nc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] I90AxH-W9nc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] I90AxH-W9nc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "y11ycxXDuYE",
       "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] y11ycxXDuYE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] y11ycxXDuYE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] y11ycxXDuYE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "VP5PF2gnVqk",
       "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] VP5PF2gnVqk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] VP5PF2gnVqk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] VP5PF2gnVqk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "Hh-89Mm0k-s",
-      "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Hh-89Mm0k-s: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Hh-89Mm0k-s: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] Hh-89Mm0k-s: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "XrCkyx3Q5e8",
-      "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] XrCkyx3Q5e8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] XrCkyx3Q5e8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] XrCkyx3Q5e8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "1Zu2oJkgZp4",
       "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 1Zu2oJkgZp4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 1Zu2oJkgZp4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 1Zu2oJkgZp4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "A7qr5j7p1vU",
       "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] A7qr5j7p1vU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] A7qr5j7p1vU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] A7qr5j7p1vU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "lr11Rr8R_vU",
       "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] lr11Rr8R_vU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] lr11Rr8R_vU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] lr11Rr8R_vU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "3itF2pZIrUs",
-      "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 3itF2pZIrUs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 3itF2pZIrUs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 3itF2pZIrUs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "lcUKIJbG80Y",
       "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] lcUKIJbG80Y: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] lcUKIJbG80Y: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] lcUKIJbG80Y: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "pYyqeNr45a0",
       "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] pYyqeNr45a0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] pYyqeNr45a0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] pYyqeNr45a0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "iAGKw9hip9M",
-      "creator": "Brick Investing",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] iAGKw9hip9M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] iAGKw9hip9M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] iAGKw9hip9M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "npXdu-hHfGs",
-      "creator": "Brick Bucks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] npXdu-hHfGs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] npXdu-hHfGs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] npXdu-hHfGs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "M1XWIyw6DRY",
       "creator": "Brick Bucks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] M1XWIyw6DRY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] M1XWIyw6DRY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] M1XWIyw6DRY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "cVH0CNpEyAs",
       "creator": "Brick Bucks",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] cVH0CNpEyAs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] cVH0CNpEyAs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] cVH0CNpEyAs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    {
+      "video_id": "gtJB0_V2iMU",
+      "creator": "Valente Productions",
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "ZN6uSfSGrZc",
       "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] ZN6uSfSGrZc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] ZN6uSfSGrZc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] ZN6uSfSGrZc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "FNgbzLRKeFc",
       "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] FNgbzLRKeFc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] FNgbzLRKeFc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] FNgbzLRKeFc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "-w6dMEIvXH4",
-      "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] -w6dMEIvXH4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] -w6dMEIvXH4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] -w6dMEIvXH4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "6LMYidCPY3E",
       "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 6LMYidCPY3E: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 6LMYidCPY3E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 6LMYidCPY3E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "jTJWlYeU6aM",
       "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] jTJWlYeU6aM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] jTJWlYeU6aM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] jTJWlYeU6aM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "X7mMcGEagPU",
-      "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] X7mMcGEagPU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] X7mMcGEagPU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] X7mMcGEagPU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "-HhL5_wuTng",
       "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] -HhL5_wuTng: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] -HhL5_wuTng: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] -HhL5_wuTng: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "ZgzdAuwKhBU",
-      "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] ZgzdAuwKhBU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] ZgzdAuwKhBU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] ZgzdAuwKhBU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "zHMtoiAzqSc",
-      "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] zHMtoiAzqSc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] zHMtoiAzqSc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] zHMtoiAzqSc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "MMCTea41JoA",
-      "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] MMCTea41JoA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] MMCTea41JoA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] MMCTea41JoA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "-L2A_pNv_Eg",
-      "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] -L2A_pNv_Eg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] -L2A_pNv_Eg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] -L2A_pNv_Eg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "vpArM51qxHE",
-      "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] vpArM51qxHE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] vpArM51qxHE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] vpArM51qxHE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "GritRX3elrE",
-      "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] GritRX3elrE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] GritRX3elrE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] GritRX3elrE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "BG8vqonEg_4",
-      "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] BG8vqonEg_4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] BG8vqonEg_4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] BG8vqonEg_4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "LLhH74QzQpk",
-      "creator": "Valente Productions",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] LLhH74QzQpk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] LLhH74QzQpk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] LLhH74QzQpk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "1G_p9PLEDlw",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 1G_p9PLEDlw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 1G_p9PLEDlw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 1G_p9PLEDlw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "48aZF7ob1NU",
-      "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 48aZF7ob1NU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 48aZF7ob1NU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 48aZF7ob1NU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: metadata already decisive"
     },
     {
       "video_id": "ngy4iLhGUs8",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] ngy4iLhGUs8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] ngy4iLhGUs8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] ngy4iLhGUs8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "tqDaRje3-aA",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] tqDaRje3-aA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] tqDaRje3-aA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] tqDaRje3-aA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "5CbxxZ_E948",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 5CbxxZ_E948: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 5CbxxZ_E948: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 5CbxxZ_E948: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "AzWLMao0pzo",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] AzWLMao0pzo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] AzWLMao0pzo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] AzWLMao0pzo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "O3YwMhb-n40",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] O3YwMhb-n40: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] O3YwMhb-n40: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] O3YwMhb-n40: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "6HnKJNJ0mj0",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 6HnKJNJ0mj0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 6HnKJNJ0mj0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 6HnKJNJ0mj0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "lRdQtIvASmw",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] lRdQtIvASmw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] lRdQtIvASmw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] lRdQtIvASmw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "sqOjrdOHHAk",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] sqOjrdOHHAk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] sqOjrdOHHAk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] sqOjrdOHHAk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "oePGJRtpSdA",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] oePGJRtpSdA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] oePGJRtpSdA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] oePGJRtpSdA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "pbvOi8Y71-M",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] pbvOi8Y71-M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] pbvOi8Y71-M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] pbvOi8Y71-M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "Ud82W84WGyc",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Ud82W84WGyc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Ud82W84WGyc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] Ud82W84WGyc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "cRE14hIRQ6c",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] cRE14hIRQ6c: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] cRE14hIRQ6c: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] cRE14hIRQ6c: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "1xDgLSP0ydY",
       "creator": "Lou's Bricks House",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 1xDgLSP0ydY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 1xDgLSP0ydY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 1xDgLSP0ydY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "KNaiHrFgplU",
-      "creator": "Investabrick",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] KNaiHrFgplU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] KNaiHrFgplU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] KNaiHrFgplU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "y8_TkNWQFo0",
       "creator": "Investabrick",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] y8_TkNWQFo0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] y8_TkNWQFo0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] y8_TkNWQFo0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "FMKizWQ-ChQ",
-      "creator": "Investabrick",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] FMKizWQ-ChQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] FMKizWQ-ChQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] FMKizWQ-ChQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "plch31eKCLg",
-      "creator": "Investabrick",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] plch31eKCLg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] plch31eKCLg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] plch31eKCLg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "S4jxSM5ejzA",
-      "creator": "Investabrick",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] S4jxSM5ejzA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] S4jxSM5ejzA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] S4jxSM5ejzA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "HfuMiLBiKIk",
-      "creator": "Investabrick",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] HfuMiLBiKIk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] HfuMiLBiKIk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] HfuMiLBiKIk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
       "video_id": "Ac9ZT9RoVC4",
       "creator": "Investabrick",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Ac9ZT9RoVC4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Ac9ZT9RoVC4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] Ac9ZT9RoVC4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
-    },
-    {
-      "video_id": "97I0J1YyGGs",
-      "creator": "Investabrick",
-      "reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 97I0J1YyGGs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 97I0J1YyGGs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] 97I0J1YyGGs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; invidious: https://yewtu.be: HTTP 200 but empty caption file | https://inv.nadeko.net: HTTPError: HTTP Error 403: Forbidden | https://invidious.privacyredirect.com: URLError: <urlopen error [Errno -5] No address associated with hostname> | https://iv.datura.network: URLError: <urlopen error [Errno -2] Name or service not known>"
+      "reason": "screened out: metadata already decisive"
     }
   ],
+  "supadata": {
+    "key_configured": true,
+    "cycle_reset": "2027-01-05",
+    "cycle_cap": 98,
+    "credits_used_this_cycle": 53,
+    "credits_fetched_this_run": 53,
+    "disabled_this_run": false
+  },
   "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides."
 }

@@ -1,654 +1,6 @@
 {
   "notes": "video_id -> {creator, checked_at, transcript_source, sets_found}. Videos already in here are skipped on later runs so each run only fetches captions for NEW videos.",
   "processed": {
-    "eQweP4NUytQ": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:00:32.386852+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] eQweP4NUytQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] eQweP4NUytQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "zXIp8mNCMhQ": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:00:37.551948+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] zXIp8mNCMhQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] zXIp8mNCMhQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "o7cP0-kXRoA": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:00:41.859604+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] o7cP0-kXRoA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] o7cP0-kXRoA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "NeyHYqalOjU": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:00:46.641280+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] NeyHYqalOjU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] NeyHYqalOjU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "C9l23M2CNkE": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:00:51.352756+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] C9l23M2CNkE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] C9l23M2CNkE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "5XyC6nNDSyg": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:00:56.096276+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 5XyC6nNDSyg: Sign in to confirm you're human. This helps protect our community from bots. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 5XyC6nNDSyg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "o3H1qkbEUrw": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:01:00.337664+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] o3H1qkbEUrw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] o3H1qkbEUrw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "a8Ttu_LsIDw": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:01:04.525474+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] a8Ttu_LsIDw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] a8Ttu_LsIDw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "jVTIpuyIAes": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:01:08.803774+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] jVTIpuyIAes: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] jVTIpuyIAes: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "Bvc0PIuOt_A": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:01:12.834394+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Bvc0PIuOt_A: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Bvc0PIuOt_A: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "UqZMs9BIa4U": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:01:17.007984+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] UqZMs9BIa4U: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] UqZMs9BIa4U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "zKSYS4lhYHw": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:01:21.169962+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] zKSYS4lhYHw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] zKSYS4lhYHw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "vOBiIgyNDLE": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:01:25.797559+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] vOBiIgyNDLE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] vOBiIgyNDLE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "rACSWsR58RA": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:01:29.960501+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] rACSWsR58RA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] rACSWsR58RA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "4baJ_bvsHgs": {
-      "creator": "DG Bricks",
-      "checked_at": "2026-12-05T15:01:34.585181+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 4baJ_bvsHgs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 4baJ_bvsHgs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "mheaHd39ADo": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:01:39.444932+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] mheaHd39ADo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] mheaHd39ADo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "XrLO-FuodPU": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:01:43.812786+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] XrLO-FuodPU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] XrLO-FuodPU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "Gu9BMw8GlDo": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:01:48.106019+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Gu9BMw8GlDo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Gu9BMw8GlDo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "EiYjYhlCoUc": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:01:52.638674+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] EiYjYhlCoUc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] EiYjYhlCoUc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "5ic-9_gztd4": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:01:57.093144+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 5ic-9_gztd4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 5ic-9_gztd4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "p3TyyD7i7bs": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:02:01.685743+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] p3TyyD7i7bs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] p3TyyD7i7bs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "33ONyy_NC34": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:02:06.137893+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 33ONyy_NC34: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 33ONyy_NC34: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "F966XnWJfD8": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:02:10.615773+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] F966XnWJfD8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] F966XnWJfD8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "2vS1qewwjuw": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:02:15.183973+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 2vS1qewwjuw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 2vS1qewwjuw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "u5R_kAQSZxY": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:02:19.711559+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] u5R_kAQSZxY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] u5R_kAQSZxY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "tlM5XAKw2Ww": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:02:24.453326+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] tlM5XAKw2Ww: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] tlM5XAKw2Ww: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "fR0dj2JzPBw": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:02:29.056402+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] fR0dj2JzPBw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] fR0dj2JzPBw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "l-ZaA5fLz2U": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:02:33.431813+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] l-ZaA5fLz2U: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] l-ZaA5fLz2U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "Kkq3oJkHVgg": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:02:37.944567+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Kkq3oJkHVgg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Kkq3oJkHVgg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "WvjdgKNZikc": {
-      "creator": "KDX Bricks Analytics",
-      "checked_at": "2026-12-05T15:02:42.515455+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] WvjdgKNZikc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] WvjdgKNZikc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "cWDEeCBAddE": {
-      "creator": "Brick Domain",
-      "checked_at": "2026-12-05T15:02:46.690822+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] cWDEeCBAddE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] cWDEeCBAddE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "sKb5LYBwReA": {
-      "creator": "Brick Domain",
-      "checked_at": "2026-12-05T15:02:51.014838+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] sKb5LYBwReA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] sKb5LYBwReA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "dS_yojjfQKk": {
-      "creator": "Brick Domain",
-      "checked_at": "2026-12-05T15:02:55.760733+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] dS_yojjfQKk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] dS_yojjfQKk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "Vizpp4oLhj8": {
-      "creator": "Brick Domain",
-      "checked_at": "2026-12-05T15:03:00.092766+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Vizpp4oLhj8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Vizpp4oLhj8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "wyvVLCCJvxQ": {
-      "creator": "Brick Domain",
-      "checked_at": "2026-12-05T15:03:04.421199+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] wyvVLCCJvxQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] wyvVLCCJvxQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "D9AIQ2DL914": {
-      "creator": "Brick Domain",
-      "checked_at": "2026-12-05T15:03:09.145217+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] D9AIQ2DL914: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] D9AIQ2DL914: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "RpwgS6sbFpQ": {
-      "creator": "Brick Domain",
-      "checked_at": "2026-12-05T15:03:13.250331+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] RpwgS6sbFpQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] RpwgS6sbFpQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "0flllqrUimA": {
-      "creator": "Brick Domain",
-      "checked_at": "2026-12-05T15:03:17.635270+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 0flllqrUimA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 0flllqrUimA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "GS7MSi6g4jQ": {
-      "creator": "Brick Domain",
-      "checked_at": "2026-12-05T15:03:21.898102+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] GS7MSi6g4jQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] GS7MSi6g4jQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "poPWW8QcIaA": {
-      "creator": "Brick Domain",
-      "checked_at": "2026-12-05T15:03:26.238916+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] poPWW8QcIaA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] poPWW8QcIaA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "eT-XaV4NJ1U": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:03:31.035315+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] eT-XaV4NJ1U: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] eT-XaV4NJ1U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "PQZD7bInh3I": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:03:35.255259+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] PQZD7bInh3I: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] PQZD7bInh3I: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "tdUgSSQ66Ro": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:03:39.802374+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] tdUgSSQ66Ro: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] tdUgSSQ66Ro: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "I90AxH-W9nc": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:03:44.547558+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] I90AxH-W9nc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] I90AxH-W9nc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "y11ycxXDuYE": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:03:49.053511+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] y11ycxXDuYE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] y11ycxXDuYE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "VP5PF2gnVqk": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:03:53.614339+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] VP5PF2gnVqk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] VP5PF2gnVqk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "Hh-89Mm0k-s": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:03:58.028466+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Hh-89Mm0k-s: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Hh-89Mm0k-s: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "XrCkyx3Q5e8": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:04:02.334640+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] XrCkyx3Q5e8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] XrCkyx3Q5e8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "1Zu2oJkgZp4": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:04:06.522786+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 1Zu2oJkgZp4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 1Zu2oJkgZp4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "A7qr5j7p1vU": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:04:10.794557+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] A7qr5j7p1vU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] A7qr5j7p1vU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "lr11Rr8R_vU": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:04:15.237989+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] lr11Rr8R_vU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] lr11Rr8R_vU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "3itF2pZIrUs": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:04:19.603427+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 3itF2pZIrUs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 3itF2pZIrUs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "lcUKIJbG80Y": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:04:23.867002+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] lcUKIJbG80Y: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] lcUKIJbG80Y: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "pYyqeNr45a0": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:04:28.233867+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] pYyqeNr45a0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] pYyqeNr45a0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "iAGKw9hip9M": {
-      "creator": "Brick Investing",
-      "checked_at": "2026-12-05T15:04:32.255027+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] iAGKw9hip9M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] iAGKw9hip9M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "npXdu-hHfGs": {
-      "creator": "Brick Bucks",
-      "checked_at": "2026-12-05T15:04:37.049993+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] npXdu-hHfGs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] npXdu-hHfGs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "M1XWIyw6DRY": {
-      "creator": "Brick Bucks",
-      "checked_at": "2026-12-05T15:04:41.071436+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] M1XWIyw6DRY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] M1XWIyw6DRY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "cVH0CNpEyAs": {
-      "creator": "Brick Bucks",
-      "checked_at": "2026-12-05T15:04:45.195025+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] cVH0CNpEyAs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] cVH0CNpEyAs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "ZN6uSfSGrZc": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:04:49.531180+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] ZN6uSfSGrZc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] ZN6uSfSGrZc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "FNgbzLRKeFc": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:04:53.546288+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] FNgbzLRKeFc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] FNgbzLRKeFc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "-w6dMEIvXH4": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:04:57.870576+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] -w6dMEIvXH4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] -w6dMEIvXH4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "6LMYidCPY3E": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:01.928763+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 6LMYidCPY3E: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 6LMYidCPY3E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "jTJWlYeU6aM": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:05.928936+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] jTJWlYeU6aM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] jTJWlYeU6aM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "X7mMcGEagPU": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:09.887871+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] X7mMcGEagPU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] X7mMcGEagPU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "-HhL5_wuTng": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:13.901489+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] -HhL5_wuTng: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] -HhL5_wuTng: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "ZgzdAuwKhBU": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:18.207493+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] ZgzdAuwKhBU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] ZgzdAuwKhBU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "zHMtoiAzqSc": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:22.596807+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] zHMtoiAzqSc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] zHMtoiAzqSc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "MMCTea41JoA": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:26.710559+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] MMCTea41JoA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] MMCTea41JoA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "-L2A_pNv_Eg": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:31.108422+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] -L2A_pNv_Eg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] -L2A_pNv_Eg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "vpArM51qxHE": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:35.445335+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] vpArM51qxHE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] vpArM51qxHE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "GritRX3elrE": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:39.601647+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] GritRX3elrE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] GritRX3elrE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
-    "BG8vqonEg_4": {
-      "creator": "Valente Productions",
-      "checked_at": "2026-12-05T15:05:43.951980+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] BG8vqonEg_4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] BG8vqonEg_4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
-    },
     "LLhH74QzQpk": {
       "creator": "Valente Productions",
       "checked_at": "2026-12-05T15:05:48.303511+00:00",
@@ -658,212 +10,1163 @@
       "fail_count": 1,
       "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] LLhH74QzQpk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] LLhH74QzQpk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
     },
-    "1G_p9PLEDlw": {
-      "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:05:52.490693+00:00",
+    "eQweP4NUytQ": {
+      "creator": "DG Bricks",
+      "title": "15 LEGO Investing Deals on Retiring Sets for December 2026: Which Are We Buying? | BRICKTALK Ep. 43",
+      "published_at": "2026-12-01T17:11:45+00:00",
+      "checked_at": "2026-12-05T15:29:53.444037+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "2638": "neutral",
+        "76315": "against",
+        "75194": "neutral",
+        "7128": "neutral"
+      }
+    },
+    "zXIp8mNCMhQ": {
+      "creator": "DG Bricks",
+      "title": "10 LEGO Investing Picks Retiring December 2026: Good or Bad Investments? | Podcast Episode 42",
+      "published_at": "2026-09-20T16:42:49+00:00",
+      "checked_at": "2026-12-05T15:29:53.444118+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 1G_p9PLEDlw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 1G_p9PLEDlw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (podcast/live/vlog/unboxing)"
+    },
+    "o7cP0-kXRoA": {
+      "creator": "DG Bricks",
+      "title": "5 LEGO Sets Retiring July 2026 Already EXPLODING in Value!",
+      "published_at": "2026-07-14T19:32:56+00:00",
+      "checked_at": "2026-12-05T15:29:56.653671+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {}
+    },
+    "NeyHYqalOjU": {
+      "creator": "DG Bricks",
+      "title": "Ranking the Top 15 LEGO Investment Sets for 2026 | LEGO Investing Podcast Episode 41",
+      "published_at": "2026-06-13T17:17:10+00:00",
+      "checked_at": "2026-12-05T15:29:56.653750+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (podcast/live/vlog/unboxing)"
+    },
+    "C9l23M2CNkE": {
+      "creator": "DG Bricks",
+      "title": "Every LEGO Star Wars Set Retiring in 2026 | Which to BUY and Which to SKIP? | LEGO Investment Guide",
+      "published_at": "2026-05-11T13:00:21+00:00",
+      "checked_at": "2026-12-05T15:29:56.666621+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: metadata already decisive"
+    },
+    "5XyC6nNDSyg": {
+      "creator": "DG Bricks",
+      "title": "10 LEGO Investing Picks Retiring July 2026: Underrated Investments or Trash? | BRICKTALK Episode 40",
+      "published_at": "2026-04-01T14:00:11+00:00",
+      "checked_at": "2026-12-05T15:29:58.788813+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "71426": "neutral",
+        "76191": "neutral",
+        "75349": "neutral",
+        "43247": "neutral",
+        "2387": "neutral",
+        "76448": "neutral"
+      }
+    },
+    "o3H1qkbEUrw": {
+      "creator": "DG Bricks",
+      "title": "Why I Love The 2005 Turbo Tank",
+      "published_at": "2026-03-20T13:01:29+00:00",
+      "checked_at": "2026-12-05T15:29:58.788911+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "a8Ttu_LsIDw": {
+      "creator": "DG Bricks",
+      "title": "10 Retiring LEGO Investment Picks for 2026: Good Set or Bad Set? | LEGO Investing Podcast Episode 39",
+      "published_at": "2026-02-17T15:29:10+00:00",
+      "checked_at": "2026-12-05T15:29:58.788950+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (podcast/live/vlog/unboxing)"
+    },
+    "jVTIpuyIAes": {
+      "creator": "DG Bricks",
+      "title": "3 Amazing LEGO Investments from 2025 and What We Can Learn | LEGO Investing Podcast Ep. 38",
+      "published_at": "2026-01-29T15:57:24+00:00",
+      "checked_at": "2026-12-05T15:29:58.789002+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (podcast/live/vlog/unboxing)"
+    },
+    "Bvc0PIuOt_A": {
+      "creator": "DG Bricks",
+      "title": "Vintage LEGO Star Wars Live Build: 7155 AAT from 2000",
+      "published_at": "2026-01-27T12:52:13+00:00",
+      "checked_at": "2026-12-05T15:29:58.789036+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (podcast/live/vlog/unboxing)"
+    },
+    "UqZMs9BIa4U": {
+      "creator": "DG Bricks",
+      "title": "LEGO Star Wars 8039: Venator Live Stream Build! Come discuss LEGO, markets, & more",
+      "published_at": "2026-01-19T14:01:20+00:00",
+      "checked_at": "2026-12-05T15:29:58.789061+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (podcast/live/vlog/unboxing)"
+    },
+    "zKSYS4lhYHw": {
+      "creator": "DG Bricks",
+      "title": "LEGO Star Wars 8039: Venator Live Stream Build! Come discuss LEGO, markets, & more",
+      "published_at": "2026-01-19T00:12:47+00:00",
+      "checked_at": "2026-12-05T15:29:58.789078+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (podcast/live/vlog/unboxing)"
+    },
+    "vOBiIgyNDLE": {
+      "creator": "DG Bricks",
+      "title": "Our BIGGEST LEGO Investments of 2025 | LEGO Investing Podcast Ep. 37",
+      "published_at": "2026-01-17T18:48:09+00:00",
+      "checked_at": "2026-12-05T15:29:58.789095+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (podcast/live/vlog/unboxing)"
+    },
+    "rACSWsR58RA": {
+      "creator": "DG Bricks",
+      "title": "2025 LEGO Investments with Huge Potential",
+      "published_at": "2026-01-12T17:14:49+00:00",
+      "checked_at": "2026-12-05T15:30:00.718802+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "2159": "neutral",
+        "77052": "neutral",
+        "17555": "neutral",
+        "6350": "neutral",
+        "60453": "neutral"
+      }
+    },
+    "4baJ_bvsHgs": {
+      "creator": "DG Bricks",
+      "title": "5 LEGO Sets Retired in 2025 Already EXPLODING in Value!",
+      "published_at": "2025-12-17T16:24:19+00:00",
+      "checked_at": "2026-12-05T15:30:00.718898+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "mheaHd39ADo": {
+      "creator": "KDX Bricks Analytics",
+      "title": "New Data for LEGO Insiders Week & Target/Amazon/Walmart/etc. Deals! | Awesome GWPs & Double Points!!",
+      "published_at": "2026-11-20T03:02:43+00:00",
+      "checked_at": "2026-12-05T15:30:06.247145+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "75428": "neutral"
+      }
+    },
+    "XrLO-FuodPU": {
+      "creator": "KDX Bricks Analytics",
+      "title": "LEGO Insiders Week Deals Info | Awesome GWPs & Double Points | Great Set In Stock!!",
+      "published_at": "2026-10-11T01:04:54+00:00",
+      "checked_at": "2026-12-05T15:30:11.344959+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "2316": "neutral",
+        "3601": "neutral",
+        "3943": "neutral",
+        "2916": "neutral",
+        "3792": "neutral",
+        "3359": "neutral"
+      }
+    },
+    "Gu9BMw8GlDo": {
+      "creator": "KDX Bricks Analytics",
+      "title": "Huge LEGO DEALS Soon! 30%+ Off, Free Gifts, Double Points! Investing Guide.",
+      "published_at": "2026-10-04T12:40:40+00:00",
+      "checked_at": "2026-12-05T15:30:20.083074+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "3943": "neutral",
+        "75414": "neutral",
+        "21360": "neutral",
+        "3601": "neutral",
+        "3500": "neutral"
+      }
+    },
+    "EiYjYhlCoUc": {
+      "creator": "KDX Bricks Analytics",
+      "title": "Top 15 2026 Retiring LEGO Sets for Investing! ($200 - $400)",
+      "published_at": "2026-09-08T13:00:35+00:00",
+      "checked_at": "2026-12-05T15:30:25.400064+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {}
+    },
+    "5ic-9_gztd4": {
+      "creator": "KDX Bricks Analytics",
+      "title": "Great 2026 Retiring LEGO Sets For Investment - New Data & Analysis!!! Star Wars, HP, Marvel",
+      "published_at": "2026-08-31T13:00:03+00:00",
+      "checked_at": "2026-12-05T15:30:29.889638+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "2133": "neutral",
+        "2316": "neutral",
+        "10341": "neutral",
+        "3942": "neutral",
+        "75415": "neutral"
+      }
+    },
+    "p3TyyD7i7bs": {
+      "creator": "KDX Bricks Analytics",
+      "title": "NOBODY Is Talking About These July Retiring LEGO Sets For Investing - Last Chance!",
+      "published_at": "2026-07-20T13:00:14+00:00",
+      "checked_at": "2026-12-05T15:30:33.388985+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {}
+    },
+    "33ONyy_NC34": {
+      "creator": "KDX Bricks Analytics",
+      "title": "Worst LEGO Investments Retiring Right Now! Final July Retiring Data Analysis",
+      "published_at": "2026-07-12T14:00:32+00:00",
+      "checked_at": "2026-12-05T15:30:37.019124+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {}
+    },
+    "F966XnWJfD8": {
+      "creator": "KDX Bricks Analytics",
+      "title": "LEGO Sets Almost Gone! - July Retirements LEGO Investing Analysis (under $100)",
+      "published_at": "2026-07-06T15:47:06+00:00",
+      "checked_at": "2026-12-05T15:30:41.275531+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "2500": "neutral",
+        "2425": "neutral",
+        "3936": "neutral",
+        "3100": "neutral"
+      }
+    },
+    "2vS1qewwjuw": {
+      "creator": "KDX Bricks Analytics",
+      "title": "Top 25 July 2026 Retiring LEGO Sets for Investing! (over $100)",
+      "published_at": "2026-07-02T11:00:07+00:00",
+      "checked_at": "2026-12-05T15:30:47.255511+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "2500": "neutral",
+        "4805": "neutral",
+        "5400": "neutral",
+        "5673": "neutral",
+        "2400": "neutral",
+        "6001": "neutral",
+        "2100": "neutral",
+        "2387": "neutral",
+        "2651": "neutral"
+      }
+    },
+    "u5R_kAQSZxY": {
+      "creator": "KDX Bricks Analytics",
+      "title": "Top INVESTMENT LEGO SETS RETIRING this JULY - great data to MAXIMIZE returns!",
+      "published_at": "2026-06-21T14:00:37+00:00",
+      "checked_at": "2026-12-05T15:30:52.608280+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "2863": "neutral"
+      }
+    },
+    "tlM5XAKw2Ww": {
+      "creator": "KDX Bricks Analytics",
+      "title": "AVOID These LEGO Sets In 2026 For Investing (But Not All!) | The latest NEWS and DATA",
+      "published_at": "2026-05-18T14:01:24+00:00",
+      "checked_at": "2026-12-05T15:30:54.425633+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "2500": "neutral",
+        "6243": "neutral"
+      }
+    },
+    "fR0dj2JzPBw": {
+      "creator": "KDX Bricks Analytics",
+      "title": "Top 2026 Retiring LEGO Sets For Investment - New Data & Analysis!!! | July Retirements - SW, HP, etc",
+      "published_at": "2026-05-04T14:01:05+00:00",
+      "checked_at": "2026-12-05T15:30:56.568734+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "3942": "neutral",
+        "75129": "neutral",
+        "2953": "neutral",
+        "21352": "neutral",
+        "2387": "neutral"
+      }
+    },
+    "l-ZaA5fLz2U": {
+      "creator": "KDX Bricks Analytics",
+      "title": "My LEGO Investments Are Paying Off! - 50 to over 100% ROI On LEGO Castle, Star Wars, HP, City & More",
+      "published_at": "2026-04-20T14:01:12+00:00",
+      "checked_at": "2026-12-05T15:30:58.326328+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "10312": "neutral",
+        "21281": "neutral",
+        "6389": "neutral",
+        "76391": "neutral",
+        "75330": "neutral",
+        "76960": "neutral",
+        "2750": "neutral"
+      }
+    },
+    "Kkq3oJkHVgg": {
+      "creator": "KDX Bricks Analytics",
+      "title": "BAD LEGO Investments - I'm (mostly!) Avoiding These For 2026 [Star Wars, Marvel, Harry Potter, etc.]",
+      "published_at": "2026-04-01T00:57:52+00:00",
+      "checked_at": "2026-12-05T15:30:59.921253+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "10331": "neutral",
+        "75192": "neutral"
+      }
+    },
+    "WvjdgKNZikc": {
+      "creator": "KDX Bricks Analytics",
+      "title": "Great 2026 Retiring LEGO Sets For Investment - New Data & Analysis!!!",
+      "published_at": "2026-03-22T21:19:05+00:00",
+      "checked_at": "2026-12-05T15:31:01.721479+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "2503": "neutral",
+        "60440": "neutral",
+        "3601": "neutral",
+        "3244": "neutral",
+        "2916": "neutral",
+        "2173": "neutral",
+        "2387": "neutral"
+      }
+    },
+    "cWDEeCBAddE": {
+      "creator": "Brick Domain",
+      "title": "Ranking All Retiring Walmart Exclusive Sets for LEGO Investing",
+      "published_at": "2026-11-15T15:00:35+00:00",
+      "checked_at": "2026-12-05T15:31:03.998562+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "75339": "against",
+        "76925": "neutral",
+        "9740": "neutral",
+        "5639": "neutral",
+        "31156": "neutral",
+        "76329": "neutral",
+        "75415": "neutral",
+        "10548": "neutral",
+        "60457": "neutral",
+        "43278": "neutral",
+        "75406": "neutral",
+        "76974": "neutral",
+        "43033": "neutral",
+        "60495": "neutral"
+      }
+    },
+    "sKb5LYBwReA": {
+      "creator": "Brick Domain",
+      "title": "Ranking All Retiring Target Exclusive LEGO Sets for Investing",
+      "published_at": "2026-11-07T15:00:12+00:00",
+      "checked_at": "2026-12-05T15:31:08.898083+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "75428": "neutral",
+        "43277": "neutral",
+        "31171": "neutral",
+        "7529": "neutral",
+        "76317": "neutral",
+        "10340": "neutral",
+        "43032": "neutral",
+        "21360": "neutral",
+        "72045": "neutral",
+        "21355": "neutral",
+        "31378": "neutral",
+        "75430": "neutral",
+        "31172": "neutral"
+      }
+    },
+    "dS_yojjfQKk": {
+      "creator": "Brick Domain",
+      "title": "These LEGO Sets WILL Underperform for Investing",
+      "published_at": "2026-10-30T14:00:20+00:00",
+      "checked_at": "2026-12-05T15:31:10.650231+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "77248": "neutral",
+        "42154": "neutral",
+        "75382": "neutral",
+        "42671": "neutral",
+        "10351": "neutral",
+        "40814": "neutral",
+        "21333": "neutral",
+        "42674": "neutral",
+        "60466": "neutral",
+        "21282": "neutral"
+      }
+    },
+    "Vizpp4oLhj8": {
+      "creator": "Brick Domain",
+      "title": "The Year of Marvel for LEGO Investing",
+      "published_at": "2026-10-20T14:00:01+00:00",
+      "checked_at": "2026-12-05T15:31:12.883447+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "76294": "neutral",
+        "76326": "neutral",
+        "76327": "neutral",
+        "76321": "neutral",
+        "76313": "neutral",
+        "76308": "neutral",
+        "76329": "neutral",
+        "11207": "neutral",
+        "76317": "neutral",
+        "76307": "neutral",
+        "76309": "neutral",
+        "76325": "neutral",
+        "9099": "recommends",
+        "76323": "neutral",
+        "76322": "neutral",
+        "76315": "neutral",
+        "3079": "neutral",
+        "76316": "neutral",
+        "76320": "neutral",
+        "76340": "neutral",
+        "11200": "neutral",
+        "11198": "neutral"
+      }
+    },
+    "wyvVLCCJvxQ": {
+      "creator": "Brick Domain",
+      "title": "LEGO Deal Season Starts NOW!",
+      "published_at": "2026-06-21T00:57:53+00:00",
+      "checked_at": "2026-12-05T15:31:14.675132+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "42130": "neutral",
+        "10280": "neutral",
+        "72036": "neutral",
+        "76452": "neutral",
+        "40902": "neutral",
+        "31173": "neutral",
+        "21347": "neutral",
+        "77255": "neutral"
+      }
+    },
+    "D9AIQ2DL914": {
+      "creator": "Brick Domain",
+      "title": "Ranking EVERY July Retiring LEGO Star Wars Set for Investing!",
+      "published_at": "2026-04-28T22:04:09+00:00",
+      "checked_at": "2026-12-05T15:31:16.733817+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "75405": "neutral",
+        "75404": "neutral",
+        "75373": "neutral",
+        "75391": "neutral",
+        "75345": "neutral",
+        "75347": "neutral",
+        "75325": "neutral",
+        "75356": "neutral",
+        "75388": "neutral",
+        "75349": "neutral",
+        "75337": "neutral",
+        "75401": "neutral",
+        "75333": "neutral"
+      }
+    },
+    "RpwgS6sbFpQ": {
+      "creator": "Brick Domain",
+      "title": "Stop Sleeping! 5 Top Retiring July 2026 LEGO Investments",
+      "published_at": "2026-04-17T14:01:00+00:00",
+      "checked_at": "2026-12-05T15:31:18.407124+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "31208": "neutral",
+        "76328": "neutral",
+        "31149": "neutral",
+        "21352": "neutral",
+        "42158": "neutral"
+      }
+    },
+    "0flllqrUimA": {
+      "creator": "Brick Domain",
+      "title": "My 2025 LEGO Investing Business Update",
+      "published_at": "2026-03-25T14:00:02+00:00",
+      "checked_at": "2026-12-05T15:31:19.982067+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "40794": "neutral",
+        "75578": "against",
+        "21281": "neutral"
+      }
+    },
+    "GS7MSi6g4jQ": {
+      "creator": "Brick Domain",
+      "title": "10 WORST LEGO Investments I Sold in 2025!",
+      "published_at": "2026-02-24T15:00:35+00:00",
+      "checked_at": "2026-12-05T15:31:21.756205+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "75979": "neutral",
+        "75330": "neutral",
+        "75342": "neutral",
+        "60378": "neutral",
+        "75577": "neutral",
+        "10497": "neutral",
+        "71803": "neutral",
+        "75334": "neutral",
+        "40622": "neutral",
+        "76403": "against"
+      }
+    },
+    "poPWW8QcIaA": {
+      "creator": "Brick Domain",
+      "title": "Top 10 BEST LEGO Investments I Sold in 2025!",
+      "published_at": "2026-01-28T17:30:31+00:00",
+      "checked_at": "2026-12-05T15:31:27.686600+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "60425": "neutral",
+        "71817": "neutral",
+        "10996": "neutral",
+        "60405": "neutral",
+        "42633": "neutral",
+        "40651": "neutral",
+        "2246": "neutral",
+        "75368": "neutral",
+        "42162": "neutral",
+        "2863": "neutral",
+        "40654": "neutral",
+        "2941": "neutral",
+        "40794": "neutral"
+      }
+    },
+    "eT-XaV4NJ1U": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Just Retired And In Stock - Is It Worth Paying Retail",
+      "published_at": "2026-12-04T22:00:14+00:00",
+      "checked_at": "2026-12-05T15:31:32.833701+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "5000": "neutral",
+        "10337": "neutral",
+        "8214": "neutral",
+        "8169": "neutral",
+        "76923": "neutral",
+        "2299": "neutral",
+        "2199": "neutral"
+      }
+    },
+    "PQZD7bInh3I": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Is On Sale And Selling For A Great Price Right Now",
+      "published_at": "2026-12-04T03:15:12+00:00",
+      "checked_at": "2026-12-05T15:31:32.833782+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "tdUgSSQ66Ro": {
+      "creator": "Brick Investing",
+      "title": "Lego Cyber Week Deals At This Store & These Sets Are Back In Stock",
+      "published_at": "2026-12-03T03:15:20+00:00",
+      "checked_at": "2026-12-05T15:31:38.164812+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "75337": "neutral",
+        "2838": "neutral",
+        "75019": "neutral",
+        "7675": "neutral",
+        "4482": "neutral",
+        "76329": "neutral",
+        "75414": "neutral"
+      }
+    },
+    "I90AxH-W9nc": {
+      "creator": "Brick Investing",
+      "title": "Lego Sales Post Black Friday & Cyber Monday - The Best Deals We Got",
+      "published_at": "2026-12-02T03:15:26+00:00",
+      "checked_at": "2026-12-05T15:31:42.416398+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "10338": "neutral",
+        "21330": "neutral",
+        "75415": "neutral",
+        "75408": "neutral",
+        "75458": "neutral",
+        "21351": "neutral",
+        "75429": "neutral",
+        "8705": "neutral",
+        "9395": "neutral",
+        "7450": "neutral",
+        "8597": "neutral"
+      }
+    },
+    "y11ycxXDuYE": {
+      "creator": "Brick Investing",
+      "title": "Lego Cyber Monday Has Arrived - Were You One Of The Lucky Ones",
+      "published_at": "2026-12-01T03:15:24+00:00",
+      "checked_at": "2026-12-05T15:31:42.416510+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "VP5PF2gnVqk": {
+      "creator": "Brick Investing",
+      "title": "Lego Sales This Week - Stores Keep Adding New Sales Everyday",
+      "published_at": "2026-11-29T19:00:00+00:00",
+      "checked_at": "2026-12-05T15:31:42.416567+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "Hh-89Mm0k-s": {
+      "creator": "Brick Investing",
+      "title": "Lego Cyber Monday Deals Are Here - Do Not Miss Out On The Sales",
+      "published_at": "2026-11-28T19:00:13+00:00",
+      "checked_at": "2026-12-05T15:31:46.037141+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "4799": "recommends",
+        "10338": "neutral",
+        "6299": "neutral"
+      }
+    },
+    "XrCkyx3Q5e8": {
+      "creator": "Brick Investing",
+      "title": "Lego Black Friday Is HERE - Score The Deals While You Can",
+      "published_at": "2026-11-27T21:00:22+00:00",
+      "checked_at": "2026-12-05T15:31:52.171591+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "10338": "neutral",
+        "43307": "neutral",
+        "76969": "neutral",
+        "4199": "neutral",
+        "3499": "neutral",
+        "4499": "neutral"
+      }
+    },
+    "1Zu2oJkgZp4": {
+      "creator": "Brick Investing",
+      "title": "Lego Sales At This STORE - Happy Thanksgiving Everyone",
+      "published_at": "2026-11-27T03:15:27+00:00",
+      "checked_at": "2026-12-05T15:31:52.171692+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "A7qr5j7p1vU": {
+      "creator": "Brick Investing",
+      "title": "Lego Sales Are Happening At These Two Stores - Did You Score Any",
+      "published_at": "2026-11-26T03:15:39+00:00",
+      "checked_at": "2026-12-05T15:31:52.171735+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "lr11Rr8R_vU": {
+      "creator": "Brick Investing",
+      "title": "Lego Sales Just Dropped At This Store - Did You Know They Sell Lego",
+      "published_at": "2026-11-25T03:15:21+00:00",
+      "checked_at": "2026-12-05T15:31:52.171779+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "3itF2pZIrUs": {
+      "creator": "Brick Investing",
+      "title": "Lego Walmart Black Friday Deals Just Dropped - Best Sale This Year?",
+      "published_at": "2026-11-24T03:15:13+00:00",
+      "checked_at": "2026-12-05T15:31:58.165199+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "3748": "neutral",
+        "6234": "neutral",
+        "6582": "neutral",
+        "5485": "neutral",
+        "42173": "neutral",
+        "75433": "neutral",
+        "7528": "neutral",
+        "4949": "neutral"
+      }
+    },
+    "lcUKIJbG80Y": {
+      "creator": "Brick Investing",
+      "title": "Lego Sales This Week - The Time Is Now For These Lego Sets",
+      "published_at": "2026-11-22T19:00:10+00:00",
+      "checked_at": "2026-12-05T15:31:58.165277+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "pYyqeNr45a0": {
+      "creator": "Brick Investing",
+      "title": "Lego Insiders Weekend Is Here - Sales + Points + Gift With Purchases",
+      "published_at": "2026-11-21T19:00:25+00:00",
+      "checked_at": "2026-12-05T15:31:58.165302+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "iAGKw9hip9M": {
+      "creator": "Brick Investing",
+      "title": "Lego Sets Keep Getting Added At This Store - Are The Sales Worth It",
+      "published_at": "2026-11-20T21:00:27+00:00",
+      "checked_at": "2026-12-05T15:32:02.535776+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "10361": "neutral",
+        "75646": "neutral",
+        "2894": "neutral",
+        "2148": "neutral",
+        "71860": "neutral",
+        "2277": "neutral",
+        "4886": "neutral",
+        "12302": "neutral",
+        "6999": "neutral"
+      }
+    },
+    "npXdu-hHfGs": {
+      "creator": "Brick Bucks",
+      "title": "I Made 300%+ From This LEGO Investment",
+      "published_at": "2026-05-18T19:54:11+00:00",
+      "checked_at": "2026-12-05T15:32:05.699235+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "31126": "neutral",
+        "76991": "neutral",
+        "10996": "recommends",
+        "6819": "neutral",
+        "31144": "neutral",
+        "21329": "neutral",
+        "21336": "neutral",
+        "7467": "neutral",
+        "21340": "neutral",
+        "2600": "neutral"
+      }
+    },
+    "M1XWIyw6DRY": {
+      "creator": "Brick Bucks",
+      "title": "BrickProbe Full Walkthrough",
+      "published_at": "2026-04-05T04:13:30+00:00",
+      "checked_at": "2026-12-05T15:32:05.699311+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "cVH0CNpEyAs": {
+      "creator": "Brick Bucks",
+      "title": "Huge Announcement",
+      "published_at": "2026-03-31T21:00:29+00:00",
+      "checked_at": "2026-12-05T15:32:05.699333+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "gtJB0_V2iMU": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 5 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-05T15:05:34+00:00",
+      "checked_at": "2026-12-05T15:32:05.925004+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "ZN6uSfSGrZc": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 4 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-04T14:42:12+00:00",
+      "checked_at": "2026-12-05T15:32:05.925038+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "FNgbzLRKeFc": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 3 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-03T14:32:50+00:00",
+      "checked_at": "2026-12-05T15:32:05.925089+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "-w6dMEIvXH4": {
+      "creator": "Valente Productions",
+      "title": "LEAKED CHRISTMAS GWP! | Mini Poinsettia GWP Value! | Collecting and Investing News December 2026",
+      "published_at": "2026-12-02T18:00:29+00:00",
+      "checked_at": "2026-12-05T15:32:09.681383+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "40904": "neutral",
+        "40903": "neutral"
+      }
+    },
+    "6LMYidCPY3E": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 2 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-02T14:31:07+00:00",
+      "checked_at": "2026-12-05T15:32:09.681489+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "jTJWlYeU6aM": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 1 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-01T13:22:22+00:00",
+      "checked_at": "2026-12-05T15:32:09.681531+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "X7mMcGEagPU": {
+      "creator": "Valente Productions",
+      "title": "LEGO SOLD OUT MONDAY! | GONE FOREVER?! | Collecting, Investing & November News Update!",
+      "published_at": "2026-11-30T18:35:45+00:00",
+      "checked_at": "2026-12-05T15:32:21.768512+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "10326": "neutral",
+        "76437": "neutral",
+        "21333": "neutral",
+        "10335": "neutral",
+        "21353": "neutral"
+      }
+    },
+    "-HhL5_wuTng": {
+      "creator": "Valente Productions",
+      "title": "LEGO Fortnite Minifigure Stand Series | Episode 6 #lego #fortnite #legofortnite #shorts",
+      "published_at": "2026-11-30T11:30:41+00:00",
+      "checked_at": "2026-12-05T15:32:21.768617+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "ZgzdAuwKhBU": {
+      "creator": "Valente Productions",
+      "title": "LEAKED MINI POINSETTIA GWP! | Best GWP of the Year?! | Collecting and Investing News November 2026",
+      "published_at": "2026-11-27T18:00:08+00:00",
+      "checked_at": "2026-12-05T15:32:23.594888+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "40903": "neutral"
+      }
+    },
+    "zHMtoiAzqSc": {
+      "creator": "Valente Productions",
+      "title": "LEGO BLACK FRIDAY PREDICTIONS | Retiring Sets! | Big Discounts?! | Collecting and Investing 2026",
+      "published_at": "2026-11-24T18:00:04+00:00",
+      "checked_at": "2026-12-05T15:32:26.259152+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "75192": "neutral",
+        "40752": "neutral",
+        "10326": "neutral",
+        "40819": "neutral",
+        "21348": "neutral"
+      }
+    },
+    "MMCTea41JoA": {
+      "creator": "Valente Productions",
+      "title": "LEGO MARKET SUNDAY! | Christmas GWPs & Sets! | Collecting, Investing November 2026 News Update",
+      "published_at": "2026-11-22T18:00:03+00:00",
+      "checked_at": "2026-12-05T15:32:28.394982+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "40776": "neutral",
+        "40778": "neutral",
+        "40499": "neutral",
+        "40746": "neutral",
+        "40701": "neutral"
+      }
+    },
+    "-L2A_pNv_Eg": {
+      "creator": "Valente Productions",
+      "title": "LEAKED INSIDERS WEEKEND SALE 2026! | Good or Bad?! | Collecting and Investing News November 2026",
+      "published_at": "2026-11-19T18:01:14+00:00",
+      "checked_at": "2026-12-05T15:32:30.418759+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "21353": "neutral",
+        "21351": "neutral",
+        "75367": "neutral",
+        "40914": "neutral",
+        "40918": "neutral"
+      }
+    },
+    "vpArM51qxHE": {
+      "creator": "Valente Productions",
+      "title": "INSIDERS WEEKEND GWP REVEAL! | 4X Insider Points Sale! | Collecting and Investing News November 2026",
+      "published_at": "2026-11-16T17:51:03+00:00",
+      "checked_at": "2026-12-05T15:32:32.285667+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "40918": "neutral"
+      }
+    },
+    "GritRX3elrE": {
+      "creator": "Valente Productions",
+      "title": "LEGO SOLD OUT SATURDAY! | TOO LATE TO GRAB?! | Collecting, Investing & November News Update!",
+      "published_at": "2026-11-14T18:00:05+00:00",
+      "checked_at": "2026-12-05T15:32:34.170545+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "76294": "neutral",
+        "21360": "neutral",
+        "76340": "neutral",
+        "2122": "neutral",
+        "2120": "neutral",
+        "60471": "neutral"
+      }
+    },
+    "BG8vqonEg_4": {
+      "creator": "Valente Productions",
+      "title": "MY LEGO BLACK FRIDAY PREDICTIONS | Big Discounts?! | Collecting and Investing 2026",
+      "published_at": "2026-11-11T18:03:50+00:00",
+      "checked_at": "2026-12-05T15:32:41.143091+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "75415": "neutral",
+        "21351": "neutral",
+        "40803": "neutral",
+        "2499": "neutral",
+        "75413": "neutral",
+        "76329": "neutral"
+      }
+    },
+    "1G_p9PLEDlw": {
+      "creator": "Lou's Bricks House",
+      "title": "Best LEGO Sets of 2026 Ranked! Top 10 Picks",
+      "published_at": "2026-12-04T18:33:29+00:00",
+      "checked_at": "2026-12-05T15:32:41.305377+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: metadata already decisive"
     },
     "48aZF7ob1NU": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:05:56.615058+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 48aZF7ob1NU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 48aZF7ob1NU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "title": "10 Best LEGO Sets for Adults in 2026 That Will Make You Feel Like a Kid Again",
+      "published_at": "2026-12-01T13:46:56+00:00",
+      "checked_at": "2026-12-05T15:32:44.842113+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {}
     },
     "ngy4iLhGUs8": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:02.745214+00:00",
+      "title": "LEGO's 1,189-Piece Unimog Is Here #LEGOTechnic #LEGOUnimog",
+      "published_at": "2026-11-07T21:37:31+00:00",
+      "checked_at": "2026-12-05T15:32:44.842212+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] ngy4iLhGUs8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] ngy4iLhGUs8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "tqDaRje3-aA": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:07.085621+00:00",
+      "title": "LEGO Technic McLaren MCL39 F1 Race Car 42228 (2026) Big 1:8 Scale",
+      "published_at": "2026-11-07T13:43:23+00:00",
+      "checked_at": "2026-12-05T15:32:44.842262+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] tqDaRje3-aA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] tqDaRje3-aA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "5CbxxZ_E948": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:17.729865+00:00",
+      "title": "Real Jeep Rubicon Energy in LEGO #lego #legotechnic #jeep",
+      "published_at": "2026-11-02T12:15:16+00:00",
+      "checked_at": "2026-12-05T15:32:44.842309+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 5CbxxZ_E948: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 5CbxxZ_E948: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "AzWLMao0pzo": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:23.343724+00:00",
+      "title": "LEGO Technic BMW M4 GT3 EVO 42226 (2026) Asphalt Legends",
+      "published_at": "2026-11-01T14:21:17+00:00",
+      "checked_at": "2026-12-05T15:32:44.842356+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] AzWLMao0pzo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] AzWLMao0pzo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "O3YwMhb-n40": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:29.134028+00:00",
+      "title": "LEGO Technic NASA Artemis 42221 (2026) Space Launch System Rocket",
+      "published_at": "2026-10-31T18:46:09+00:00",
+      "checked_at": "2026-12-05T15:32:44.842402+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] O3YwMhb-n40: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] O3YwMhb-n40: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "6HnKJNJ0mj0": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:33.526962+00:00",
+      "title": "LEGO Technic Porsche REXY 42224 (2026) 911 GT3R AO race car",
+      "published_at": "2026-10-29T11:36:58+00:00",
+      "checked_at": "2026-12-05T15:32:44.842475+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 6HnKJNJ0mj0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 6HnKJNJ0mj0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "lRdQtIvASmw": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:37.954016+00:00",
+      "title": "The Opening Doors on This LEGO Bugatti Are Insane 🤯 #LEGOTechnic #Bugatti",
+      "published_at": "2026-10-27T12:08:39+00:00",
+      "checked_at": "2026-12-05T15:32:44.842527+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] lRdQtIvASmw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] lRdQtIvASmw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "sqOjrdOHHAk": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:42.341297+00:00",
+      "title": "LEGO Technic Ford GT40 MKII 42223 (2026) 1966 Le Mans Race Car",
+      "published_at": "2026-10-26T11:00:19+00:00",
+      "checked_at": "2026-12-05T15:32:44.842574+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] sqOjrdOHHAk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] sqOjrdOHHAk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "oePGJRtpSdA": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:46.373793+00:00",
+      "title": "New LEGO Venice Set 2026 -  Icons Venetian Neighborhood 11388",
+      "published_at": "2026-10-24T20:39:52+00:00",
+      "checked_at": "2026-12-05T15:32:44.842617+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] oePGJRtpSdA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] oePGJRtpSdA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "pbvOi8Y71-M": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:50.844534+00:00",
+      "title": "Brian O'Conner's Car Just Became a LEGO Set #FastAndFurious #LEGOTechnic",
+      "published_at": "2026-10-22T19:17:36+00:00",
+      "checked_at": "2026-12-05T15:32:44.842663+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] pbvOi8Y71-M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] pbvOi8Y71-M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "Ud82W84WGyc": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:06:54.968435+00:00",
+      "title": "LEGO Technic Fast & Furious Dodge Charger R/T 42231 (2026)",
+      "published_at": "2026-10-20T10:51:01+00:00",
+      "checked_at": "2026-12-05T15:32:44.842708+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Ud82W84WGyc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Ud82W84WGyc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "cRE14hIRQ6c": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:07:00.503426+00:00",
+      "title": "LEGO Technic Batmobile Tumbler 42239 (2026) Remote Controlled Batman Car",
+      "published_at": "2026-10-18T16:50:18+00:00",
+      "checked_at": "2026-12-05T15:32:44.842753+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] cRE14hIRQ6c: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] cRE14hIRQ6c: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "1xDgLSP0ydY": {
       "creator": "Lou's Bricks House",
-      "checked_at": "2026-12-05T15:07:04.910442+00:00",
+      "title": "Is This the Most Impressive LEGO Castle Ever Built? #LEGOIdeas #LEGO",
+      "published_at": "2026-10-14T20:36:25+00:00",
+      "checked_at": "2026-12-05T15:32:44.842797+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 1xDgLSP0ydY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 1xDgLSP0ydY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "KNaiHrFgplU": {
       "creator": "Investabrick",
-      "checked_at": "2026-12-05T15:07:09.263261+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] KNaiHrFgplU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] KNaiHrFgplU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "title": "Top 5 LEGO Icons Sets Retiring in 2026 (Buy Before They're Gone!)",
+      "published_at": "2026-05-29T17:00:06+00:00",
+      "checked_at": "2026-12-05T15:32:46.968836+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "10341": "neutral",
+        "10351": "neutral",
+        "10326": "neutral",
+        "10307": "neutral"
+      }
     },
     "y8_TkNWQFo0": {
       "creator": "Investabrick",
-      "checked_at": "2026-12-05T15:07:13.684960+00:00",
+      "title": "Get Ready for an AMAZING LEGO Star Wars May the 4th 2026 – UCS Mandalorian N-1 + All Free Gifts",
+      "published_at": "2026-04-25T17:00:21+00:00",
+      "checked_at": "2026-12-05T15:32:46.968943+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] y8_TkNWQFo0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] y8_TkNWQFo0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     },
     "FMKizWQ-ChQ": {
       "creator": "Investabrick",
-      "checked_at": "2026-12-05T15:07:18.095069+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] FMKizWQ-ChQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] FMKizWQ-ChQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "title": "5 LEGO Ideas Sets Retiring Soon You NEED to Buy!",
+      "published_at": "2026-04-17T17:00:06+00:00",
+      "checked_at": "2026-12-05T15:32:48.428373+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {}
     },
     "plch31eKCLg": {
       "creator": "Investabrick",
-      "checked_at": "2026-12-05T15:07:22.391215+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] plch31eKCLg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] plch31eKCLg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "title": "The Best 5 LEGO Harry Potter sets retiring in 2026",
+      "published_at": "2026-04-05T13:53:35+00:00",
+      "checked_at": "2026-12-05T15:32:49.973798+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {}
     },
     "S4jxSM5ejzA": {
       "creator": "Investabrick",
-      "checked_at": "2026-12-05T15:07:26.671767+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] S4jxSM5ejzA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] S4jxSM5ejzA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "title": "LEGO Investing: Top 10 LEGO Sets Retiring in 2026 (Best Investment Picks)",
+      "published_at": "2026-03-13T20:00:06+00:00",
+      "checked_at": "2026-12-05T15:32:52.193389+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {}
     },
     "HfuMiLBiKIk": {
       "creator": "Investabrick",
-      "checked_at": "2026-12-05T15:07:30.771931+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] HfuMiLBiKIk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] HfuMiLBiKIk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "title": "10 Vintage LEGO Sets That Exploded in Value (LEGO Investing Guide)",
+      "published_at": "2026-03-05T18:00:06+00:00",
+      "checked_at": "2026-12-05T15:32:57.050977+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "10182": "neutral"
+      }
     },
     "Ac9ZT9RoVC4": {
       "creator": "Investabrick",
-      "checked_at": "2026-12-05T15:07:35.032953+00:00",
+      "title": "LEGO March 2026 Investment Potential Is HUGE… Pokémon, Smart Play Star Wars & Huge Collector Sets",
+      "published_at": "2026-02-20T14:11:29+00:00",
+      "checked_at": "2026-12-05T15:32:57.052352+00:00",
       "transcript_source": null,
       "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Ac9ZT9RoVC4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Ac9ZT9RoVC4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "screened_out": "screened out: metadata already decisive"
     },
     "97I0J1YyGGs": {
       "creator": "Investabrick",
-      "checked_at": "2026-12-05T15:07:39.309381+00:00",
-      "transcript_source": null,
-      "sets_found": {},
-      "fetch_failed": true,
-      "fail_count": 1,
-      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 97I0J1YyGGs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 97I0J1YyGGs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+      "title": "Best LEGO Investments 2025: Retired Sets Already Up 40–66%",
+      "published_at": "2026-02-08T16:52:02+00:00",
+      "checked_at": "2026-12-05T15:33:04.485387+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "12325": "neutral",
+        "12305": "neutral",
+        "71436": "neutral",
+        "21344": "neutral",
+        "76261": "neutral",
+        "75304": "neutral",
+        "75978": "neutral",
+        "76391": "neutral",
+        "43242": "neutral",
+        "43222": "neutral",
+        "76178": "neutral",
+        "75355": "neutral",
+        "21335": "neutral",
+        "76423": "neutral",
+        "75357": "neutral",
+        "75354": "neutral"
+      }
     }
+  },
+  "supadata_usage": {
+    "cycle_reset": "2027-01-05",
+    "used": 53
   }
 }
