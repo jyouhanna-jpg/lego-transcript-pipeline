@@ -1,9 +1,153 @@
 {
-  "generated_at": "2026-12-05T17:38:22.868399+00:00",
+  "generated_at": "2026-12-05T19:18:25.280641+00:00",
   "videos_checked": 96,
-  "transcripts_fetched": 0,
-  "screened_in": 0,
+  "transcripts_fetched": 2,
+  "screened_in": 2,
   "opinions": [
+    {
+      "creator": "Brick Investing",
+      "video_id": "g_3wL0hmxGc",
+      "video_title": "Lego Sales Right Now - Let's Review What We Got",
+      "video_url": "https://www.youtube.com/watch?v=g_3wL0hmxGc",
+      "published_at": "2026-12-05T19:00:37+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "10345",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75425",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "4479",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2519",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75422",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2274",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "7139",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "4499",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3199",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75427",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2155",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2235",
+          "stance": "recommends"
+        },
+        {
+          "set_number": "2795",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3195",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2157",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3995",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "4795",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "5595",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "5195",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "43289",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "3247",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Valente Productions",
+      "video_id": "G5oEiQAhf0E",
+      "video_title": "10 Of The BEST LEGO Sets RETIRING in 2027! | LEGO Investing, Collecting News for 2027",
+      "video_url": "https://www.youtube.com/watch?v=G5oEiQAhf0E",
+      "published_at": "2026-12-05T18:00:01+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "76300",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "31212",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "71872",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10354",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "71861",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21363",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75640",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21359",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76968",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40806",
+          "stance": "neutral"
+        }
+      ]
+    },
     {
       "creator": "Brick Investing",
       "video_id": "eT-XaV4NJ1U",
@@ -7602,6 +7746,15 @@
       "decisive": "recommends"
     },
     {
+      "set_number": "76300",
+      "mention_count": 3,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "76303",
       "mention_count": 3,
       "creators": [
@@ -7685,6 +7838,15 @@
         "KDX Bricks Analytics"
       ],
       "decisive": "against"
+    },
+    {
+      "set_number": "10345",
+      "mention_count": 2,
+      "creators": [
+        "Brick Investing",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
     },
     {
       "set_number": "10351",
@@ -7804,6 +7966,15 @@
       "creators": [
         "Investabrick",
         "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21359",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -8063,6 +8234,15 @@
       "decisive": null
     },
     {
+      "set_number": "71861",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "72153",
       "mention_count": 2,
       "creators": [
@@ -8123,6 +8303,15 @@
       "decisive": null
     },
     {
+      "set_number": "75427",
+      "mention_count": 2,
+      "creators": [
+        "Brick Investing",
+        "Investabrick"
+      ],
+      "decisive": "recommends"
+    },
+    {
       "set_number": "75430",
       "mention_count": 2,
       "creators": [
@@ -8173,14 +8362,6 @@
         "KDX Bricks Analytics"
       ],
       "decisive": "recommends"
-    },
-    {
-      "set_number": "76300",
-      "mention_count": 2,
-      "creators": [
-        "KDX Bricks Analytics"
-      ],
-      "decisive": null
     },
     {
       "set_number": "76307",
@@ -8316,6 +8497,15 @@
       "decisive": null
     },
     {
+      "set_number": "76968",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "77073",
       "mention_count": 2,
       "creators": [
@@ -8420,14 +8610,6 @@
       "decisive": null
     },
     {
-      "set_number": "10345",
-      "mention_count": 1,
-      "creators": [
-        "KDX Bricks Analytics"
-      ],
-      "decisive": null
-    },
-    {
       "set_number": "10348",
       "mention_count": 1,
       "creators": [
@@ -8442,6 +8624,14 @@
         "KDX Bricks Analytics"
       ],
       "decisive": "against"
+    },
+    {
+      "set_number": "10354",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
     },
     {
       "set_number": "10360",
@@ -8756,10 +8946,10 @@
       "decisive": null
     },
     {
-      "set_number": "21359",
+      "set_number": "21363",
       "mention_count": 1,
       "creators": [
-        "KDX Bricks Analytics"
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -8864,6 +9054,14 @@
       "mention_count": 1,
       "creators": [
         "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31212",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -8992,6 +9190,14 @@
       "mention_count": 1,
       "creators": [
         "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40806",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -9356,6 +9562,14 @@
       "decisive": null
     },
     {
+      "set_number": "43289",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "43307",
       "mention_count": 1,
       "creators": [
@@ -9532,10 +9746,10 @@
       "decisive": null
     },
     {
-      "set_number": "71861",
+      "set_number": "71872",
       "mention_count": 1,
       "creators": [
-        "KDX Bricks Analytics"
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -9716,6 +9930,14 @@
       "decisive": "recommends"
     },
     {
+      "set_number": "75422",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "75423",
       "mention_count": 1,
       "creators": [
@@ -9724,12 +9946,12 @@
       "decisive": "recommends"
     },
     {
-      "set_number": "75427",
+      "set_number": "75425",
       "mention_count": 1,
       "creators": [
-        "Investabrick"
+        "Brick Investing"
       ],
-      "decisive": "recommends"
+      "decisive": null
     },
     {
       "set_number": "75436",
@@ -9840,6 +10062,14 @@
       "mention_count": 1,
       "creators": [
         "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75640",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -10124,14 +10354,6 @@
       "decisive": null
     },
     {
-      "set_number": "76968",
-      "mention_count": 1,
-      "creators": [
-        "KDX Bricks Analytics"
-      ],
-      "decisive": null
-    },
-    {
       "set_number": "76969",
       "mention_count": 1,
       "creators": [
@@ -10244,6 +10466,7 @@
       "decisive": "against"
     }
   ],
+  "resale": [],
   "failures": [
     {
       "video_id": null,
@@ -10259,16 +10482,25 @@
       "video_id": null,
       "creator": "Investabrick",
       "reason": "article https://investabrick.com/articles/lego-ideas-top-5-sets-retiring-2026-investment: direct fetch HTTP 403; reader proxy HTTP 403"
+    },
+    {
+      "video_id": null,
+      "creator": "eBay",
+      "reason": "eBay rejected the App ID (HTTP 418). Check that EBAY_APP_ID is a Production App ID."
     }
   ],
   "skipped": [],
+  "ebay": {
+    "key_configured": true,
+    "sets_with_data": 0
+  },
   "supadata": {
     "key_configured": true,
     "cycle_reset": "2027-01-05",
     "cycle_cap": 98,
-    "credits_used_this_cycle": 53,
-    "credits_fetched_this_run": 0,
+    "credits_used_this_cycle": 55,
+    "credits_fetched_this_run": 2,
     "disabled_this_run": false
   },
-  "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides. article_opinions are the written retiring-set lists (Investabrick, BrickBucks): each listed set counts as a recommends opinion for that creator, with the article URL as the source. retiring_universe is Brickset's retiring-soon list (current month onward): set number, name, theme, exit date, pieces, US retail price and community rating where parseable. kdx_enthusiasm is KDX Bricks Analytics' per-video data tables: enthusiasm rows carry an average score (0-3) and a mention count; 'against' rows carry a mentions-against count and score null. mentioned_sets ranks every 5-digit set by how many distinct videos/articles mention it across all sources, with the newest decisive stance or null."
+  "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides. article_opinions are the written retiring-set lists (Investabrick, BrickBucks): each listed set counts as a recommends opinion for that creator, with the article URL as the source. retiring_universe is Brickset's retiring-soon list (current month onward): set number, name, theme, exit date, pieces, US retail price and community rating where parseable. kdx_enthusiasm is KDX Bricks Analytics' per-video data tables: enthusiasm rows carry an average score (0-3) and a mention count; 'against' rows carry a mentions-against count and score null. mentioned_sets ranks every 5-digit set by how many distinct videos/articles mention it across all sources, with the newest decisive stance or null. resale is eBay sold prices (Finding API findCompletedItems, free App ID): median / count / min / max of the most recent sold listings whose title names the set as a standalone token, USD only — sold_count 0 means no qualifying sold listings were found, not missing data. For Best Offer sales eBay reports the listed price, not the accepted offer price."
 }

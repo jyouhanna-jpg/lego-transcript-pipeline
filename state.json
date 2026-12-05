@@ -1163,11 +1163,60 @@
         "75357": "neutral",
         "75354": "neutral"
       }
+    },
+    "g_3wL0hmxGc": {
+      "creator": "Brick Investing",
+      "title": "Lego Sales Right Now - Let's Review What We Got",
+      "published_at": "2026-12-05T19:00:37+00:00",
+      "checked_at": "2026-12-05T19:18:19.257765+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "10345": "neutral",
+        "75425": "neutral",
+        "4479": "neutral",
+        "2519": "neutral",
+        "75422": "neutral",
+        "2274": "neutral",
+        "7139": "neutral",
+        "4499": "neutral",
+        "3199": "neutral",
+        "75427": "neutral",
+        "2155": "neutral",
+        "2235": "recommends",
+        "2795": "neutral",
+        "3195": "neutral",
+        "2157": "neutral",
+        "3995": "neutral",
+        "4795": "neutral",
+        "5595": "neutral",
+        "5195": "neutral",
+        "43289": "neutral",
+        "3247": "neutral"
+      }
+    },
+    "G5oEiQAhf0E": {
+      "creator": "Valente Productions",
+      "title": "10 Of The BEST LEGO Sets RETIRING in 2027! | LEGO Investing, Collecting News for 2027",
+      "published_at": "2026-12-05T18:00:01+00:00",
+      "checked_at": "2026-12-05T19:18:24.103800+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "76300": "neutral",
+        "31212": "neutral",
+        "71872": "neutral",
+        "10354": "neutral",
+        "71861": "neutral",
+        "21363": "neutral",
+        "75640": "neutral",
+        "21359": "neutral",
+        "76968": "neutral",
+        "40806": "neutral"
+      }
     }
   },
   "supadata_usage": {
     "cycle_reset": "2027-01-05",
-    "used": 53
+    "used": 55
   },
   "articles": {
     "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch": {
@@ -2157,6 +2206,14 @@
         "75427": "recommends",
         "75423": "recommends",
         "75421": "recommends"
+      }
+    },
+    "G5oEiQAhf0E": {
+      "creator": "Valente Productions",
+      "title": "10 Of The BEST LEGO Sets RETIRING in 2027! | LEGO Investing, Collecting News for 2027",
+      "published_at": "2026-12-05T18:00:01+00:00",
+      "sets": {
+        "7000": "neutral"
       }
     }
   },
@@ -7476,5 +7533,6 @@
         "rating": 3.8
       }
     ]
-  }
+  },
+  "ebay_resale": {}
 }
