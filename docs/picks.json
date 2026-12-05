@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T19:18:25.280641+00:00",
+  "generated_at": "2026-12-05T19:29:30.663316+00:00",
   "videos_checked": 96,
-  "transcripts_fetched": 2,
-  "screened_in": 2,
+  "transcripts_fetched": 0,
+  "screened_in": 0,
   "opinions": [
     {
       "creator": "Brick Investing",
@@ -10499,7 +10499,7 @@
     "cycle_reset": "2027-01-05",
     "cycle_cap": 98,
     "credits_used_this_cycle": 55,
-    "credits_fetched_this_run": 2,
+    "credits_fetched_this_run": 0,
     "disabled_this_run": false
   },
   "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides. article_opinions are the written retiring-set lists (Investabrick, BrickBucks): each listed set counts as a recommends opinion for that creator, with the article URL as the source. retiring_universe is Brickset's retiring-soon list (current month onward): set number, name, theme, exit date, pieces, US retail price and community rating where parseable. kdx_enthusiasm is KDX Bricks Analytics' per-video data tables: enthusiasm rows carry an average score (0-3) and a mention count; 'against' rows carry a mentions-against count and score null. mentioned_sets ranks every 5-digit set by how many distinct videos/articles mention it across all sources, with the newest decisive stance or null. resale is eBay sold prices (Finding API findCompletedItems, free App ID): median / count / min / max of the most recent sold listings whose title names the set as a standalone token, USD only — sold_count 0 means no qualifying sold listings were found, not missing data. For Best Offer sales eBay reports the listed price, not the accepted offer price."
