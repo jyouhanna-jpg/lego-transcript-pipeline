@@ -212,7 +212,11 @@ credits:
   (some sets have no US price or no ratings yet). Parse gap, found
   Dec 5: the plain month list caps out at 125 results (pages 6+ come
   back empty even though page 1 says ~396 matches) — the per-theme
-  route works around it. Dec 5, 2026: 355 sets across 34 themes.
+  route works around it. Rate limit, found the same day: Brickset
+  answers HTTP 429 to rapid requests from the Actions runner's shared
+  IP, so every Brickset request waits ~2s and a 429 is retried up to
+  3 times with backoff (5s, 15s, 45s); the first run without this
+  landed only 49 of 355 sets. Dec 5, 2026: 355 sets across 34 themes.
 - **`kdx_enthusiasm`** — KDX Bricks Analytics' per-video data tables,
   parsed out of the RSS video descriptions (no extra requests).
   Two variants, told apart by the marker line: `enthusiasm` rows

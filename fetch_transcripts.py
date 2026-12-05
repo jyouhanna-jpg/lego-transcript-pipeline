@@ -1277,17 +1277,37 @@ def parse_brickset_month_page(html_text, year, month):
     return sets, max(pages) if pages else 1
 
 
-def _brickset_get(url):
-    """GET a Brickset page. Returns (status, text); status 0 on a
-    network error. HTTPError is caught here (http_get lets it
-    propagate)."""
-    try:
-        status, body = http_get(url, timeout=30)
-        return status, body.decode("utf-8", errors="ignore")
-    except urllib.error.HTTPError as e:
-        return e.code, e.read().decode("utf-8", errors="ignore")
-    except Exception as e:  # noqa: BLE001 - network errors are recorded
-        return 0, str(e)
+def _brickset_get(url, retries=3):
+    """GET a Brickset page, with a polite pause and retries on 429.
+
+    Brickset rate-limits rapid sequential requests (the Dec 5, 2026
+    Actions run got HTTP 429 after a handful of fast fetches from the
+    runner's shared IP), so every request waits ~2s first and a 429
+    is retried up to 3 times with backoff (5s, 15s, 45s). Returns
+    (status, text); status 0 on a network error, 429 when the retries
+    are exhausted.
+    """
+    for attempt in range(retries + 1):
+        if attempt:
+            time.sleep(5 * 3 ** (attempt - 1))  # 5s, 15s, 45s
+        else:
+            time.sleep(2)  # polite pause before every request
+        try:
+            status, body = http_get(url, timeout=30)
+            if status == 429 and attempt < retries:
+                log(f"  brickset: HTTP 429 for {url} — retrying "
+                    f"(attempt {attempt + 2} of {retries + 1})")
+                continue
+            return status, body.decode("utf-8", errors="ignore")
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < retries:
+                log(f"  brickset: HTTP 429 for {url} — retrying "
+                    f"(attempt {attempt + 2} of {retries + 1})")
+                continue
+            return e.code, e.read().decode("utf-8", errors="ignore")
+        except Exception as e:  # noqa: BLE001 - network errors are recorded
+            return 0, str(e)
+    return 429, ""
 
 
 def parse_brickset_theme_links(html_text, now=None):

@@ -183,6 +183,47 @@ def test_brickset_month_page():
           [(s["set_number"], s["exit_date"]) for s in sets])
 
 
+def test_brickset_retry_on_429():
+    # 429 twice, then a good page: retried with backoff, eventually
+    # returns the page. Sleeps are faked (recorded, not waited).
+    calls = {"n": 0}
+    sleeps = []
+
+    def fake_http_get(url, timeout=30):
+        calls["n"] += 1
+        if calls["n"] <= 2:
+            return 429, b""
+        return 200, BRICKSET_MONTH_HTML.encode("utf-8")
+
+    real_http_get = ft.http_get
+    real_sleep = ft.time.sleep
+    ft.http_get = fake_http_get
+    ft.time.sleep = lambda s: sleeps.append(s)
+    try:
+        status, text = ft._brickset_get(
+            "https://brickset.com/sets/retiringin-2026-12")
+        assert status == 200, f"got HTTP {status}"
+        assert "Tranquil Garden" in text, "page body not returned"
+        assert calls["n"] == 3, f"expected 3 attempts: {calls}"
+        assert sleeps == [2, 5, 15], f"unexpected sleep pattern: {sleeps}"
+        # 429 every time: gives up after the retries, status 429.
+        calls["n"] = 0
+
+        def always_429(url, timeout=30):
+            calls["n"] += 1
+            return 429, b""
+
+        ft.http_get = always_429
+        status, _ = ft._brickset_get(
+            "https://brickset.com/sets/retiringin-2026-12")
+        assert status == 429, f"got HTTP {status}"
+        assert calls["n"] == 4, f"expected 4 attempts: {calls}"
+    finally:
+        ft.http_get = real_http_get
+        ft.time.sleep = real_sleep
+    print("brickset 429 retry: PASS")
+
+
 def test_brickset_fetch_and_cache():
     calls = []
 
@@ -358,6 +399,7 @@ if __name__ == "__main__":
     test_brickset_theme_links()
     test_metadata_url_and_code_filtering()
     test_brickset_month_page()
+    test_brickset_retry_on_429()
     test_brickset_fetch_and_cache()
     test_kdx_enthusiasm_table()
     test_kdx_against_table()

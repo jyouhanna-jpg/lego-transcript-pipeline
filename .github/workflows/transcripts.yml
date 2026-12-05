@@ -13,6 +13,11 @@ on:
     # Every 3 days at 09:00 UTC (04:00 ET / 05:00 EDT).
     - cron: "0 9 */3 * *"
   workflow_dispatch:  # manual "Run workflow" button in the Actions tab
+    inputs:
+      force_brickset:
+        description: "Ignore the 7-day Brickset cache and re-fetch the retiring universe"
+        type: boolean
+        default: false
 
 permissions:
   contents: write  # needed to commit state.json + docs/picks.json back
@@ -39,7 +44,7 @@ jobs:
           # on yt-dlp + Invidious only — the key is never printed or
           # committed anywhere.
           SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
-        run: python3 fetch_transcripts.py
+        run: python3 fetch_transcripts.py ${{ inputs.force_brickset && '--force-brickset' || '' }}
 
       - name: Commit state + picks if changed
         run: |
