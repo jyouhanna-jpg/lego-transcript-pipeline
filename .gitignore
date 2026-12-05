@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# NOTE: state.json and docs/picks.json are INTENTIONALLY committed —
+# the workflow reads state.json and publishes picks.json via Pages.

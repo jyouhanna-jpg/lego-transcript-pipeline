@@ -1,0 +1,49 @@
+name: LEGO expert transcripts
+
+# Every 3 days, pull English auto-captions for the 8 LEGO investing
+# experts' newest videos, extract spoken LEGO set-number mentions with a
+# stance (recommends / against / neutral), and publish docs/picks.json
+# for the Base44 app to read via GitHub Pages.
+#
+# Only NEW videos are fetched each run — state.json records every video
+# ID already processed, so a run costs a handful of caption downloads,
+# not 96.
+on:
+  schedule:
+    # Every 3 days at 09:00 UTC (04:00 ET / 05:00 EDT).
+    - cron: "0 9 */3 * *"
+  workflow_dispatch:  # manual "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write  # needed to commit state.json + docs/picks.json back
+
+jobs:
+  transcripts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install yt-dlp
+        run: pip install --upgrade yt-dlp
+
+      - name: Fetch transcripts and build picks.json
+        run: python3 fetch_transcripts.py
+
+      - name: Commit state + picks if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state.json docs/picks.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Transcript check $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
