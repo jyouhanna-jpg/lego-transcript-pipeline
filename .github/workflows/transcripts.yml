@@ -34,6 +34,11 @@ jobs:
         run: pip install --upgrade yt-dlp
 
       - name: Fetch transcripts and build picks.json
+        env:
+          # Supadata API key (repo secret). When absent the script runs
+          # on yt-dlp + Invidious only — the key is never printed or
+          # committed anywhere.
+          SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
         run: python3 fetch_transcripts.py
 
       - name: Commit state + picks if changed

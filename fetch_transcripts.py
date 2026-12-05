@@ -37,15 +37,37 @@ Design notes
   video's stance for the set.
 * LEGO set numbers are 4-5 digit standalone tokens. Four-digit years
   (2020-2035) are excluded so "2026 retiring sets" does not become a set.
+* Caption source: the Supadata transcript API
+  (https://api.supadata.ai/v1/transcript) is tried FIRST when the
+  SUPADATA_API_KEY environment variable is set — it fetches from
+  Supadata's own servers, which YouTube does not bot-block the way it
+  blocks GitHub runners (yt-dlp got a hard "Sign in to confirm you're
+  not a bot" on all 96 videos in the Dec 5 run). Only mode=native is
+  ever used: generated transcripts cost 2 credits/minute and would blow
+  the free budget. yt-dlp and Invidious remain as fallbacks.
+* Credit discipline (free plan: 100 credits per billing cycle): a
+  transcript is fetched ONLY for NEW videos whose TITLE looks like a
+  list / ranking / review / deals video, that are not podcasts / lives /
+  vlogs / unboxings, and whose title+description metadata did not already
+  yield a decisive opinion for any set. Usage is tracked in state.json
+  under "supadata_usage" with the cycle reset date (the free-plan cycle
+  resets on the 5th; first reset 2027-01-05, so the current cycle runs
+  Dec 5 2026 – Jan 5 2027). The counter resets when the reset date
+  passes and the date advances by one month. Fetching via Supadata stops
+  at 98 credits per cycle. Screened-out videos are recorded as skipped,
+  not as failures.
 """
 
 import argparse
+import calendar
 import json
 import os
 import re
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.parse
 import urllib.request
 import urllib.error
 import xml.etree.ElementTree as ET
@@ -88,6 +110,54 @@ QUESTION_RE = re.compile(r"^\s*(should|would|is|are|will|can|could|do|does|did|"
 SET_TOKEN_RE = re.compile(r"(?<![\d])(\d{4,5})(?![\d])")
 
 YT_DLP = os.environ.get("YT_DLP", "yt-dlp")
+
+# ---------------------------------------------------------------- supadata --
+
+SUPADATA_BASE = "https://api.supadata.ai/v1"
+SUPADATA_API_KEY = os.environ.get("SUPADATA_API_KEY", "")
+# Free plan is 100 credits per billing cycle; stop at 98 to leave margin.
+SUPADATA_CYCLE_CAP = 98
+# First cycle reset, from the Supadata dashboard ("Credits reset on
+# 01/05/2027"). The cycle runs Dec 5 2026 – Jan 5 2027, then the 5th
+# of each month after that.
+SUPADATA_FIRST_RESET = "2027-01-05"
+
+
+def advance_month(date_str):
+    """'2027-01-05' -> '2027-02-05' (day clamped to the target month's
+    length, so a Jan 31 reset becomes Feb 28)."""
+    year, month, day = map(int, date_str.split("-"))
+    month += 1
+    if month > 12:
+        month, year = 1, year + 1
+    last_day = calendar.monthrange(year, month)[1]
+    return f"{year:04d}-{month:02d}-{min(day, last_day):02d}"
+
+
+def supadata_cycle(state):
+    """Return (credits_used, cycle_reset_date) for the current Supadata
+    billing cycle, rolling the counter forward if the reset date has
+    passed. Usage lives in state.json under "supadata_usage" as
+    {"cycle_reset": "YYYY-MM-DD", "used": N}. A fresh state starts in
+    the Dec 5 2026 – Jan 5 2027 cycle."""
+    usage = state.setdefault("supadata_usage", {})
+    reset = usage.get("cycle_reset") or SUPADATA_FIRST_RESET
+    used = usage.get("used", 0)
+    now = datetime.now(timezone.utc)
+    while True:
+        try:
+            reset_dt = datetime.strptime(reset, "%Y-%m-%d").replace(
+                tzinfo=timezone.utc)
+        except ValueError:
+            reset, reset_dt = SUPADATA_FIRST_RESET, datetime(
+                2027, 1, 5, tzinfo=timezone.utc)
+        if now < reset_dt:
+            break
+        used = 0
+        reset = advance_month(reset)
+    usage["cycle_reset"] = reset
+    usage["used"] = used
+    return used, reset
 
 
 # ------------------------------------------------------------- utilities ---
@@ -262,7 +332,202 @@ def analyse_transcript(text):
     return result
 
 
+# --------------------------------------------------------------- screening --
+
+# Title words that mark a video as a list / ranking / review / deals video
+# — the kind that actually names set numbers out loud.
+SCREEN_INCLUDE_RE = re.compile(
+    r"\b(top|best|rank\w*|retiring|deals?|picks?|buy|avoid|worst|"
+    r"underperform\w*|review\w*|worth|invest\w*)\b",
+    re.IGNORECASE,
+)
+
+# Title words that mark a video as a format that rarely names sets
+# (podcasts, livestreams, vlogs, unboxings, Q&As).
+SCREEN_EXCLUDE_RE = re.compile(
+    r"\b(podcast|live|vlog|unboxing|q&a|q and a)\b",
+    re.IGNORECASE,
+)
+
+
+def metadata_has_decisive_opinion(text):
+    """True if title+description text already yields a decisive
+    (recommends / against) opinion for any set — then a transcript
+    would add nothing worth a credit."""
+    if not text:
+        return False
+    sets = analyse_transcript(text)
+    return any(stance != "neutral" for stance in sets.values())
+
+
+def screen_video(title, metadata_text):
+    """Credit-discipline screen for transcript fetches.
+
+    Returns (passes, reason). 'reason' is "" when it passes, else a
+    short explanation recorded in the run output.
+    """
+    if SCREEN_EXCLUDE_RE.search(title or ""):
+        return False, "screened out: title (podcast/live/vlog/unboxing)"
+    if not SCREEN_INCLUDE_RE.search(title or ""):
+        return False, ("screened out: title (not a list/ranking/review/"
+                       "deals video)")
+    if metadata_has_decisive_opinion(metadata_text or ""):
+        return False, "screened out: metadata already decisive"
+    return True, ""
+
+
 # ------------------------------------------------------- caption fetching --
+
+class SupadataDisabled(Exception):
+    """Raised when Supadata must not be called again this run
+    (auth failure or quota/rate-limit)."""
+
+
+def supadata_parse_response(body):
+    """Extract plain transcript text from a Supadata /transcript
+    response body (bytes). Handles:
+      * plain text (text=true) — returned as-is
+      * {"content": "..."} / {"transcript": "..."} / {"text": "..."}
+      * {"chunks": [{"text": "..."}, ...]} (text=false)
+      * {"data": {...}} wrapper around any of the above
+    Returns (text, error). error is "" on success, "async job pending"
+    when the body only carries a jobId, or "api error: ..." when the
+    body carries an error/message field.
+    """
+    text = body.decode("utf-8", errors="ignore")
+    stripped = text.strip()
+    if not stripped:
+        return "", "empty response"
+    if not stripped.startswith("{"):
+        return stripped, ""
+    try:
+        data = json.loads(stripped)
+    except json.JSONDecodeError:
+        return stripped, ""
+    if isinstance(data, dict) and isinstance(data.get("data"), dict):
+        data = data["data"]
+    if isinstance(data, dict):
+        for key in ("content", "transcript", "text"):
+            value = data.get(key)
+            if isinstance(value, str) and value.strip():
+                return value.strip(), ""
+        chunks = data.get("chunks")
+        if isinstance(chunks, list):
+            parts = []
+            for chunk in chunks:
+                if isinstance(chunk, dict):
+                    part = chunk.get("text", "")
+                    if part:
+                        parts.append(part)
+                elif isinstance(chunk, str):
+                    parts.append(chunk)
+            joined = " ".join(parts).strip()
+            if joined:
+                return joined, ""
+        if data.get("jobId"):
+            return "", "async job pending"
+        for key in ("error", "message"):
+            value = data.get(key)
+            if isinstance(value, str) and value.strip():
+                return "", f"api error: {value.strip()[:200]}"
+    return "", "no transcript text in response"
+
+
+def _looks_like_no_transcript(body_text):
+    """True when a Supadata error body says the video has no (native)
+    transcript — as opposed to a failure of the request itself."""
+    low = body_text.lower()
+    return ("no transcript" in low or "transcript not" in low
+            or "not found" in low or "no captions" in low)
+
+
+def supadata_request(api_key, url, timeout=60):
+    """One GET to Supadata with the key header.
+    Returns (http_status, body_bytes); status 0 on a network error."""
+    req = urllib.request.Request(url, headers={
+        "x-api-key": api_key,
+        "User-Agent": "lego-transcript-pipeline/1.0",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.status, resp.read()
+    except urllib.error.HTTPError as e:
+        return e.code, e.read()
+    except Exception as e:  # noqa: BLE001 - network errors are recorded
+        return 0, str(e).encode("utf-8", errors="ignore")
+
+
+def supadata_transcript(video_id, api_key):
+    """Fetch one video's native captions via Supadata (mode=native only).
+
+    Returns (text, source_label, error, credits_used, no_native).
+    credits_used is 1 on a successful native transcript, else 0.
+    no_native is True when the video simply has no native captions —
+    the caller records it as skipped (0 credits spent), not as a failure.
+    Raises SupadataDisabled on auth/quota errors so the caller stops
+    calling Supadata for the rest of the run. Never uses mode=generate
+    or mode=auto: generated transcripts cost 2 credits/minute.
+    """
+    video_url = f"https://www.youtube.com/watch?v={video_id}"
+    query = urllib.parse.urlencode({
+        "url": video_url, "lang": "en", "text": "true", "mode": "native",
+    })
+    status, body = supadata_request(
+        api_key, f"{SUPADATA_BASE}/transcript?{query}")
+    if status in (401, 403):
+        raise SupadataDisabled(
+            f"supadata auth failed (HTTP {status}): "
+            f"{body.decode('utf-8', errors='ignore')[:200]}")
+    if status == 429:
+        raise SupadataDisabled(
+            f"supadata rate-limited/quota (HTTP 429): "
+            f"{body.decode('utf-8', errors='ignore')[:200]}")
+    if status == 404:
+        return "", None, "", 0, True
+    if status == 202:
+        # Async job — poll the job endpoint for up to ~2 minutes.
+        try:
+            job = json.loads(body.decode("utf-8", errors="ignore"))
+            job_id = job.get("jobId") or (job.get("data") or {}).get("jobId")
+        except json.JSONDecodeError:
+            job_id = None
+        if not job_id:
+            return "", None, "supadata: HTTP 202 without a jobId", 0, False
+        deadline = time.time() + 120
+        while time.time() < deadline:
+            time.sleep(10)
+            status2, body2 = supadata_request(
+                api_key, f"{SUPADATA_BASE}/transcript/{job_id}")
+            if status2 in (401, 403):
+                raise SupadataDisabled(
+                    "supadata auth failed polling job "
+                    f"(HTTP {status2})")
+            if status2 == 429:
+                raise SupadataDisabled("supadata rate-limited polling job")
+            if status2 == 200:
+                text, err = supadata_parse_response(body2)
+                if text:
+                    return text, "supadata native", "", 1, False
+                if "pending" in err:
+                    continue
+                if err.startswith("api error:") and _looks_like_no_transcript(
+                        body2.decode("utf-8", errors="ignore")):
+                    return "", None, "", 0, True
+                return "", None, f"supadata job {job_id}: {err}", 0, False
+        return "", None, (f"supadata: async job {job_id} still pending "
+                          "after 2 min"), 0, False
+    if status != 200:
+        return "", None, (f"supadata HTTP {status}: "
+                          f"{body.decode('utf-8', errors='ignore')[:200]}"), \
+            0, False
+    text, err = supadata_parse_response(body)
+    if text:
+        return text, "supadata native", "", 1, False
+    if err.startswith("api error:") and _looks_like_no_transcript(
+            body.decode("utf-8", errors="ignore")):
+        return "", None, "", 0, True
+    return "", None, f"supadata: {err}", 0, False
+
 
 def yt_dlp_subs(video_id, workdir, player_client=None):
     """Try yt-dlp for one video. Returns (text, source_label, error)."""
@@ -315,32 +580,46 @@ def invidious_subs(video_id):
     return "", None, "invidious: " + " | ".join(tried)
 
 
-def fetch_transcript(video_id):
+def fetch_transcript(video_id, api_key=None):
     """Fetch one video's English auto-caption transcript.
 
-    Returns (text, source_label, failure_reason). Empty text + a reason
-    means all fallbacks failed.
+    Supadata (mode=native) is tried FIRST when api_key is set; then
+    yt-dlp (web → android → ios) and Invidious as fallbacks.
+    Returns (text, source_label, failure_reason, credits_used, no_native).
+    credits_used is 1 only when a Supadata native transcript was
+    returned. no_native means the video has no native captions — the
+    caller records it as skipped, not failed.
+    Raises SupadataDisabled when Supadata must not be called again
+    this run (auth failure / quota).
     """
     methods_tried = []
+    if api_key:
+        text, source, err, credits, no_native = supadata_transcript(
+            video_id, api_key)
+        if text:
+            return text, source, "", credits, False
+        if no_native:
+            return "", None, "", 0, True
+        methods_tried.append(f"supadata: {err}")
     with tempfile.TemporaryDirectory(prefix="subs-") as workdir:
         # (a) yt-dlp, default web client
         text, source, err = yt_dlp_subs(video_id, workdir)
         if text:
-            return text, source, ""
+            return text, source, "", 0, False
         methods_tried.append(f"yt-dlp web: {err}")
         # (b) yt-dlp, android client, then ios client
         for client in ("android", "ios"):
             text, source, err = yt_dlp_subs(video_id, workdir,
                                             player_client=client)
             if text:
-                return text, source, ""
+                return text, source, "", 0, False
             methods_tried.append(f"yt-dlp {client}: {err}")
     # (c) Invidious public instances
     text, source, err = invidious_subs(video_id)
     if text:
-        return text, source, ""
+        return text, source, "", 0, False
     methods_tried.append(err)
-    return "", None, "; ".join(methods_tried)
+    return "", None, "; ".join(methods_tried), 0, False
 
 
 # --------------------------------------------------------- channel videos --
@@ -348,14 +627,18 @@ def fetch_transcript(video_id):
 RSS_NS = {
     "a": "http://www.w3.org/2005/Atom",
     "yt": "http://www.youtube.com/xml/schemas/2015",
+    "media": "http://search.yahoo.com/mrss/",
 }
 
 
 def parse_rss_feed(xml_text, lookback_days=365):
     """Parse a YouTube channel RSS feed (Atom) into video dicts.
 
-    Returns [{video_id, title, published_at}] (newest first, past
-    lookback_days only, capped at 15), or ([], error_reason).
+    Returns [{video_id, title, description, published_at}] (newest
+    first, past lookback_days only, capped at 15), or ([], error_reason).
+    The description (media:description) carries the video's chapter list
+    and any set numbers the creator put in writing — it is the metadata
+    the credit screen checks before spending a transcript credit.
     """
     try:
         root = ET.fromstring(xml_text)
@@ -371,6 +654,12 @@ def parse_rss_feed(xml_text, lookback_days=365):
             continue
         video_id = video_id_el.text.strip()
         title = title_el.text.strip() if title_el is not None and title_el.text else ""
+        description = ""
+        group = entry.find("media:group", RSS_NS)
+        if group is not None:
+            desc_el = group.find("media:description", RSS_NS)
+            if desc_el is not None and desc_el.text:
+                description = desc_el.text.strip()
         published_at = ""
         if published_el is not None and published_el.text:
             try:
@@ -386,6 +675,7 @@ def parse_rss_feed(xml_text, lookback_days=365):
         videos.append({
             "video_id": video_id,
             "title": title,
+            "description": description,
             "published_at": published_at,
         })
     return videos[:15], ""
@@ -394,9 +684,9 @@ def parse_rss_feed(xml_text, lookback_days=365):
 def rss_channel_videos(channel, lookback_days=365):
     """Latest videos for a channel from its YouTube RSS feed.
 
-    Returns ([{video_id, title, published_at}], error_reason).
-    Plain HTTP, no yt-dlp — the feed carries the newest 15 entries with
-    video ID, title and publish date.
+    Returns ([{video_id, title, description, published_at}],
+    error_reason). Plain HTTP, no yt-dlp — the feed carries the newest
+    15 entries with video ID, title and publish date.
     """
     channel_id = channel["channel_id"]
     url = (f"https://www.youtube.com/feeds/videos.xml?"
@@ -418,7 +708,9 @@ def ytdlp_channel_videos(channel, lookback_days=365):
     """Latest videos for a channel via its uploads playlist (yt-dlp).
 
     Fallback when the RSS feed fails or is empty. Returns
-    ([{video_id, title, published_at}], error_reason).
+    ([{video_id, title, description, published_at}], error_reason).
+    The yt-dlp listing carries no description, so metadata for these
+    videos is title-only.
     """
     channel_id = channel["channel_id"]
     uploads = "UU" + channel_id[2:]
@@ -453,6 +745,7 @@ def ytdlp_channel_videos(channel, lookback_days=365):
         videos.append({
             "video_id": video_id,
             "title": title,
+            "description": "",
             "published_at": (published.isoformat() if published
                              else upload_date),
         })
@@ -463,9 +756,9 @@ def channel_videos(channel):
     """Latest videos for a channel: RSS feed first, yt-dlp listing as
     fallback.
 
-    Returns [{video_id, title, published_at}] (newest first), or
-    ([], error_reason). A listing that returns nothing from BOTH methods
-    is reported as an error, not an empty channel.
+    Returns [{video_id, title, description, published_at}] (newest
+    first), or ([], error_reason). A listing that returns nothing from
+    BOTH methods is reported as an error, not an empty channel.
     """
     videos, err = rss_channel_videos(channel)
     if videos:
@@ -495,8 +788,8 @@ def main():
     ap.add_argument("--out", default="docs/picks.json")
     ap.add_argument("--max-new", type=int, default=0,
                     help="Cap on NEW videos to fetch this run (0 = no cap). "
-                         "Useful for staying inside a transcript-API budget "
-                         "if a paid fallback is ever added.")
+                         "An extra brake on Supadata credit use, on top of "
+                         "the title screen and the per-cycle cap.")
     args = ap.parse_args()
 
     config = load_json(args.channels, {"channels": []})
@@ -506,10 +799,20 @@ def main():
     lookback = config.get("lookback_days", 365)
     max_per_channel = config.get("max_videos_per_channel", 15)
 
+    # Supadata billing-cycle usage (free plan: 100 credits/cycle,
+    # cycle resets on the 5th). Rolls forward automatically if the
+    # stored reset date has passed.
+    api_key = SUPADATA_API_KEY
+    cycle_used, cycle_reset = supadata_cycle(state)
+    supadata_disabled = False  # set True on auth/quota errors this run
+    supadata_fetched = 0
+
     opinions = []  # built from state at the end of main (cumulative)
     failures = []
+    skipped = []  # screened-out videos (not failures)
     videos_checked = 0
     transcripts_fetched = 0
+    screened_in = 0
     new_fetched = 0
 
     for channel in config["channels"]:
@@ -543,7 +846,18 @@ def main():
                     age = (datetime.now(timezone.utc) - checked
                            if checked else timedelta(days=99))
                     fail_count = prev.get("fail_count", 1)
-                    if fail_count < 3 and age > timedelta(hours=24):
+                    # If the last failure was a YouTube-side block and
+                    # Supadata is now available, retry immediately via
+                    # the new method instead of waiting out the 24h
+                    # cooldown (which exists to avoid hammering YouTube).
+                    failure_reason = prev.get("failure_reason") or ""
+                    youtube_blocked = any(
+                        token in failure_reason
+                        for token in ("not a bot", "confirm you",
+                                      "429", "Too Many Requests"))
+                    if fail_count < 3 and (
+                            age > timedelta(hours=24)
+                            or (api_key and youtube_blocked)):
                         log(f"  {video_id}: retrying after earlier failure "
                             f"(attempt {fail_count + 1})")
                         del processed[video_id]
@@ -556,8 +870,68 @@ def main():
             if args.max_new and new_fetched >= args.max_new:
                 log(f"  {video_id}: skipped (max-new cap reached)")
                 continue
+            # Credit-discipline screen: only list/ranking/review/deals
+            # videos whose metadata has not already decided any set.
+            metadata_text = " ".join(
+                part for part in (video.get("title", ""),
+                                  video.get("description", "")) if part)
+            passes, screen_reason = screen_video(
+                video.get("title", ""), metadata_text)
+            if not passes:
+                log(f"  {video_id}: {screen_reason}")
+                skipped.append({"video_id": video_id, "creator": creator,
+                                "reason": screen_reason})
+                # Permanent screen (title/metadata do not change) — record
+                # it so the video is not re-evaluated every run.
+                processed[video_id] = {
+                    "creator": creator,
+                    "title": video["title"],
+                    "published_at": video["published_at"],
+                    "checked_at": datetime.now(timezone.utc).isoformat(),
+                    "transcript_source": None,
+                    "sets_found": {},
+                    "screened_out": screen_reason,
+                }
+                continue
+            screened_in += 1
+            # Monthly-cycle Supadata cap: transient — do NOT mark the
+            # video processed, so it is reconsidered next cycle.
+            if api_key and not supadata_disabled and \
+                    cycle_used >= SUPADATA_CYCLE_CAP:
+                reason = (f"screened out: Supadata cycle cap reached "
+                          f"({cycle_used}/{SUPADATA_CYCLE_CAP} credits, "
+                          f"cycle resets {cycle_reset})")
+                log(f"  {video_id}: {reason}")
+                skipped.append({"video_id": video_id, "creator": creator,
+                                "reason": reason})
+                continue
             log(f"  {video_id} {video['title'][:60]!r} — fetching captions")
-            text, source, reason = fetch_transcript(video_id)
+            try:
+                text, source, reason, credits, no_native = fetch_transcript(
+                    video_id,
+                    api_key if not supadata_disabled else None)
+            except SupadataDisabled as e:
+                # Auth/quota: stop calling Supadata for the rest of this
+                # run, then retry this video on the free fallbacks only.
+                supadata_disabled = True
+                log(f"    Supadata disabled for this run: {e}")
+                text, source, reason, credits, no_native = fetch_transcript(
+                    video_id, None)
+            if no_native:
+                log("    no native captions (Supadata) — skipped, "
+                    "0 credits")
+                skipped.append({"video_id": video_id, "creator": creator,
+                                "reason": "supadata: no native captions"})
+                processed[video_id] = {
+                    "creator": creator,
+                    "title": video["title"],
+                    "published_at": video["published_at"],
+                    "checked_at": datetime.now(timezone.utc).isoformat(),
+                    "transcript_source": None,
+                    "sets_found": {},
+                    "screened_out": "supadata: no native captions",
+                }
+                continue
             if not text:
                 log(f"    FAILED: {reason[:160]}")
                 failures.append({"video_id": video_id, "creator": creator,
@@ -577,6 +951,10 @@ def main():
                 continue
             new_fetched += 1
             transcripts_fetched += 1
+            if credits:
+                supadata_fetched += credits
+                cycle_used += credits
+                state["supadata_usage"]["used"] = cycle_used
             sets = analyse_transcript(text)
             processed[video_id] = {
                 "creator": creator,
@@ -626,8 +1004,18 @@ def main():
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "videos_checked": videos_checked,
         "transcripts_fetched": transcripts_fetched,
+        "screened_in": screened_in,
         "opinions": opinions,
         "failures": failures,
+        "skipped": skipped,
+        "supadata": {
+            "key_configured": bool(api_key),
+            "cycle_reset": cycle_reset,
+            "cycle_cap": SUPADATA_CYCLE_CAP,
+            "credits_used_this_cycle": cycle_used,
+            "credits_fetched_this_run": supadata_fetched,
+            "disabled_this_run": supadata_disabled,
+        },
         "notes": ("Opinions come from spoken audio (auto-captions). "
                   "Stance: recommends / against / neutral. "
                   "The Base44 app should merge these with its "
@@ -640,10 +1028,12 @@ def main():
     with open(args.state, "w", encoding="utf-8") as f:
         json.dump(state, f, indent=2, ensure_ascii=False)
 
-    log(f"Done: {videos_checked} videos checked, "
-        f"{transcripts_fetched} transcripts fetched this run, "
-        f"{len(opinions)} opinions, {len(failures)} failures. "
-        f"Wrote {args.out} and {args.state}.")
+    log(f"Done: {videos_checked} videos checked, {screened_in} passed "
+        f"the screen, {transcripts_fetched} transcripts fetched this run "
+        f"({supadata_fetched} via Supadata), {len(opinions)} opinions, "
+        f"{len(failures)} failures, {len(skipped)} skipped. "
+        f"Supadata cycle usage: {cycle_used}/{SUPADATA_CYCLE_CAP} "
+        f"(resets {cycle_reset}). Wrote {args.out} and {args.state}.")
     return 0
 
 

@@ -13,32 +13,57 @@ in spoken audio are missed — and the app cannot fix that itself, because
 YouTube blocks Base44's servers from fetching captions (0 transcripts out
 of 96 videos in five runs, Dec 4–5 2026: watch pages redirect to Google's
 automated-traffic page, timedtext returns empty 200s). This pipeline fetches
-the captions from GitHub's runners instead, where yt-dlp + Invidious
-fallbacks have a much better chance, and hands the app a plain JSON file.
+the captions another way — from Supadata's transcript API, which fetches
+from Supadata's own servers — and hands the app a plain JSON file.
 
 ## How it works
 
 1. **Schedule** — `.github/workflows/transcripts.yml` runs every 3 days
    at 09:00 UTC (04:00 ET) and can also be triggered manually from the
    Actions tab ("Run workflow").
-2. **List videos** — for each of the 8 channels in `channels.json`, yt-dlp
-   reads the uploads playlist and takes the latest 15 videos from the past
-   365 days.
+2. **List videos** — for each of the 8 channels in `channels.json`, the
+   channel's YouTube RSS feed is read (plain HTTP, no yt-dlp — yt-dlp
+   listings returned 0 videos when YouTube throttled the runner) and the
+   latest 15 videos from the past 365 days are taken, with title,
+   description and publish date.
 3. **Only new videos are fetched** — `state.json` records every video ID
    already processed, so each run downloads captions for a handful of new
    videos instead of all ~96. A video that fails (usually a YouTube 429)
    is retried on later runs — up to 3 attempts, at least 24 hours apart —
-   then left alone for 30 days.
-4. **Caption fallbacks, per video, in order:**
-   a. yt-dlp, default web player client
-   b. yt-dlp with `player_client=android` (then `ios`)
-   c. Public Invidious instances (`/api/v1/captions/<video_id>`)
-   
-   A video that fails all three is recorded in the `failures` list and the
-   run continues. The caption text is checked to actually be a caption
-   file before parsing — a blocked request can return an HTML antibot
-   page instead, and parsing that would invent set numbers.
-5. **Parse + stance** — `fetch_transcripts.py` finds standalone 4–5 digit
+   then left alone for 30 days. (If the last failure was a YouTube
+   bot-block and Supadata is now configured, the retry happens on the
+   next run instead of waiting out the 24h cooldown.)
+4. **Credit-discipline screen** — the free Supadata plan is only 100
+   credits per billing cycle, so a transcript is fetched ONLY when all of
+   these hold: the video is new; its TITLE looks like a list / ranking /
+   review / deals video (top, best, ranking, retiring, deals, picks, buy,
+   avoid, worst, underperform, review, worth, invest); it is not a
+   podcast / live / vlog / unboxing / Q&A; and its title+description
+   metadata did not already yield a decisive opinion for any set.
+   Screened-out videos are recorded in the run output as `skipped`, not
+   as failures. Usage is tracked in `state.json` under `supadata_usage`
+   with the cycle reset date (the free-plan cycle resets on the 5th;
+   current cycle Dec 5 2026 – Jan 5 2027) and fetching via Supadata stops
+   at **98 credits per cycle**. Expected use: ~3–8 transcripts per 3-day
+   run, ~30–80 per cycle — inside the free tier.
+5. **Caption sources, per video, in order:**
+   a. **Supadata transcript API** (`GET https://api.supadata.ai/v1/transcript`,
+      `mode=native`, `text=true`) — 1 credit per native transcript.
+      Only `mode=native` is ever used: generated transcripts cost
+      2 credits/minute and would blow the free budget. A video with no
+      native captions is recorded as skipped (0 credits spent).
+   b. yt-dlp, default web player client
+   c. yt-dlp with `player_client=android` (then `ios`)
+   d. Public Invidious instances (`/api/v1/captions/<video_id>`)
+
+   Steps b–d are free fallbacks, but note YouTube currently hard-blocks
+   GitHub runners from yt-dlp with "Sign in to confirm you're not a bot"
+   (0/96 transcripts in the Dec 5 run), so in practice Supadata does the
+   work. A video that fails all methods is recorded in the `failures`
+   list and the run continues. The caption text is checked to actually be
+   a caption file before parsing — a blocked request can return an HTML
+   antibot page instead, and parsing that would invent set numbers.
+6. **Parse + stance** — `fetch_transcripts.py` finds standalone 4–5 digit
    set numbers (4-digit tokens that look like years, 1000–2099, are
    excluded — "the 2005 Turbo Tank" is a year, not set 2005), then
    decides a stance per set per video with the same rules as the Base44
@@ -51,7 +76,7 @@ fallbacks have a much better chance, and hands the app a plain JSON file.
    Question sentences ("Should you buy it?") never count as positive.
    A video reviewing 4–5 sets counts for EACH set named; the newest
    decisive mention inside a video decides that video's stance.
-6. **Publish** — the workflow commits `state.json` and `docs/picks.json`
+7. **Publish** — the workflow commits `state.json` and `docs/picks.json`
    back to the repo. GitHub Pages serves `docs/` as the site root.
    `picks.json` is **cumulative** (built from all of `state.json`), so a
    run whose channel listings are throttled can never blank the feed —
@@ -62,7 +87,14 @@ fallbacks have a much better chance, and hands the app a plain JSON file.
 1. Create a repo (e.g. `lego-transcript-pipeline`) and push this folder.
 2. **Settings → Pages → Build and deployment → Deploy from a branch →
    Branch: `main`, Folder: `/docs`** → Save.
-3. Wait a minute for Pages to deploy, then open the feed URL (below).
+3. **Supadata (free):** create a free account at supadata.ai (100
+   credits per billing cycle, no card), copy the API key, and add it as
+   a repository secret named `SUPADATA_API_KEY` (**Settings → Secrets
+   and variables → Actions → New repository secret**). The workflow
+   passes it to the script as an environment variable; the key is never
+   printed or committed. Without the secret the script still runs, on
+   yt-dlp + Invidious only.
+4. Wait a minute for Pages to deploy, then open the feed URL (below).
    The workflow runs on its schedule after that; or trigger it once
    manually from **Actions → LEGO expert transcripts → Run workflow**.
 
@@ -106,7 +138,19 @@ decides, exactly as the app already does.
   "failures": [
     { "video_id": "eQweP4NUytQ", "creator": "DG Bricks",
       "reason": "yt-dlp web: ... | yt-dlp android: ... | invidious: ..." }
-  ]
+  ],
+  "skipped": [
+    { "video_id": "zXIp8mNCMhQ", "creator": "DG Bricks",
+      "reason": "screened out: title (podcast/live/vlog/unboxing)" }
+  ],
+  "supadata": {
+    "key_configured": true,
+    "cycle_reset": "2027-01-05",
+    "cycle_cap": 98,
+    "credits_used_this_cycle": 4,
+    "credits_fetched_this_run": 4,
+    "disabled_this_run": false
+  }
 }
 ```
 
@@ -133,27 +177,33 @@ pip install yt-dlp
 python3 fetch_transcripts.py            # full run (uses state.json)
 python3 fetch_transcripts.py --max-new 5   # cap new-video fetches
 python3 tests/test_parse.py             # parser/stance tests, no network
+python3 tests/test_rss.py               # RSS listing tests, no network
+python3 tests/test_supadata.py          # Supadata + screening tests, no network
 ```
+
+Local runs without `SUPADATA_API_KEY` set use yt-dlp + Invidious only.
 
 ## Costs
 
 $0. GitHub Actions free tier covers a 3-day schedule easily (the run takes
-a few minutes), and GitHub Pages hosting is free. No API keys, no paid
-transcript service.
+a few minutes), GitHub Pages hosting is free, and Supadata's free plan is
+100 credits per billing cycle (1 credit per native transcript). The
+pipeline stops at 98 credits per cycle and is designed to use ~30–80, so
+nothing here should ever need a card.
 
 ## Known risks
 
-* **YouTube 429 on datacenter IPs.** GitHub Actions runners are datacenter
-  IPs, and YouTube increasingly blocks them — but the block is
-  **intermittent, not total**. Tested Dec 5, 2026 from this VM: the first
-  run fetched 12 of 15 DG Bricks transcripts via plain yt-dlp; repeated
-  runs from the same IP then got progressively throttled (playlist
-  listings returning 0 videos). The pipeline mitigates this with three
-  fetch methods per video, retries of failed videos on later runs (3
-  attempts, 24h apart), and a cumulative `picks.json` that a bad run
-  cannot blank. If 429s become routine, the next step is a transcript API
-  (e.g. Supadata, free tier 100 transcripts/month — enough if only new
-  videos are fetched) or running the script from a residential IP.
+* **YouTube bot-check on datacenter IPs.** GitHub Actions runners are
+  datacenter IPs, and YouTube now hard-blocks yt-dlp there with "Sign in
+  to confirm you're not a bot" (0/96 transcripts in the Dec 5, 2026 run).
+  That is why Supadata — which fetches from its own servers — is the
+  primary caption source. If Supadata ever stops working, the fallbacks
+  (yt-dlp, Invidious) are still tried, and a run from a residential IP
+  remains an option.
+* **Supadata free-tier budget.** 100 credits per billing cycle, cycle
+  resets on the 5th. The title screen + 98-credit cap keep usage inside
+  the free tier; if the cap is ever hit mid-cycle, the run logs it and
+  the remaining videos wait for the next cycle.
 * **Invidious instances come and go.** The instance list in
   `fetch_transcripts.py` (`INVIDIOUS_INSTANCES`) may need updating if an
   instance goes offline; the script tries them in order and logs which
