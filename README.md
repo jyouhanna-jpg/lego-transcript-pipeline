@@ -107,7 +107,16 @@ from Supadata's own servers — and hands the app a plain JSON file.
    passes it to the script as an environment variable; the key is never
    printed or committed. Without the secret the script still runs, on
    yt-dlp + Invidious only.
-4. Wait a minute for Pages to deploy, then open the feed URL (below).
+4. **eBay sold prices (free):** create a free eBay developer account
+   at developer.ebay.com, create a Production application (named
+   "Lego Dashboard"), and add its App ID as a repository secret
+   named `EBAY_APP_ID` (same Secrets page as above). The workflow
+   passes it to the script as an environment variable; the App ID is
+   never printed or committed. Without the secret the script skips
+   resale fetching entirely and `picks.json` simply has no `resale`
+   entries. BrickEconomy is deliberately NOT used — the user does not
+   trust its data.
+5. Wait a minute for Pages to deploy, then open the feed URL (below).
    The workflow runs on its schedule after that; or trigger it once
    manually from **Actions → LEGO expert transcripts → Run workflow**.
 
@@ -181,6 +190,14 @@ decides, exactly as the app already does.
       "creators": ["Brick Domain", "KDX Bricks Analytics"],
       "decisive": "against" }
   ],
+  "resale": [
+    { "set_number": "10345", "sold_median_usd": 72.0, "sold_count": 42,
+      "sold_min_usd": 55.0, "sold_max_usd": 110.0,
+      "sample_start": "2026-10-01T00:00:00.000Z",
+      "sample_end": "2026-12-04T00:00:00.000Z",
+      "fetched_at": "2026-12-05T15:00:00+00:00" }
+  ],
+  "ebay": { "key_configured": true, "sets_with_data": 117 },
   "skipped": [
     { "video_id": "zXIp8mNCMhQ", "creator": "DG Bricks",
       "reason": "screened out: title (podcast/live/vlog/unboxing)" }
@@ -196,7 +213,7 @@ decides, exactly as the app already does.
 }
 ```
 
-### The three wider feeds (added Dec 5, 2026)
+### The four wider feeds (added Dec 5, 2026)
 
 The app's set universe was only ~20 sets from LEGO.com's Last Chance
 list, while the experts mention hundreds of sets. Three extra sections
@@ -233,6 +250,21 @@ credits:
   boilerplate is filtered out before analysis — URLs are stripped
   (affiliate links carry tracking codes like `?eeid=44749`) and a
   number glued to letters (`KEVIN97954`) never counts as a set.
+- **`resale`** — eBay sold prices (Finding API `findCompletedItems`,
+  free App ID from the `EBAY_APP_ID` repo secret). Only for
+  retiring-universe sets the experts mention — the sets shown on buy
+  cards (117 of them, Dec 5, 2026). Per set: median / count / min /
+  max of the most recent sold listings whose title names the set as a
+  standalone token, USD only, plus the sample's date range.
+  `sold_count` 0 with null prices means no qualifying sold listings
+  were found, not missing data. Cached 7 days in `state.json`; a
+  failed re-fetch keeps the last good values. Sort order is
+  `EndTimeSoonest` (ascending end time — there is no descending
+  end-time sort), so the code fetches page 1 to learn the page count
+  and then the last page, which holds the most recently ended items.
+  Caveat: for Best Offer sales eBay reports the listed price, not the
+  accepted offer price. BrickEconomy is deliberately not used — the
+  user does not trust its data.
 
 ## Channels
 
@@ -260,6 +292,7 @@ python3 tests/test_parse.py             # parser/stance tests, no network
 python3 tests/test_rss.py               # RSS listing tests, no network
 python3 tests/test_supadata.py          # Supadata + screening tests, no network
 python3 tests/test_articles.py          # article heading parser + cache tests, no network
+python3 tests/test_ebay.py               # eBay sold-price parser/stats/cache tests, no network
 ```
 
 Local runs without `SUPADATA_API_KEY` set use yt-dlp + Invidious only.
@@ -302,6 +335,15 @@ nothing here should ever need a card.
   article wiring stays in place, so Investabrick opinions will appear
   automatically if Cloudflare ever lets a fetch through. Supadata is
   deliberately NOT used for articles (it costs credits).
+* **eBay Finding API is deprecated and could die.** `findCompletedItems`
+  was deprecated in 2020; a 2026 post claims eBay retired the Finding
+  API in Feb 2025, but the endpoint still answers (HTTP 418 with a
+  bad App ID, verified Dec 5, 2026). Any failure is recorded in
+  `picks.json` `failures` and never breaks the rest of the run; the
+  app should treat a missing `resale` section as "no sold data", not
+  an error. The free tier is 5,000 calls/day; this pipeline makes at
+  most ~2 calls per set for ~117 sets per weekly refresh, so the cap
+  is never close.
 * **yt-dlp breaks occasionally** when YouTube changes its player. The
   workflow installs the latest yt-dlp on every run (`pip install --upgrade
   yt-dlp`), which is usually the fix.

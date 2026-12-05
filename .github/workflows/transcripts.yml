@@ -18,6 +18,10 @@ on:
         description: "Ignore the 7-day Brickset cache and re-fetch the retiring universe"
         type: boolean
         default: false
+      force_ebay:
+        description: "Ignore the 7-day eBay cache and re-fetch sold prices"
+        type: boolean
+        default: false
 
 permissions:
   contents: write  # needed to commit state.json + docs/picks.json back
@@ -44,7 +48,11 @@ jobs:
           # on yt-dlp + Invidious only — the key is never printed or
           # committed anywhere.
           SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
-        run: python3 fetch_transcripts.py ${{ inputs.force_brickset && '--force-brickset' || '' }}
+          # eBay Finding API App ID (repo secret, free developer key).
+          # When absent the script skips resale fetching entirely —
+          # the key is never printed or committed anywhere.
+          EBAY_APP_ID: ${{ secrets.EBAY_APP_ID }}
+        run: python3 fetch_transcripts.py ${{ inputs.force_brickset && '--force-brickset' || '' }} ${{ inputs.force_ebay && '--force-ebay' || '' }}
 
       - name: Commit state + picks if changed
         run: |

@@ -67,7 +67,7 @@ Design notes
   parsed results are cached in state.json and re-fetched at most once
   every 7 days; a failed re-fetch keeps the last good parse. Supadata
   is never used for articles (it costs credits).
-* Three wider data feeds (all free, stdlib only, no credits):
+* Four wider data feeds (all free, stdlib only, no credits):
     - "retiring_universe": Brickset's retiring-soon list — the
       byexitdate index gives per-theme month lists; only months from
       the current month onward are fetched (a theme list never
@@ -85,6 +85,16 @@ Design notes
       mention it, with the newest decisive stance (or null). Only
       5-digit numbers: 4-digit tokens are spoken prices misread as
       set numbers and never appear here.
+    - "resale": eBay sold prices (Finding API findCompletedItems,
+      free App ID from the EBAY_APP_ID env var / repo secret). Only
+      for retiring-universe sets the experts mention — the sets shown
+      on buy cards. Median / count / min / max of the most recent
+      sold listings whose title names the set as a standalone token,
+      USD only. Cached 7 days; a failed re-fetch keeps the last good
+      values. The API was deprecated in 2020 and could die without
+      notice: any failure is recorded and never breaks the rest of
+      the run. BrickEconomy is deliberately NOT used (the user does
+      not trust its data).
 """
 
 import argparse
@@ -93,6 +103,7 @@ import html
 import json
 import os
 import re
+import statistics
 import subprocess
 import sys
 import tempfile
@@ -1501,6 +1512,292 @@ def build_mentioned_sets(state):
     return result
 
 
+# ------------------------------------------------------- ebay sold prices ---
+
+# eBay sold prices (Finding API findCompletedItems) — the resale-value
+# source. The user does not trust BrickEconomy's data, so this is the
+# only resale source. Free developer App ID, read ONLY from the
+# EBAY_APP_ID environment variable (repo secret in Actions); the value
+# is never printed, logged, or committed. The App ID goes in the
+# X-EBAY-SOA-SECURITY-APPNAME header, not the URL, so it cannot leak
+# into a logged request line.
+#
+# sortOrder: EndTimeSoonest is valid (verified against the Finding API
+# docs) and sorts by end time ASCENDING — oldest-ended first. There is
+# no descending end-time sort, so to get the MOST RECENT sold
+# listings the code fetches page 1 (to learn totalPages) and then the
+# LAST page, which holds the most recently ended items.
+#
+# Deprecated since 2020 and could die without notice (a 2026 post
+# even claims eBay retired the Finding API in Feb 2025 — the endpoint
+# still answers, HTTP 418 with no/invalid App ID). Treat it as a
+# best-effort source: any failure is recorded and never breaks
+# transcripts, articles, universe, or KDX. An auth error (HTTP 418,
+# or an errorMessage naming the App ID) stops eBay calls for the rest
+# of the run. Known limitation: for Best Offer sales eBay reports the
+# LISTED price, not the accepted offer price, so the median is of
+# listed sold prices.
+EBAY_FINDING_URL = ("https://svcs.ebay.com/services/search/"
+                    "FindingService/v1")
+EBAY_APP_ID = os.environ.get("EBAY_APP_ID", "")
+EBAY_REFETCH_DAYS = 7
+EBAY_MAX_SAMPLE = 100  # most recent qualifying sold listings per set
+
+
+class EbayAuthError(Exception):
+    """eBay rejected the App ID. Stop all eBay calls for this run."""
+
+
+def _ebay_get(params, app_id, timeout=30, retries=2):
+    """One Finding API GET; return the parsed JSON dict.
+
+    Raises EbayAuthError on HTTP 418 or an App ID error message, and
+    RuntimeError on other failures (after retrying 429/5xx).
+    """
+    query = urllib.parse.urlencode(params)
+    req = urllib.request.Request(
+        EBAY_FINDING_URL + "?" + query,
+        headers={
+            "X-EBAY-SOA-SECURITY-APPNAME": app_id,
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) "
+                          "AppleWebKit/537.36 (KHTML, like Gecko) "
+                          "Chrome/120.0 Safari/537.36",
+        })
+    last_err = None
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                body = resp.read()
+            break
+        except urllib.error.HTTPError as e:
+            # 418 is eBay's answer to a missing/invalid App ID
+            # (verified live Dec 5, 2026, with a dummy key: empty
+            # body, HTTP 418). Do not retry it.
+            if e.code == 418:
+                raise EbayAuthError(
+                    "eBay rejected the App ID (HTTP 418). Check that "
+                    "EBAY_APP_ID is a Production App ID.")
+            last_err = RuntimeError(f"eBay HTTP {e.code}")
+            if e.code in (429, 500, 502, 503, 504) and \
+                    attempt < retries:
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise last_err
+        except urllib.error.URLError as e:
+            last_err = RuntimeError(f"eBay request failed: {e}")
+            if attempt < retries:
+                time.sleep(5 * (attempt + 1))
+                continue
+            raise last_err
+    try:
+        payload = json.loads(body.decode("utf-8", "replace"))
+    except (ValueError, UnicodeDecodeError) as e:
+        raise RuntimeError(f"eBay returned unparseable JSON: {e}")
+    # Application-level errors come back as HTTP 200 with errorMessage.
+    errors = payload.get("errorMessage") or []
+    if errors:
+        msgs = []
+        for err in errors:
+            for item in err.get("error") or []:
+                msg = (item.get("message") or [""])[0]
+                if msg:
+                    msgs.append(msg)
+        text = "; ".join(msgs) or "eBay API error (no message)"
+        lowered = text.lower()
+        if any(token in lowered for token in
+               ("app id", "appid", "app-id", "authentication",
+                "authoriz")):
+            raise EbayAuthError(f"eBay rejected the App ID: {text}")
+        raise RuntimeError(f"eBay API error: {text}")
+    return payload
+
+
+def parse_ebay_items(payload):
+    """Extract sold listings from a findCompletedItems JSON payload.
+
+    Returns [{title, price_usd, currency, end_time}] — price_usd is
+    None when the listing has no parseable price, end_time is the raw
+    listingInfo endTime string (ISO, sorts lexicographically).
+    """
+    items = []
+    try:
+        raw = payload["findCompletedItemsResponse"][0]["searchResult"][0]
+    except (KeyError, IndexError, TypeError):
+        return items
+    for item in raw.get("item") or []:
+        title = (item.get("title") or [""])[0]
+        price = None
+        currency = None
+        try:
+            current = (item.get("sellingStatus") or [{}])[0] \
+                .get("currentPrice") or [{}]
+            price_raw = current[0].get("__value__")
+            currency = current[0].get("@currencyId")
+            if price_raw is not None:
+                price = float(price_raw)
+        except (ValueError, TypeError, IndexError, KeyError):
+            price = None
+        end_time = ""
+        try:
+            end_time = (item.get("listingInfo") or [{}])[0] \
+                .get("endTime") or [""]
+            end_time = end_time[0]
+        except (IndexError, TypeError, KeyError):
+            end_time = ""
+        items.append({"title": title, "price_usd": price,
+                      "currency": currency, "end_time": end_time or ""})
+    return items
+
+
+def ebay_sold_items(set_number, app_id):
+    """Most recent sold listings for one set (raw, unfiltered).
+
+    Page 1 first (to learn totalPages), then the last page, which in
+    EndTimeSoonest order holds the most recently ended items. Returns
+    the last page's items (or page 1's when there is only one page).
+    """
+    base = {
+        "OPERATION-NAME": "findCompletedItems",
+        "SERVICE-VERSION": "1.13.0",
+        "RESPONSE-DATA-FORMAT": "JSON",
+        "GLOBAL-ID": "EBAY-US",
+        "keywords": f"LEGO {set_number}",
+        "sortOrder": "EndTimeSoonest",
+        "paginationInput.entriesPerPage": "100",
+        "itemFilter(0).name": "SoldItemsOnly",
+        "itemFilter(0).value": "true",
+    }
+    payload = _ebay_get(base, app_id)
+    total_pages = 1
+    try:
+        page_out = payload["findCompletedItemsResponse"][0] \
+            .get("paginationOutput") or [{}]
+        # eBay JSON wraps every scalar in a one-element list.
+        raw_pages = page_out[0].get("totalPages") or ["1"]
+        total_pages = int(raw_pages[0])
+    except (KeyError, IndexError, TypeError, ValueError):
+        total_pages = 1
+    if total_pages <= 1:
+        return parse_ebay_items(payload)
+    time.sleep(0.2)  # be polite between paged calls
+    last = dict(base)
+    last["paginationInput.pageNumber"] = str(total_pages)
+    payload = _ebay_get(last, app_id)
+    return parse_ebay_items(payload)
+
+
+def ebay_resale_stats(set_number, app_id):
+    """Sold-price stats for one set from its most recent sold listings.
+
+    Only listings whose title names the set as a standalone token
+    count (same token rule as the rest of the pipeline — a keyword
+    search for "LEGO 10345" also returns part lots and wrong sets),
+    and only USD prices. Returns the stats dict (sold_count 0 and
+    null prices when nothing qualifies).
+    """
+    items = ebay_sold_items(set_number, app_id)
+    qualifying = []
+    for item in items:
+        if item["price_usd"] is None or item["currency"] != "USD":
+            continue
+        if set_number not in sentence_set_tokens(item["title"]):
+            continue
+        qualifying.append(item)
+    qualifying.sort(key=lambda it: it["end_time"] or "", reverse=True)
+    sample = qualifying[:EBAY_MAX_SAMPLE]
+    if not sample:
+        return {"set_number": set_number, "sold_median_usd": None,
+                "sold_count": 0, "sold_min_usd": None,
+                "sold_max_usd": None, "sample_start": None,
+                "sample_end": None}
+    prices = sorted(it["price_usd"] for it in sample)
+    ends = sorted(it["end_time"] for it in sample if it["end_time"])
+    return {"set_number": set_number,
+            "sold_median_usd": round(statistics.median(prices), 2),
+            "sold_count": len(sample),
+            "sold_min_usd": round(prices[0], 2),
+            "sold_max_usd": round(prices[-1], 2),
+            "sample_start": ends[0] if ends else None,
+            "sample_end": ends[-1] if ends else None}
+
+
+def fetch_ebay_resale(state, target_sets, app_id, force=False,
+                      fetch_fn=None):
+    """Fetch eBay sold-price stats for the target sets (cached 7 days).
+
+    Returns (resale_opinions, failures). Opinions are built from the
+    state cache, so a failed re-fetch never blanks the feed — the last
+    good values are kept, with their old fetched_at, so the next run
+    retries. A set with zero qualifying sold listings is emitted with
+    sold_count 0 and null prices (the app needs to know "no sold
+    data", not silence). With no App ID configured, no fetching
+    happens at all — cached values are still published.
+    """
+    if fetch_fn is None:
+        fetch_fn = ebay_resale_stats
+    cache = state.setdefault("ebay_resale", {})
+    now = datetime.now(timezone.utc)
+    failures = []
+    auth_failed = False
+    if not app_id:
+        log("  eBay: no EBAY_APP_ID set — skipping resale fetching")
+    else:
+        for set_number in target_sets:
+            cached = cache.get(set_number) or {}
+            if not force and cached.get("fetched_at") and \
+                    cached.get("sold_count") is not None:
+                try:
+                    fetched = datetime.fromisoformat(cached["fetched_at"])
+                    if fetched.tzinfo is None:
+                        fetched = fetched.replace(tzinfo=timezone.utc)
+                    if now - fetched < timedelta(days=EBAY_REFETCH_DAYS):
+                        continue  # fresh enough — reuse the cached stats
+                except (ValueError, TypeError):
+                    pass
+            try:
+                stats = fetch_fn(set_number, app_id)
+            except EbayAuthError as e:
+                log(f"  eBay: auth failed — {e} (stopping eBay calls)")
+                failures.append({"video_id": None, "creator": "eBay",
+                                 "reason": str(e)[:500]})
+                auth_failed = True
+                break
+            except Exception as e:  # per-set failure: keep old values
+                reason = f"eBay sold-price fetch failed for {set_number}: {e}"
+                log(f"  eBay {set_number}: FAILED — {e}")
+                failures.append({"video_id": None, "creator": "eBay",
+                                 "reason": reason[:500]})
+                if cached.get("sold_count") is not None:
+                    cached["fetch_failed"] = True
+                    cached["failure_reason"] = str(e)[:500]
+                continue
+            cache[set_number] = dict(stats)
+            cache[set_number]["fetched_at"] = now.isoformat()
+            cache[set_number].pop("fetch_failed", None)
+            cache[set_number].pop("failure_reason", None)
+            log(f"  eBay {set_number}: {stats['sold_count']} sold, "
+                f"median ${stats['sold_median_usd']}")
+    opinions = []
+    for set_number, entry in cache.items():
+        if entry.get("sold_count") is None:
+            continue  # fetch failed with no prior good values
+        opinions.append({
+            "set_number": set_number,
+            "sold_median_usd": entry.get("sold_median_usd"),
+            "sold_count": entry.get("sold_count"),
+            "sold_min_usd": entry.get("sold_min_usd"),
+            "sold_max_usd": entry.get("sold_max_usd"),
+            "sample_start": entry.get("sample_start"),
+            "sample_end": entry.get("sample_end"),
+            "fetched_at": entry.get("fetched_at", ""),
+        })
+    opinions.sort(key=lambda o: o["set_number"])
+    if auth_failed:
+        log("  eBay: auth failed this run — cached values published, "
+            "no new fetching")
+    return opinions, failures
+
+
 # ------------------------------------------------------------------ main ---
 
 def load_json(path, default):
@@ -1525,6 +1822,9 @@ def main():
     ap.add_argument("--force-brickset", action="store_true",
                     help="Ignore the 7-day Brickset cache and re-fetch the "
                          "retiring universe now.")
+    ap.add_argument("--force-ebay", action="store_true",
+                    help="Ignore the 7-day eBay cache and re-fetch sold "
+                         "prices now.")
     args = ap.parse_args()
 
     config = load_json(args.channels, {"channels": []})
@@ -1816,6 +2116,19 @@ def main():
     # Buzz ranking across every opinion source the pipeline has.
     mentioned_sets = build_mentioned_sets(state)
 
+    # eBay sold prices — only for retiring-universe sets the experts
+    # mention (the sets shown on buy cards). Cached 7 days; a dead
+    # eBay API never breaks the rest of the run. No App ID configured
+    # means no fetching (cached values, if any, are still published).
+    universe_numbers = {u.get("set_number")
+                        for u in retiring_universe}
+    ebay_targets = [m["set_number"] for m in mentioned_sets
+                    if m["set_number"] in universe_numbers]
+    log(f"Fetching eBay sold prices for {len(ebay_targets)} sets...")
+    resale, ebay_failures = fetch_ebay_resale(
+        state, ebay_targets, EBAY_APP_ID, force=args.force_ebay)
+    failures.extend(ebay_failures)
+
     output = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "videos_checked": videos_checked,
@@ -1826,8 +2139,13 @@ def main():
         "retiring_universe": retiring_universe,
         "kdx_enthusiasm": kdx_enthusiasm,
         "mentioned_sets": mentioned_sets,
+        "resale": resale,
         "failures": failures,
         "skipped": skipped,
+        "ebay": {
+            "key_configured": bool(EBAY_APP_ID),
+            "sets_with_data": len(resale),
+        },
         "supadata": {
             "key_configured": bool(api_key),
             "cycle_reset": cycle_reset,
@@ -1854,7 +2172,14 @@ def main():
                   "score null. mentioned_sets ranks every 5-digit set "
                   "by how many distinct videos/articles mention it "
                   "across all sources, with the newest decisive stance "
-                  "or null."),
+                  "or null. resale is eBay sold prices (Finding API "
+                  "findCompletedItems, free App ID): median / count / "
+                  "min / max of the most recent sold listings whose "
+                  "title names the set as a standalone token, USD "
+                  "only — sold_count 0 means no qualifying sold "
+                  "listings were found, not missing data. For Best "
+                  "Offer sales eBay reports the listed price, not the "
+                  "accepted offer price."),
     }
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "w", encoding="utf-8") as f:
@@ -1869,6 +2194,7 @@ def main():
         f"{len(retiring_universe)} retiring sets, "
         f"{len(kdx_enthusiasm)} KDX tables, "
         f"{len(mentioned_sets)} mentioned sets, "
+        f"{len(resale)} sets with resale data, "
         f"{len(failures)} failures, {len(skipped)} skipped. "
         f"Supadata cycle usage: {cycle_used}/{SUPADATA_CYCLE_CAP} "
         f"(resets {cycle_reset}). Wrote {args.out} and {args.state}.")
