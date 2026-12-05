@@ -1168,5 +1168,26 @@
   "supadata_usage": {
     "cycle_reset": "2027-01-05",
     "used": 53
+  },
+  "articles": {
+    "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch": {
+      "creator": "BrickBucks",
+      "article_title": "Top 10 LEGO Sets Retiring in 2026: An Investment Analysis",
+      "article_url": "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch",
+      "fetched_at": "2026-12-05T15:56:10.836631+00:00",
+      "sets": [
+        "75192",
+        "10307",
+        "76269",
+        "71043",
+        "42143",
+        "21348",
+        "77092",
+        "10312",
+        "71799",
+        "21344"
+      ],
+      "fetch_source": "direct"
+    }
   }
 }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T15:33:04.485638+00:00",
+  "generated_at": "2026-12-05T15:56:11.541027+00:00",
   "videos_checked": 96,
-  "transcripts_fetched": 53,
-  "screened_in": 53,
+  "transcripts_fetched": 0,
+  "screened_in": 0,
   "opinions": [
     {
       "creator": "Brick Investing",
@@ -1647,231 +1647,51 @@
       ]
     }
   ],
-  "failures": [],
-  "skipped": [
+  "article_opinions": [
     {
-      "video_id": "zXIp8mNCMhQ",
-      "creator": "DG Bricks",
-      "reason": "screened out: title (podcast/live/vlog/unboxing)"
-    },
-    {
-      "video_id": "NeyHYqalOjU",
-      "creator": "DG Bricks",
-      "reason": "screened out: title (podcast/live/vlog/unboxing)"
-    },
-    {
-      "video_id": "C9l23M2CNkE",
-      "creator": "DG Bricks",
-      "reason": "screened out: metadata already decisive"
-    },
-    {
-      "video_id": "o3H1qkbEUrw",
-      "creator": "DG Bricks",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "a8Ttu_LsIDw",
-      "creator": "DG Bricks",
-      "reason": "screened out: title (podcast/live/vlog/unboxing)"
-    },
-    {
-      "video_id": "jVTIpuyIAes",
-      "creator": "DG Bricks",
-      "reason": "screened out: title (podcast/live/vlog/unboxing)"
-    },
-    {
-      "video_id": "Bvc0PIuOt_A",
-      "creator": "DG Bricks",
-      "reason": "screened out: title (podcast/live/vlog/unboxing)"
-    },
-    {
-      "video_id": "UqZMs9BIa4U",
-      "creator": "DG Bricks",
-      "reason": "screened out: title (podcast/live/vlog/unboxing)"
-    },
-    {
-      "video_id": "zKSYS4lhYHw",
-      "creator": "DG Bricks",
-      "reason": "screened out: title (podcast/live/vlog/unboxing)"
-    },
-    {
-      "video_id": "vOBiIgyNDLE",
-      "creator": "DG Bricks",
-      "reason": "screened out: title (podcast/live/vlog/unboxing)"
-    },
-    {
-      "video_id": "4baJ_bvsHgs",
-      "creator": "DG Bricks",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "PQZD7bInh3I",
-      "creator": "Brick Investing",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "y11ycxXDuYE",
-      "creator": "Brick Investing",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "VP5PF2gnVqk",
-      "creator": "Brick Investing",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "1Zu2oJkgZp4",
-      "creator": "Brick Investing",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "A7qr5j7p1vU",
-      "creator": "Brick Investing",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "lr11Rr8R_vU",
-      "creator": "Brick Investing",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "lcUKIJbG80Y",
-      "creator": "Brick Investing",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "pYyqeNr45a0",
-      "creator": "Brick Investing",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "M1XWIyw6DRY",
-      "creator": "Brick Bucks",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "cVH0CNpEyAs",
-      "creator": "Brick Bucks",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "gtJB0_V2iMU",
-      "creator": "Valente Productions",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "ZN6uSfSGrZc",
-      "creator": "Valente Productions",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "FNgbzLRKeFc",
-      "creator": "Valente Productions",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "6LMYidCPY3E",
-      "creator": "Valente Productions",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "jTJWlYeU6aM",
-      "creator": "Valente Productions",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "-HhL5_wuTng",
-      "creator": "Valente Productions",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "1G_p9PLEDlw",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: metadata already decisive"
-    },
-    {
-      "video_id": "ngy4iLhGUs8",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "tqDaRje3-aA",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "5CbxxZ_E948",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "AzWLMao0pzo",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "O3YwMhb-n40",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "6HnKJNJ0mj0",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "lRdQtIvASmw",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "sqOjrdOHHAk",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "oePGJRtpSdA",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "pbvOi8Y71-M",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "Ud82W84WGyc",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "cRE14hIRQ6c",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "1xDgLSP0ydY",
-      "creator": "Lou's Bricks House",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "y8_TkNWQFo0",
-      "creator": "Investabrick",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "Ac9ZT9RoVC4",
-      "creator": "Investabrick",
-      "reason": "screened out: metadata already decisive"
+      "creator": "BrickBucks",
+      "article_title": "Top 10 LEGO Sets Retiring in 2026: An Investment Analysis",
+      "article_url": "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch",
+      "fetched_at": "2026-12-05T15:56:10.836631+00:00",
+      "sets": [
+        "75192",
+        "10307",
+        "76269",
+        "71043",
+        "42143",
+        "21348",
+        "77092",
+        "10312",
+        "71799",
+        "21344"
+      ]
     }
   ],
+  "failures": [
+    {
+      "video_id": null,
+      "creator": "Investabrick",
+      "reason": "article https://investabrick.com/articles/best-lego-investment-sets-retiring-2026: direct fetch HTTP 403; reader proxy HTTP 403"
+    },
+    {
+      "video_id": null,
+      "creator": "Investabrick",
+      "reason": "article https://investabrick.com/articles/lego-icons-top-5-retiring-sets-2026-investment-guide: direct fetch HTTP 403; reader proxy HTTP 403"
+    },
+    {
+      "video_id": null,
+      "creator": "Investabrick",
+      "reason": "article https://investabrick.com/articles/lego-ideas-top-5-sets-retiring-2026-investment: direct fetch HTTP 403; reader proxy HTTP 403"
+    }
+  ],
+  "skipped": [],
   "supadata": {
     "key_configured": true,
     "cycle_reset": "2027-01-05",
     "cycle_cap": 98,
     "credits_used_this_cycle": 53,
-    "credits_fetched_this_run": 53,
+    "credits_fetched_this_run": 0,
     "disabled_this_run": false
   },
-  "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides."
+  "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides. article_opinions are the written retiring-set lists (Investabrick, BrickBucks): each listed set counts as a recommends opinion for that creator, with the article URL as the source."
 }
