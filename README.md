@@ -76,7 +76,20 @@ from Supadata's own servers — and hands the app a plain JSON file.
    Question sentences ("Should you buy it?") never count as positive.
    A video reviewing 4–5 sets counts for EACH set named; the newest
    decisive mention inside a video decides that video's stance.
-7. **Publish** — the workflow commits `state.json` and `docs/picks.json`
+7. **Written articles** — the same run fetches the written retiring-set
+   lists from Investabrick (3 articles) and BrickBucks (1 article) and
+   parses the set numbers from the article HEADINGS only (body text is
+   ignored: prices and years live there). Only 5-digit numbers count.
+   Direct fetch with a browser User-Agent first, then the free Jina
+   Reader proxy (`https://r.jina.ai/<url>`, returns the page as
+   Markdown, no key) if the direct fetch is blocked. Results are
+   cached in `state.json` and re-fetched at most once every 7 days; a
+   failed re-fetch keeps the last good parse, so the feed never
+   blanks. Supadata is never used for articles (it costs credits).
+   The results go into `picks.json` as `article_opinions` — the Base44
+   app treats each listed set as a `recommends` opinion for that
+   creator, with the article URL as the source.
+8. **Publish** — the workflow commits `state.json` and `docs/picks.json`
    back to the repo. GitHub Pages serves `docs/` as the site root.
    `picks.json` is **cumulative** (built from all of `state.json`), so a
    run whose channel listings are throttled can never blank the feed —
@@ -139,6 +152,14 @@ decides, exactly as the app already does.
     { "video_id": "eQweP4NUytQ", "creator": "DG Bricks",
       "reason": "yt-dlp web: ... | yt-dlp android: ... | invidious: ..." }
   ],
+  "article_opinions": [
+    { "creator": "BrickBucks",
+      "article_title": "Top 10 LEGO Sets Retiring in 2026",
+      "article_url": "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch",
+      "fetched_at": "2026-12-05T15:00:00+00:00",
+      "sets": ["75192", "10307", "76269", "71043", "42143", "21348",
+               "77092", "10312", "71799", "21344"] }
+  ],
   "skipped": [
     { "video_id": "zXIp8mNCMhQ", "creator": "DG Bricks",
       "reason": "screened out: title (podcast/live/vlog/unboxing)" }
@@ -179,6 +200,7 @@ python3 fetch_transcripts.py --max-new 5   # cap new-video fetches
 python3 tests/test_parse.py             # parser/stance tests, no network
 python3 tests/test_rss.py               # RSS listing tests, no network
 python3 tests/test_supadata.py          # Supadata + screening tests, no network
+python3 tests/test_articles.py          # article heading parser + cache tests, no network
 ```
 
 Local runs without `SUPADATA_API_KEY` set use yt-dlp + Invidious only.
@@ -211,6 +233,16 @@ nothing here should ever need a card.
 * **Auto-captions are imperfect.** Set numbers are usually spoken clearly
   ("set one-oh-three-four-five"), but the auto-caption text can garble
   them; a missed number is a missed mention, not a wrong one.
+* **Investabrick blocks datacenter IPs.** investabrick.com returns HTTP
+  403 (Cloudflare) to Base44's servers and to this VM (both direct and
+  via the Jina Reader proxy). Whether GitHub Actions runners get
+  through is tested on every workflow run — the result is visible in
+  `picks.json` (`article_opinions` vs the `failures` list). BrickBucks
+  fetches fine. The pipeline records each blocked article in
+  `failures` and keeps the last good parse if it ever had one; the
+  article wiring stays in place, so Investabrick opinions will appear
+  automatically if Cloudflare ever lets a fetch through. Supadata is
+  deliberately NOT used for articles (it costs credits).
 * **yt-dlp breaks occasionally** when YouTube changes its player. The
   workflow installs the latest yt-dlp on every run (`pip install --upgrade
   yt-dlp`), which is usually the fix.

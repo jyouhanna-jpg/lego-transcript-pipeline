@@ -56,10 +56,22 @@ Design notes
   passes and the date advances by one month. Fetching via Supadata stops
   at 98 credits per cycle. Screened-out videos are recorded as skipped,
   not as failures.
+* Written retiring-set articles (Investabrick, BrickBucks) are fetched
+  by the pipeline too — the Base44 app gets HTTP 403 (Cloudflare) when
+  it tries to fetch Investabrick directly, so the app reads them from
+  this feed instead (picks.json "article_opinions"). Direct fetch with
+  a browser User-Agent first, then the free Jina Reader proxy
+  (https://r.jina.ai/<url>, returns the page as Markdown — no key).
+  Only the 5-digit set numbers in the article HEADINGS count (body text
+  is ignored: prices and years live there). Articles change rarely, so
+  parsed results are cached in state.json and re-fetched at most once
+  every 7 days; a failed re-fetch keeps the last good parse. Supadata
+  is never used for articles (it costs credits).
 """
 
 import argparse
 import calendar
+import html
 import json
 import os
 import re
@@ -72,6 +84,7 @@ import urllib.request
 import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 
 # ---------------------------------------------------------------- config ---
 
@@ -772,6 +785,251 @@ def channel_videos(channel):
     return [], f"RSS: {err or 'no entries'}; yt-dlp: {reason}"
 
 
+# ------------------------------------------------------- written articles --
+
+# Written retiring-set lists from the two experts who publish them.
+# The Base44 app cannot fetch Investabrick itself (HTTP 403, Cloudflare
+# blocks Base44's servers), so the pipeline fetches them and hands the
+# app the parsed set numbers via picks.json "article_opinions". The app
+# treats each listed set as a "recommends" opinion for that creator.
+ARTICLES = [
+    {"creator": "Investabrick",
+     "url": "https://investabrick.com/articles/"
+            "best-lego-investment-sets-retiring-2026"},
+    {"creator": "Investabrick",
+     "url": "https://investabrick.com/articles/"
+            "lego-icons-top-5-retiring-sets-2026-investment-guide"},
+    {"creator": "Investabrick",
+     "url": "https://investabrick.com/articles/"
+            "lego-ideas-top-5-sets-retiring-2026-investment"},
+    {"creator": "BrickBucks",
+     "url": "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch"},
+]
+
+# Articles change rarely — re-fetch at most this often; the cached parse
+# is reused in between (and kept if a re-fetch fails).
+ARTICLE_REFETCH_DAYS = 7
+
+# Free reader proxy (Jina AI Reader): prepend its host to the article URL
+# and it returns the page as Markdown. Format verified against its own
+# README (github.com/jina-ai/reader): "Simply prepend
+# https://r.jina.ai/ to any URL". No key; unauthenticated use is
+# rate-limited (20 req/min), and this pipeline makes at most 4 article
+# requests per run.
+JINA_READER_PREFIX = "https://r.jina.ai/"
+
+FIVE_DIGIT_RE = re.compile(r"(?<!\d)(\d{5})(?!\d)")
+
+
+class _HeadingParser(HTMLParser):
+    """Collect the text of h1-h6 headings from an article page."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.headings = []
+        self._current = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("h1", "h2", "h3", "h4", "h5", "h6"):
+            self._current = []
+
+    def handle_endtag(self, tag):
+        if self._current is not None and tag in (
+                "h1", "h2", "h3", "h4", "h5", "h6"):
+            text = re.sub(r"\s+", " ", "".join(self._current)).strip()
+            if text:
+                self.headings.append(text)
+            self._current = None
+
+    def handle_data(self, data):
+        if self._current is not None:
+            self._current.append(data)
+
+
+def _is_block_page(text):
+    """True when fetched text is a bot-check page, not the article.
+
+    Cloudflare's 403 page says "Attention Required" and names Cloudflare;
+    its JS challenge page ("Just a moment...") says "Performing security
+    verification". Parsing either as an article would invent sets out
+    of the challenge page's own text.
+    """
+    low = text.lower()
+    if "performing security verification" in low:
+        return True
+    if "cloudflare" in low and ("attention required" in low
+                                or "just a moment" in low):
+        return True
+    return False
+
+
+def _heading_lines(text):
+    """Heading texts from an article page — HTML <h1>-<h6> tags, or
+    Markdown '# ...' lines (what Jina Reader returns)."""
+    if re.search(r"<h[1-6][\s>]", text, re.IGNORECASE):
+        parser = _HeadingParser()
+        try:
+            parser.feed(text)
+        except Exception:  # noqa: BLE001 - malformed HTML parses as nothing
+            return []
+        return parser.headings
+    lines = []
+    for line in text.splitlines():
+        line = line.strip()
+        if line.startswith("#"):
+            lines.append(line.lstrip("#").strip())
+    return lines
+
+
+def extract_article_sets(text):
+    """5-digit LEGO set numbers named in an article's headings, in
+    order, de-duplicated.
+
+    Body text is deliberately ignored: prices ("$849.99") and years
+    ("2026") live there, and only the headings list the recommended
+    sets (e.g. "LEGO Icons 10335 The Endurance", "1. UCS Millennium
+    Falcon (75192) — $849.99"). A 5-digit run inside a price has no
+    5 consecutive digits ("849.99" is 3 + 2), and 4-digit years never
+    match the 5-digit pattern.
+    """
+    seen = []
+    for heading in _heading_lines(text):
+        for token in FIVE_DIGIT_RE.findall(heading):
+            if token not in seen:
+                seen.append(token)
+    return seen
+
+
+def extract_article_title(text):
+    """Best-effort article title: the <title> tag (site suffix after
+    '|' or '-' stripped), else the first heading, else the Jina
+    Reader 'Title:' line, else ""."""
+    if re.search(r"<title[\s>]", text, re.IGNORECASE):
+        m = re.search(r"<title[^>]*>(.*?)</title>", text, re.S | re.I)
+        if m:
+            title = html.unescape(re.sub(r"\s+", " ", m.group(1))).strip()
+            title = re.split(r"\s*[|\-–—]\s*", title)[0].strip()
+            if title:
+                return title
+    headings = _heading_lines(text)
+    if headings:
+        return headings[0]
+    m = re.search(r"^Title:\s*(.+)$", text, re.M)
+    if m:
+        return m.group(1).strip()
+    return ""
+
+
+def fetch_article(url):
+    """Fetch one article page: direct first, then the Jina Reader proxy.
+
+    Returns (text, source, error). text is "" on failure; error names
+    the cause (HTTP status / bot-check page). A Cloudflare challenge
+    page counts as a failure, not a fetch. Supadata is never used
+    here — it costs credits and these pages are plain HTML.
+    """
+    try:
+        status, body = http_get(url, timeout=30)
+    except urllib.error.HTTPError as e:
+        status, body = e.code, e.read()
+    except Exception as e:  # noqa: BLE001 - network errors are recorded
+        status, body = 0, str(e).encode("utf-8", errors="ignore")
+    if status == 200:
+        text = body.decode("utf-8", errors="ignore")
+        if text.strip() and not _is_block_page(text):
+            return text, "direct", ""
+        return "", None, ("direct fetch returned a bot-check page "
+                          "(HTTP 200, Cloudflare challenge)")
+    direct_err = (f"direct fetch HTTP {status}" if status
+                  else "direct fetch failed (network error)")
+    # Reader-proxy fallback.
+    try:
+        status, body = http_get(JINA_READER_PREFIX + url, timeout=60)
+    except urllib.error.HTTPError as e:
+        status, body = e.code, e.read()
+    except Exception as e:  # noqa: BLE001 - network errors are recorded
+        return "", None, (f"{direct_err}; reader proxy failed "
+                          f"(network error: {e})")
+    if status != 200:
+        return "", None, f"{direct_err}; reader proxy HTTP {status}"
+    text = body.decode("utf-8", errors="ignore")
+    if not text.strip() or _is_block_page(text):
+        return "", None, (f"{direct_err}; reader proxy returned a "
+                          "bot-check page (Cloudflare challenge)")
+    return text, "jina reader", ""
+
+
+def fetch_articles(state, force=False):
+    """Fetch the written retiring-set articles (cached 7 days).
+
+    Returns (article_opinions, failures). Opinions are built from
+    state, so a failed fetch never blanks the feed — the last good
+    parse is kept, with its old fetched_at, so the next run retries
+    the fetch. A fetch that returns no set numbers is a failure, not
+    an empty article: these pages always list sets in their headings.
+    """
+    cache = state.setdefault("articles", {})
+    now = datetime.now(timezone.utc)
+    failures = []
+    for article in ARTICLES:
+        url = article["url"]
+        creator = article["creator"]
+        cached = cache.get(url) or {}
+        if not force and cached.get("fetched_at") and cached.get("sets"):
+            try:
+                fetched = datetime.fromisoformat(cached["fetched_at"])
+                if fetched.tzinfo is None:
+                    fetched = fetched.replace(tzinfo=timezone.utc)
+                if now - fetched < timedelta(days=ARTICLE_REFETCH_DAYS):
+                    continue  # fresh enough — reuse the cached parse
+            except (ValueError, TypeError):
+                pass
+        text, source, err = fetch_article(url)
+        if not text:
+            log(f"  article {url}: FAILED — {err}")
+            failures.append({"video_id": None, "creator": creator,
+                             "reason": f"article {url}: {err}"})
+            if cached.get("sets"):
+                cached["fetch_failed"] = True
+                cached["failure_reason"] = err[:500]
+            continue
+        sets = extract_article_sets(text)
+        title = extract_article_title(text)
+        if not sets:
+            err = (f"fetched via {source} but no 5-digit set numbers "
+                   "found in headings")
+            log(f"  article {url}: FAILED — {err}")
+            failures.append({"video_id": None, "creator": creator,
+                             "reason": f"article {url}: {err}"})
+            if cached.get("sets"):
+                cached["fetch_failed"] = True
+                cached["failure_reason"] = err[:500]
+            continue
+        cache[url] = {
+            "creator": creator,
+            "article_title": title,
+            "article_url": url,
+            "fetched_at": now.isoformat(),
+            "sets": sets,
+            "fetch_source": source,
+        }
+        log(f"  article {url}: {len(sets)} sets via {source} — {sets}")
+    opinions = []
+    for url, entry in cache.items():
+        sets = entry.get("sets") or []
+        if not sets:
+            continue
+        opinions.append({
+            "creator": entry.get("creator", ""),
+            "article_title": entry.get("article_title", ""),
+            "article_url": url,
+            "fetched_at": entry.get("fetched_at", ""),
+            "sets": sets,
+        })
+    opinions.sort(key=lambda o: (o["creator"], o["article_url"]))
+    return opinions, failures
+
+
 # ------------------------------------------------------------------ main ---
 
 def load_json(path, default):
@@ -790,6 +1048,9 @@ def main():
                     help="Cap on NEW videos to fetch this run (0 = no cap). "
                          "An extra brake on Supadata credit use, on top of "
                          "the title screen and the per-cycle cap.")
+    ap.add_argument("--force-articles", action="store_true",
+                    help="Ignore the 7-day article cache and re-fetch the "
+                         "written retiring-set articles now.")
     args = ap.parse_args()
 
     config = load_json(args.channels, {"channels": []})
@@ -967,6 +1228,15 @@ def main():
             log(f"    OK via {source}: {len(sets)} sets "
                 f"({sum(1 for s in sets.values() if s != 'neutral')} decisive)")
 
+    # Written retiring-set articles (Investabrick, BrickBucks) — fetched
+    # by the pipeline because the Base44 app gets HTTP 403 on
+    # Investabrick. Cached 7 days; a failed re-fetch keeps the last
+    # good parse. Never uses Supadata (no credits).
+    log("Fetching written articles...")
+    article_opinions, article_failures = fetch_articles(
+        state, force=args.force_articles)
+    failures.extend(article_failures)
+
     # Retire failure markers older than 30 days (after 3 failed attempts)
     # so a video that failed during a long YouTube block gets retried
     # eventually.
@@ -1006,6 +1276,7 @@ def main():
         "transcripts_fetched": transcripts_fetched,
         "screened_in": screened_in,
         "opinions": opinions,
+        "article_opinions": article_opinions,
         "failures": failures,
         "skipped": skipped,
         "supadata": {
@@ -1020,7 +1291,10 @@ def main():
                   "Stance: recommends / against / neutral. "
                   "The Base44 app should merge these with its "
                   "title/description/chapter matches; newest video per "
-                  "set per creator decides."),
+                  "set per creator decides. article_opinions are the "
+                  "written retiring-set lists (Investabrick, BrickBucks): "
+                  "each listed set counts as a recommends opinion for "
+                  "that creator, with the article URL as the source."),
     }
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "w", encoding="utf-8") as f:
@@ -1031,6 +1305,7 @@ def main():
     log(f"Done: {videos_checked} videos checked, {screened_in} passed "
         f"the screen, {transcripts_fetched} transcripts fetched this run "
         f"({supadata_fetched} via Supadata), {len(opinions)} opinions, "
+        f"{len(article_opinions)} article opinions, "
         f"{len(failures)} failures, {len(skipped)} skipped. "
         f"Supadata cycle usage: {cycle_used}/{SUPADATA_CYCLE_CAP} "
         f"(resets {cycle_reset}). Wrote {args.out} and {args.state}.")
