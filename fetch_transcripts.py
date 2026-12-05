@@ -67,6 +67,24 @@ Design notes
   parsed results are cached in state.json and re-fetched at most once
   every 7 days; a failed re-fetch keeps the last good parse. Supadata
   is never used for articles (it costs credits).
+* Three wider data feeds (all free, stdlib only, no credits):
+    - "retiring_universe": Brickset's retiring-soon list — the
+      byexitdate index gives per-theme month lists; only months from
+      the current month onward are fetched (a theme list never
+      exceeds ~35 sets, so every theme page is complete — the plain
+      month list caps out at 125 results, pages 6+ come back empty).
+      Cached 7 days; a failed or empty fetch keeps the last good
+      parse.
+    - "kdx_enthusiasm": KDX Bricks Analytics' per-video data tables,
+      parsed out of the RSS video descriptions (no extra requests).
+      Two variants: enthusiasm tables (average score 0-3 + mention
+      count) and "against" tables (mentions-against count, score null).
+    - "mentioned_sets": a buzz ranking — every 5-digit set mentioned
+      across metadata opinions, transcript opinions, KDX tables and
+      article lists, ranked by how many distinct videos/articles
+      mention it, with the newest decisive stance (or null). Only
+      5-digit numbers: 4-digit tokens are spoken prices misread as
+      set numbers and never appear here.
 """
 
 import argparse
@@ -120,7 +138,18 @@ NEGATIVE_RE = re.compile(
 QUESTION_RE = re.compile(r"^\s*(should|would|is|are|will|can|could|do|does|did|"
                           r"what|when|where|why|how)\b.*\?\s*$", re.IGNORECASE)
 
-SET_TOKEN_RE = re.compile(r"(?<![\d])(\d{4,5})(?![\d])")
+SET_TOKEN_RE = re.compile(r"(?<![\dA-Za-z])(\d{4,5})(?![\dA-Za-z])")
+
+# URLs in video descriptions (affiliate / referral links). Stripped
+# from metadata text before analysis: they carry tracking codes that
+# look like set numbers (e.g. rakuten.com/r/99PQQC?eeid=44749).
+URL_RE = re.compile(r"https?://\S+|www\.\S+")
+
+
+def strip_urls(text):
+    """Remove URLs from metadata text so tracking codes in links are
+    not read as set numbers."""
+    return URL_RE.sub(" ", text or "")
 
 YT_DLP = os.environ.get("YT_DLP", "yt-dlp")
 
@@ -373,18 +402,25 @@ def metadata_has_decisive_opinion(text):
     return any(stance != "neutral" for stance in sets.values())
 
 
-def screen_video(title, metadata_text):
+def screen_video(title, metadata_text, metadata_sets=None):
     """Credit-discipline screen for transcript fetches.
 
     Returns (passes, reason). 'reason' is "" when it passes, else a
-    short explanation recorded in the run output.
+    short explanation recorded in the run output. metadata_sets is an
+    optional precomputed analyse_transcript() result for the metadata
+    (main() computes it once per video and reuses it here); without it
+    the metadata text is analysed on the spot.
     """
     if SCREEN_EXCLUDE_RE.search(title or ""):
         return False, "screened out: title (podcast/live/vlog/unboxing)"
     if not SCREEN_INCLUDE_RE.search(title or ""):
         return False, ("screened out: title (not a list/ranking/review/"
                        "deals video)")
-    if metadata_has_decisive_opinion(metadata_text or ""):
+    if metadata_sets is None:
+        decisive = metadata_has_decisive_opinion(metadata_text or "")
+    else:
+        decisive = any(s != "neutral" for s in metadata_sets.values())
+    if decisive:
         return False, "screened out: metadata already decisive"
     return True, ""
 
@@ -1030,6 +1066,421 @@ def fetch_articles(state, force=False):
     return opinions, failures
 
 
+# ------------------------------------------------------- kdx enthusiasm ---
+
+# KDX Bricks Analytics puts a data table in the descriptions of its
+# "New Data & Analysis" videos: one row per set the investing community
+# mentioned. Two variants exist, told apart by the marker line:
+#   * enthusiasm: "Below is the data table. The first number after the
+#     set name is the average Enthusiasm Score (value is between 0 and
+#     3). The 2nd number is the total number of mentions for that set."
+#     Rows carry TWO numbers (score, mentions).
+#   * against: "Below is the data table. The number is the total number
+#     of mentions AGAINST investing for that set." Rows carry ONE number
+#     (mentions against). These are the "avoid" videos.
+# Row format: optional "(R)" / "(R-July)" retiring prefix, 5-digit set
+# number, hyphen, set name, then the number(s). Set names may contain
+# hyphens, parentheses ("(Walmart)"), digits ("2 Fast 2 Furious") and
+# zero-width spaces, so the name is matched lazily against the trailing
+# number(s).
+KDX_CHANNEL_ID = "UCHsAoU-ntYvHyA7TeekvFzg"
+KDX_TABLE_MARKER = "Below is the data table."
+KDX_ROW_2NUM_RE = re.compile(
+    r"^\s*(?:\((R[^)]*)\)\s*)?(\d{5})-(.+?)\s+(\d+(?:\.\d+)?)\s+(\d+)\s*$")
+KDX_ROW_1NUM_RE = re.compile(
+    r"^\s*(?:\((R[^)]*)\)\s*)?(\d{5})-(.+?)\s+(\d+)\s*$")
+
+
+def _clean_kdx_name(name):
+    return re.sub(r"[\u200b\ufeff]", "", name).strip()
+
+
+def extract_kdx_table(description):
+    """Parse a KDX data table out of a video description.
+
+    Returns (table_kind, rows) where table_kind is "enthusiasm" or
+    "against", or (None, []) when the description carries no table.
+    Rows are {set_number, name, score, mentions, retiring_flag};
+    score is None for "against" rows (that variant has no enthusiasm
+    score — its single number is the mentions-against count).
+    A row whose score falls outside 0-3 is skipped (a misparse, e.g.
+    a one-number row in an enthusiasm table). Parsing stops at the
+    first non-row line after rows have started, so links or other
+    text after the table are never read as rows.
+    """
+    if not description or KDX_TABLE_MARKER not in description:
+        return None, []
+    lines = description.splitlines()
+    marker_idx = None
+    for i, line in enumerate(lines):
+        if KDX_TABLE_MARKER in line:
+            marker_idx = i
+            break
+    if marker_idx is None:
+        return None, []
+    marker_line = lines[marker_idx]
+    if "AGAINST" in marker_line:
+        kind = "against"
+    elif "Enthusiasm Score" in marker_line:
+        kind = "enthusiasm"
+    else:
+        return None, []
+    rows = []
+    for line in lines[marker_idx + 1:]:
+        if not line.strip():
+            if rows:
+                break  # blank line after rows started ends the table
+            continue
+        if kind == "enthusiasm":
+            m = KDX_ROW_2NUM_RE.match(line)
+            if not m:
+                if rows:
+                    break
+                continue
+            score = float(m.group(4))
+            if not 0 <= score <= 3:
+                continue  # misparsed row — skip it, keep reading
+            rows.append({
+                "set_number": m.group(2),
+                "name": _clean_kdx_name(m.group(3)),
+                "score": score,
+                "mentions": int(m.group(5)),
+                "retiring_flag": bool(m.group(1)),
+            })
+        else:
+            m = KDX_ROW_1NUM_RE.match(line)
+            if not m:
+                if rows:
+                    break
+                continue
+            rows.append({
+                "set_number": m.group(2),
+                "name": _clean_kdx_name(m.group(3)),
+                "score": None,
+                "mentions": int(m.group(4)),
+                "retiring_flag": bool(m.group(1)),
+            })
+    return (kind, rows) if rows else (None, [])
+
+
+# ------------------------------------------------------- brickset retiring --
+
+# Brickset's retirement index (browse/sets/byexitdate) is only an index:
+# year -> month -> theme counts, with links to per-month set lists
+# (/sets/retiringin-YYYY-MM) and per-theme month lists
+# (/sets/theme-X/retiringin-YYYY-MM). The per-month pages list the
+# individual sets in <article class='set'> blocks, 25 per page, with
+# pieces, RRP, community rating and launch/exit dates. Only months
+# from the current month onward are fetched (past months are already
+# retired; the Base44 app retains retired sets itself for 6 months).
+# The plain month list caps out at 125 results — pages 6+ come back
+# "0 to 0 of 0 matches" even though page 1 says ~396 matches — so the
+# fetch goes through the per-theme month pages instead (a theme list
+# never exceeds ~35 sets, so every theme page is complete); it falls
+# back to the plain month pages if the index ever stops carrying
+# theme links. Results are cached 7 days in state.json; a failed or
+# empty fetch keeps the last good parse so the feed never blanks.
+# Verified Dec 5, 2026: the index returns HTTP 200 (no Cloudflare
+# block); Dec 2026 has ~35 theme lists and Feb 2027 has 1.
+BRICKSET_INDEX_URL = "https://brickset.com/browse/sets/byexitdate"
+BRICKSET_REFETCH_DAYS = 7
+BRICKSET_MONTH_RE = re.compile(r"href='/sets/retiringin-(\d{4})-(\d{2})'")
+BRICKSET_PAGE_RE = re.compile(r"retiringin-\d{4}-\d{2}/page-(\d+)")
+
+
+def parse_brickset_index(html_text, now=None):
+    """Month links (year, month) from the byexitdate index, current
+    month onward, earliest first. Duplicates removed."""
+    now = now or datetime.now(timezone.utc)
+    months = set()
+    for year_s, month_s in BRICKSET_MONTH_RE.findall(html_text):
+        year, month = int(year_s), int(month_s)
+        if (year, month) >= (now.year, now.month):
+            months.add((year, month))
+    return sorted(months)
+
+
+def _parse_brickset_article(block, year, month):
+    """One <article class='set'> block -> a retiring-set dict, or None
+    when the set number/name cannot be parsed reliably. Optional
+    fields (theme, pieces, price, rating, exit date) are null when
+    absent; the exit date falls back to the month label
+    ("December 2026") when the Launch/exit line cannot be parsed."""
+    m = re.search(
+        r"<div class='meta'><h1><a href=\"/sets/(\d+)-[^>]*>"
+        r"<span>\d+: </span>\s*([^<]+)</a></h1>", block)
+    if not m:
+        return None
+    set_number, name = m.group(1), html.unescape(m.group(2)).strip()
+    if len(set_number) != 5 or not set_number.isdigit():
+        return None
+    theme = None
+    tm = re.search(r"href='/sets/theme-([^']+)'", block)
+    if tm:
+        theme = tm.group(1).replace("-", " ").strip() or None
+    pieces = None
+    pm = re.search(r"<dt>Pieces</dt><dd>(?:<a[^>]*>)?([\d,]+)", block)
+    if pm:
+        try:
+            pieces = int(pm.group(1).replace(",", ""))
+        except ValueError:
+            pieces = None
+    retail_price_us = None
+    rm = re.search(r"<dt>RRP</dt><dd>\$([\d,]+(?:\.\d{2})?)", block)
+    if rm:
+        try:
+            retail_price_us = float(rm.group(1).replace(",", ""))
+        except ValueError:
+            retail_price_us = None
+    rating = None
+    rm2 = re.search(r"<div class='rating'>(.*?)</div>", block, re.S)
+    if rm2:
+        gm = re.search(
+            r"</span>\s+(\d+(?:\.\d+)?)</span>\s*"
+            r"<a[^>]*>\d+ ratings</a>", rm2.group(1))
+        if gm:
+            try:
+                rating = float(gm.group(1))
+            except ValueError:
+                rating = None
+    exit_date = f"{calendar.month_name[month]} {year}"
+    em = re.search(
+        r"<dt>Launch/exit</dt><dd>[^<]*?-\s*(\d{1,2} [A-Za-z]+ \d{4})",
+        block)
+    if em:
+        try:
+            exit_date = datetime.strptime(
+                em.group(1), "%d %b %Y").strftime("%Y-%m-%d")
+        except ValueError:
+            pass
+    return {
+        "set_number": set_number,
+        "name": name,
+        "theme": theme,
+        "exit_date": exit_date,
+        "pieces": pieces,
+        "retail_price_us": retail_price_us,
+        "rating": rating,
+    }
+
+
+def parse_brickset_month_page(html_text, year, month):
+    """All sets on one per-month page, plus the highest page number
+    seen in the pagination (1 when there is none)."""
+    sets = []
+    for block in re.findall(r"<article class='set'>(.*?)</article>",
+                            html_text, re.S):
+        parsed = _parse_brickset_article(block, year, month)
+        if parsed:
+            sets.append(parsed)
+    pages = [int(n) for n in BRICKSET_PAGE_RE.findall(html_text)]
+    return sets, max(pages) if pages else 1
+
+
+def _brickset_get(url):
+    """GET a Brickset page. Returns (status, text); status 0 on a
+    network error. HTTPError is caught here (http_get lets it
+    propagate)."""
+    try:
+        status, body = http_get(url, timeout=30)
+        return status, body.decode("utf-8", errors="ignore")
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode("utf-8", errors="ignore")
+    except Exception as e:  # noqa: BLE001 - network errors are recorded
+        return 0, str(e)
+
+
+def parse_brickset_theme_links(html_text, now=None):
+    """(theme slug, year, month) links from the byexitdate index,
+    current month onward, earliest first. Duplicates removed."""
+    now = now or datetime.now(timezone.utc)
+    links = set()
+    for theme_s, year_s, month_s in re.findall(
+            r"href='/sets/theme-([^/]+)/retiringin-(\d{4})-(\d{2})'",
+            html_text):
+        year, month = int(year_s), int(month_s)
+        if (year, month) >= (now.year, now.month):
+            links.add((theme_s, year, month))
+    return sorted(links, key=lambda t: (t[1], t[2], t[0]))
+
+
+def _fetch_brickset_list(base_url, year, month, by_number, failures):
+    """Fetch one Brickset set list (a month page, or one theme's month
+    page) with all its pagination, merging parsed sets into by_number.
+    Returns the number of unique sets this list contributed."""
+    label = "/".join(base_url.rsplit("/", 2)[-2:])
+    status, page_html = _brickset_get(base_url)
+    if status != 200 or not page_html:
+        reason = (f"brickset {label} fetch HTTP {status}" if status
+                  else f"brickset {label} fetch failed (network error)")
+        log(f"  brickset {label}: FAILED — {reason}")
+        failures.append({"video_id": None, "creator": "Brickset",
+                         "reason": reason})
+        return 0
+    month_sets, max_page = parse_brickset_month_page(
+        page_html, year, month)
+    for page in range(2, max_page + 1):
+        status, page_html = _brickset_get(f"{base_url}/page-{page}")
+        if status != 200 or not page_html:
+            reason = (f"brickset {label} page {page} HTTP {status}"
+                      if status else
+                      f"brickset {label} page {page} fetch failed "
+                      "(network error)")
+            log(f"  brickset {label} p{page}: FAILED — {reason}")
+            failures.append({"video_id": None, "creator": "Brickset",
+                             "reason": reason})
+            continue
+        month_sets.extend(parse_brickset_month_page(
+            page_html, year, month)[0])
+    before = len(by_number)
+    for parsed in month_sets:
+        by_number.setdefault(parsed["set_number"], parsed)
+    return len(by_number) - before
+
+
+def fetch_brickset_retiring(state, force=False):
+    """Fetch Brickset's retiring-soon universe (cached 7 days).
+
+    Returns (sets, failures). Sets are built from state on a fresh
+    cache, so a failed or empty fetch never blanks the feed — the
+    last good parse is kept. A list that fails is skipped and
+    recorded; the other lists still land.
+
+    The plain month list caps out at 125 results (pages 6+ come back
+    "0 to 0 of 0 matches" even though page 1 says ~396 matches), so
+    the fetch goes through the per-theme month pages from the index
+    instead — a theme list never exceeds ~35 sets, so every theme
+    page is complete. If the index ever stops carrying theme links,
+    it falls back to the plain month pages.
+    """
+    cache = state.setdefault("retiring_universe_cache", {})
+    now = datetime.now(timezone.utc)
+    if not force and cache.get("fetched_at") and cache.get("sets"):
+        try:
+            fetched = datetime.fromisoformat(cache["fetched_at"])
+            if fetched.tzinfo is None:
+                fetched = fetched.replace(tzinfo=timezone.utc)
+            if now - fetched < timedelta(days=BRICKSET_REFETCH_DAYS):
+                return cache["sets"], []
+        except (ValueError, TypeError):
+            pass
+    failures = []
+    status, index_html = _brickset_get(BRICKSET_INDEX_URL)
+    if status != 200 or not index_html:
+        reason = (f"brickset index fetch HTTP {status}" if status
+                  else "brickset index fetch failed (network error)")
+        log(f"  brickset: FAILED — {reason}")
+        failures.append({"video_id": None, "creator": "Brickset",
+                         "reason": reason})
+        return cache.get("sets") or [], failures
+    by_number = {}
+    theme_links = parse_brickset_theme_links(index_html, now)
+    if theme_links:
+        for theme_slug, year, month in theme_links:
+            theme_url = (f"https://brickset.com/sets/theme-{theme_slug}/"
+                         f"retiringin-{year:04d}-{month:02d}")
+            added = _fetch_brickset_list(
+                theme_url, year, month, by_number, failures)
+            log(f"  brickset {theme_slug} {year}-{month:02d}: "
+                f"{added} new sets")
+    else:
+        months = parse_brickset_index(index_html, now)
+        if not months:
+            reason = ("brickset index parsed but no current/future "
+                      "months found")
+            log(f"  brickset: FAILED — {reason}")
+            failures.append({"video_id": None, "creator": "Brickset",
+                             "reason": reason})
+            return cache.get("sets") or [], failures
+        for year, month in months:
+            month_url = (f"https://brickset.com/sets/retiringin-"
+                         f"{year:04d}-{month:02d}")
+            added = _fetch_brickset_list(
+                month_url, year, month, by_number, failures)
+            log(f"  brickset {year}-{month:02d}: {added} new sets")
+    sets = sorted(by_number.values(),
+                  key=lambda s: (s["exit_date"], s["set_number"]))
+    if not sets:
+        reason = "brickset fetch returned no sets"
+        log(f"  brickset: FAILED — {reason}")
+        failures.append({"video_id": None, "creator": "Brickset",
+                         "reason": reason})
+        return cache.get("sets") or [], failures
+    cache["fetched_at"] = now.isoformat()
+    cache["sets"] = sets
+    log(f"  brickset: {len(sets)} retiring sets")
+    return sets, failures
+
+
+# ------------------------------------------------------------- buzz feed ---
+
+def build_mentioned_sets(state):
+    """Aggregate every set mention across the pipeline's opinion
+    sources into a buzz ranking.
+
+    Sources: title/description/chapter mentions (state
+    "metadata_opinions"), spoken-transcript mentions (state
+    "processed" sets_found), KDX data-table rows (state "kdx_tables")
+    and written-article lists (state "articles"). A video counts once
+    per set no matter how many sources inside it mention the set, so
+    mention_count is the number of distinct videos (or articles)
+    mentioning the set. creators lists who mentioned it. decisive is
+    the newest decisive stance (recommends / against) for the set
+    across sources, or null when no mention was decisive. KDX
+    "against"-table rows count as "against" (their marker says the
+    mentions are against investing); KDX enthusiasm rows carry no
+    stance, only a mention. Article lists count as "recommends"
+    (their fetched_at is the date used). Only 5-digit set numbers —
+    4-digit tokens are prices misheard by auto-captions ("$47.99" ->
+    "4799") and must never appear here. Sorted by mention_count
+    descending, then set number ascending.
+    """
+    mentions = {}
+
+    def add(set_number, creator, date, stance, video_key):
+        if len(set_number) != 5 or not set_number.isdigit():
+            return
+        entry = mentions.setdefault(set_number, {
+            "videos": set(), "creators": set(),
+            "decisive_date": "", "decisive": None,
+        })
+        entry["videos"].add(video_key)
+        if creator:
+            entry["creators"].add(creator)
+        if stance in ("recommends", "against") and date:
+            if date >= entry["decisive_date"]:
+                entry["decisive_date"] = date
+                entry["decisive"] = stance
+
+    for video_id, entry in (state.get("metadata_opinions") or {}).items():
+        for num, stance in (entry.get("sets") or {}).items():
+            add(num, entry.get("creator", ""),
+                entry.get("published_at", ""), stance, video_id)
+    for video_id, entry in (state.get("processed") or {}).items():
+        for num, stance in (entry.get("sets_found") or {}).items():
+            add(num, entry.get("creator", ""),
+                entry.get("published_at", ""), stance, video_id)
+    for video_id, entry in (state.get("kdx_tables") or {}).items():
+        stance = ("against" if entry.get("table_kind") == "against"
+                  else None)
+        for row in entry.get("sets") or []:
+            add(row["set_number"], entry.get("creator", ""),
+                entry.get("published_at", ""), stance, video_id)
+    for url, entry in (state.get("articles") or {}).items():
+        for num in entry.get("sets") or []:
+            add(num, entry.get("creator", ""),
+                entry.get("fetched_at", ""), "recommends", url)
+
+    result = [{
+        "set_number": num,
+        "mention_count": len(entry["videos"]),
+        "creators": sorted(entry["creators"]),
+        "decisive": entry["decisive"],
+    } for num, entry in mentions.items()]
+    result.sort(key=lambda r: (-r["mention_count"], r["set_number"]))
+    return result
+
+
 # ------------------------------------------------------------------ main ---
 
 def load_json(path, default):
@@ -1051,6 +1502,9 @@ def main():
     ap.add_argument("--force-articles", action="store_true",
                     help="Ignore the 7-day article cache and re-fetch the "
                          "written retiring-set articles now.")
+    ap.add_argument("--force-brickset", action="store_true",
+                    help="Ignore the 7-day Brickset cache and re-fetch the "
+                         "retiring universe now.")
     args = ap.parse_args()
 
     config = load_json(args.channels, {"channels": []})
@@ -1090,9 +1544,51 @@ def main():
             continue
         videos = videos[:max_per_channel]
         log(f"{creator}: {len(videos)} videos in window")
+        # KDX data tables live in video descriptions (free: no credits).
+        # Parse them for every listed KDX video, screened or not, and
+        # store them cumulatively in state.
+        if channel["channel_id"] == KDX_CHANNEL_ID:
+            kdx_tables = state.setdefault("kdx_tables", {})
+            for video in videos:
+                video_id = video["video_id"]
+                if video_id in kdx_tables:
+                    continue
+                kind, rows = extract_kdx_table(
+                    video.get("description", ""))
+                if rows:
+                    kdx_tables[video_id] = {
+                        "creator": creator,
+                        "video_title": video["title"],
+                        "video_url": ("https://www.youtube.com/watch?v="
+                                      + video_id),
+                        "published_at": video["published_at"],
+                        "table_kind": kind,
+                        "sets": rows,
+                    }
+                    log(f"  {video_id}: KDX {kind} table — "
+                        f"{len(rows)} sets")
         for video in videos:
             videos_checked += 1
             video_id = video["video_id"]
+            # Title/description/chapter mentions for the buzz feed —
+            # computed for every listed video (free: no credits) and
+            # stored cumulatively in state. Reused by the screen below
+            # so the metadata is only analysed once. URLs are stripped
+            # first: affiliate/referral links carry tracking codes
+            # that look like set numbers (e.g. ?eeid=44749).
+            metadata_text = strip_urls(" ".join(
+                part for part in (video.get("title", ""),
+                                  video.get("description", "")) if part))
+            meta_sets = analyse_transcript(metadata_text)
+            if meta_sets:
+                metadata_store = state.setdefault("metadata_opinions", {})
+                if video_id not in metadata_store:
+                    metadata_store[video_id] = {
+                        "creator": creator,
+                        "title": video["title"],
+                        "published_at": video["published_at"],
+                        "sets": meta_sets,
+                    }
             fail_count = 0
             if video_id in processed:
                 prev = processed[video_id]
@@ -1133,11 +1629,11 @@ def main():
                 continue
             # Credit-discipline screen: only list/ranking/review/deals
             # videos whose metadata has not already decided any set.
-            metadata_text = " ".join(
-                part for part in (video.get("title", ""),
-                                  video.get("description", "")) if part)
+            # (metadata_text / meta_sets were computed at the top of
+            # this video's iteration and stored for the buzz feed.)
             passes, screen_reason = screen_video(
-                video.get("title", ""), metadata_text)
+                video.get("title", ""), metadata_text,
+                metadata_sets=meta_sets)
             if not passes:
                 log(f"  {video_id}: {screen_reason}")
                 skipped.append({"video_id": video_id, "creator": creator,
@@ -1237,6 +1733,15 @@ def main():
         state, force=args.force_articles)
     failures.extend(article_failures)
 
+    # Brickset's retiring-soon universe — much wider than LEGO.com's
+    # Last Chance list (the app's ~20-set universe). Cached 7 days; a
+    # failed or empty fetch keeps the last good parse. Never uses
+    # Supadata (no credits).
+    log("Fetching Brickset retiring universe...")
+    retiring_universe, brickset_failures = fetch_brickset_retiring(
+        state, force=args.force_brickset)
+    failures.extend(brickset_failures)
+
     # Retire failure markers older than 30 days (after 3 failed attempts)
     # so a video that failed during a long YouTube block gets retried
     # eventually.
@@ -1270,6 +1775,27 @@ def main():
         })
     opinions.sort(key=lambda o: (o["published_at"] or ""), reverse=True)
 
+    # KDX enthusiasm tables are cumulative, built from state like the
+    # transcript opinions.
+    kdx_enthusiasm = []
+    for video_id, entry in (state.get("kdx_tables") or {}).items():
+        sets = entry.get("sets") or []
+        if not sets:
+            continue
+        kdx_enthusiasm.append({
+            "video_id": video_id,
+            "video_title": entry.get("video_title", ""),
+            "video_url": entry.get("video_url", ""),
+            "published_at": entry.get("published_at", ""),
+            "table_kind": entry.get("table_kind", "enthusiasm"),
+            "sets": sets,
+        })
+    kdx_enthusiasm.sort(key=lambda e: (e["published_at"] or ""),
+                        reverse=True)
+
+    # Buzz ranking across every opinion source the pipeline has.
+    mentioned_sets = build_mentioned_sets(state)
+
     output = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "videos_checked": videos_checked,
@@ -1277,6 +1803,9 @@ def main():
         "screened_in": screened_in,
         "opinions": opinions,
         "article_opinions": article_opinions,
+        "retiring_universe": retiring_universe,
+        "kdx_enthusiasm": kdx_enthusiasm,
+        "mentioned_sets": mentioned_sets,
         "failures": failures,
         "skipped": skipped,
         "supadata": {
@@ -1294,7 +1823,18 @@ def main():
                   "set per creator decides. article_opinions are the "
                   "written retiring-set lists (Investabrick, BrickBucks): "
                   "each listed set counts as a recommends opinion for "
-                  "that creator, with the article URL as the source."),
+                  "that creator, with the article URL as the source. "
+                  "retiring_universe is Brickset's retiring-soon list "
+                  "(current month onward): set number, name, theme, "
+                  "exit date, pieces, US retail price and community "
+                  "rating where parseable. kdx_enthusiasm is KDX Bricks "
+                  "Analytics' per-video data tables: enthusiasm rows "
+                  "carry an average score (0-3) and a mention count; "
+                  "'against' rows carry a mentions-against count and "
+                  "score null. mentioned_sets ranks every 5-digit set "
+                  "by how many distinct videos/articles mention it "
+                  "across all sources, with the newest decisive stance "
+                  "or null."),
     }
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     with open(args.out, "w", encoding="utf-8") as f:
@@ -1306,6 +1846,9 @@ def main():
         f"the screen, {transcripts_fetched} transcripts fetched this run "
         f"({supadata_fetched} via Supadata), {len(opinions)} opinions, "
         f"{len(article_opinions)} article opinions, "
+        f"{len(retiring_universe)} retiring sets, "
+        f"{len(kdx_enthusiasm)} KDX tables, "
+        f"{len(mentioned_sets)} mentioned sets, "
         f"{len(failures)} failures, {len(skipped)} skipped. "
         f"Supadata cycle usage: {cycle_used}/{SUPADATA_CYCLE_CAP} "
         f"(resets {cycle_reset}). Wrote {args.out} and {args.state}.")

@@ -160,6 +160,27 @@ decides, exactly as the app already does.
       "sets": ["75192", "10307", "76269", "71043", "42143", "21348",
                "77092", "10312", "71799", "21344"] }
   ],
+  "retiring_universe": [
+    { "set_number": "10315", "name": "Tranquil Garden",
+      "theme": "Icons", "exit_date": "2026-12-31", "pieces": 1363,
+      "retail_price_us": 109.99, "rating": 4.4 }
+  ],
+  "kdx_enthusiasm": [
+    { "video_id": "fR0dj2JzPBw",
+      "video_title": "Top 2026 Retiring LEGO Sets For Investment - New Data & Analysis!!!",
+      "video_url": "https://www.youtube.com/watch?v=fR0dj2JzPBw",
+      "published_at": "2026-05-04T00:00:00+00:00",
+      "table_kind": "enthusiasm",
+      "sets": [
+        { "set_number": "75389", "name": "The Dark Falcon",
+          "score": 2.6, "mentions": 24, "retiring_flag": true }
+      ] }
+  ],
+  "mentioned_sets": [
+    { "set_number": "75337", "mention_count": 7,
+      "creators": ["Brick Domain", "KDX Bricks Analytics"],
+      "decisive": "against" }
+  ],
   "skipped": [
     { "video_id": "zXIp8mNCMhQ", "creator": "DG Bricks",
       "reason": "screened out: title (podcast/live/vlog/unboxing)" }
@@ -174,6 +195,40 @@ decides, exactly as the app already does.
   }
 }
 ```
+
+### The three wider feeds (added Dec 5, 2026)
+
+The app's set universe was only ~20 sets from LEGO.com's Last Chance
+list, while the experts mention hundreds of sets. Three extra sections
+widen what the app can show — all free, stdlib only, no Supadata
+credits:
+
+- **`retiring_universe`** — Brickset's retiring-soon list. The
+  byexitdate index is only year → month → theme counts, so the fetch
+  follows the per-theme month pages (a theme list never exceeds ~35
+  sets). Only months from the current month onward are fetched.
+  Cached 7 days in `state.json`; a failed or empty fetch keeps the
+  last good parse. Fields are null when Brickset doesn't publish them
+  (some sets have no US price or no ratings yet). Parse gap, found
+  Dec 5: the plain month list caps out at 125 results (pages 6+ come
+  back empty even though page 1 says ~396 matches) — the per-theme
+  route works around it. Dec 5, 2026: 355 sets across 34 themes.
+- **`kdx_enthusiasm`** — KDX Bricks Analytics' per-video data tables,
+  parsed out of the RSS video descriptions (no extra requests).
+  Two variants, told apart by the marker line: `enthusiasm` rows
+  carry an average score (0–3) and a mention count; `against` rows
+  (the "avoid" videos) carry a mentions-against count and `score:
+  null`. Cumulative like transcript opinions.
+- **`mentioned_sets`** — a buzz ranking: every 5-digit set mentioned
+  across metadata opinions, transcript opinions, KDX tables and
+  article lists, ranked by how many distinct videos/articles mention
+  it, with the newest decisive stance (`recommends` / `against` /
+  `null`). A video counts once per set no matter how many sources
+  inside it mention the set. Only 5-digit numbers: 4-digit tokens are
+  spoken prices misread as set numbers and never appear. Description
+  boilerplate is filtered out before analysis — URLs are stripped
+  (affiliate links carry tracking codes like `?eeid=44749`) and a
+  number glued to letters (`KEVIN97954`) never counts as a set.
 
 ## Channels
 
