@@ -1,1 +1,4 @@
-{"notes":"video_id -> {creator, checked_at, transcript_source, sets_found}. Videos already in here are skipped on later runs so each run only fetches captions for NEW videos.","processed":{}}
+{
+  "notes": "video_id -> {creator, checked_at, transcript_source, sets_found}. Videos already in here are skipped on later runs so each run only fetches captions for NEW videos.",
+  "processed": {}
+}
