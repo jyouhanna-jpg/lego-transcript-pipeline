@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:56:11.541027+00:00",
+  "generated_at": "2026-12-05T17:34:36.640724+00:00",
   "videos_checked": 96,
   "transcripts_fetched": 0,
   "screened_in": 0,
@@ -1667,6 +1667,5829 @@
       ]
     }
   ],
+  "retiring_universe": [
+    {
+      "set_number": "10345",
+      "name": "Flower Arrangement",
+      "theme": "Botanicals",
+      "exit_date": "2026-12-31",
+      "pieces": 1161,
+      "retail_price_us": 109.99,
+      "rating": 4.3
+    },
+    {
+      "set_number": "11201",
+      "name": "Playground Fun with Bluey and Chloe",
+      "theme": "Bluey",
+      "exit_date": "2026-12-31",
+      "pieces": 104,
+      "retail_price_us": 19.99,
+      "rating": 3.6
+    },
+    {
+      "set_number": "11202",
+      "name": "Bluey's Beach & Family Car Trip",
+      "theme": "Bluey",
+      "exit_date": "2026-12-31",
+      "pieces": 133,
+      "retail_price_us": 29.99,
+      "rating": 3.7
+    },
+    {
+      "set_number": "30687",
+      "name": "Bluey Tea Party",
+      "theme": "Bluey",
+      "exit_date": "2026-12-31",
+      "pieces": 33,
+      "retail_price_us": 4.99,
+      "rating": 3.9
+    },
+    {
+      "set_number": "30701",
+      "name": "Field Flowers",
+      "theme": "Botanicals",
+      "exit_date": "2026-12-31",
+      "pieces": 77,
+      "retail_price_us": 4.99,
+      "rating": 3.9
+    },
+    {
+      "set_number": "30719",
+      "name": "Go-Kart Racer",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 48,
+      "retail_price_us": 4.99,
+      "rating": 4.0
+    },
+    {
+      "set_number": "30731",
+      "name": "Tom Nook and Flying Present",
+      "theme": "Animal Crossing",
+      "exit_date": "2026-12-31",
+      "pieces": 33,
+      "retail_price_us": 4.99,
+      "rating": 3.8
+    },
+    {
+      "set_number": "40674",
+      "name": "Stitch",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 152,
+      "retail_price_us": 12.99,
+      "rating": 4.0
+    },
+    {
+      "set_number": "40749",
+      "name": "Joy, Sadness & Anxiety",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 300,
+      "retail_price_us": 24.99,
+      "rating": 3.8
+    },
+    {
+      "set_number": "40752",
+      "name": "Carl, Russell & Kevin",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 308,
+      "retail_price_us": 24.99,
+      "rating": 3.9
+    },
+    {
+      "set_number": "40791",
+      "name": "The Goblet of Fire Figures",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 671,
+      "retail_price_us": 49.99,
+      "rating": 4.0
+    },
+    {
+      "set_number": "40795",
+      "name": "Luke Skywalker (Rebel Pilot)",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 138,
+      "retail_price_us": 12.99,
+      "rating": 4.2
+    },
+    {
+      "set_number": "40797",
+      "name": "Eeyore",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 156,
+      "retail_price_us": 12.99,
+      "rating": 4.1
+    },
+    {
+      "set_number": "40801",
+      "name": "Mike, Dustin, Lucas and Will Figures",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 542,
+      "retail_price_us": 39.99,
+      "rating": 4.3
+    },
+    {
+      "set_number": "40802",
+      "name": "Luna Lovegood & Thestral Figures",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 292,
+      "retail_price_us": 24.99,
+      "rating": 4.0
+    },
+    {
+      "set_number": "40804",
+      "name": "Bumblebee Robot & Vehicle",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 253,
+      "retail_price_us": 24.99,
+      "rating": 4.2
+    },
+    {
+      "set_number": "40879",
+      "name": "Eleven, Max, Demogorgon and Holly Figures",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 584,
+      "retail_price_us": 39.99,
+      "rating": 4.1
+    },
+    {
+      "set_number": "40881",
+      "name": "Supply Llama & Fishstick",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 300,
+      "retail_price_us": 24.99,
+      "rating": 4.2
+    },
+    {
+      "set_number": "40884",
+      "name": "Drift & Raven",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 280,
+      "retail_price_us": 24.99,
+      "rating": 4.5
+    },
+    {
+      "set_number": "40910",
+      "name": "Beef Boss & Skye",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 288,
+      "retail_price_us": null,
+      "rating": 4.4
+    },
+    {
+      "set_number": "40916",
+      "name": "Floral Picture Frame",
+      "theme": "Botanicals",
+      "exit_date": "2026-12-31",
+      "pieces": 310,
+      "retail_price_us": null,
+      "rating": 3.8
+    },
+    {
+      "set_number": "40924",
+      "name": "Megatron Robot & Vehicle",
+      "theme": "BrickHeadz",
+      "exit_date": "2026-12-31",
+      "pieces": 224,
+      "retail_price_us": 24.99,
+      "rating": 4.3
+    },
+    {
+      "set_number": "60312",
+      "name": "Police Car",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 94,
+      "retail_price_us": 9.99,
+      "rating": 3.8
+    },
+    {
+      "set_number": "60316",
+      "name": "Police Station",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 668,
+      "retail_price_us": 69.99,
+      "rating": 4.0
+    },
+    {
+      "set_number": "60337",
+      "name": "Express Passenger Train",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 764,
+      "retail_price_us": 189.99,
+      "rating": 4.1
+    },
+    {
+      "set_number": "60400",
+      "name": "Go-Karts and Race Drivers",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 99,
+      "retail_price_us": 9.99,
+      "rating": 3.7
+    },
+    {
+      "set_number": "60402",
+      "name": "Monster Truck",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 148,
+      "retail_price_us": 15.99,
+      "rating": 4.0
+    },
+    {
+      "set_number": "60404",
+      "name": "Burger Truck",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 194,
+      "retail_price_us": 19.99,
+      "rating": 4.0
+    },
+    {
+      "set_number": "60407",
+      "name": "Double-Decker Sightseeing Bus",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 384,
+      "retail_price_us": 29.99,
+      "rating": 4.1
+    },
+    {
+      "set_number": "60419",
+      "name": "Police Prison Island",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 980,
+      "retail_price_us": 99.99,
+      "rating": 4.2
+    },
+    {
+      "set_number": "60423",
+      "name": "Downtown Streetcar",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 811,
+      "retail_price_us": 89.99,
+      "rating": 4.0
+    },
+    {
+      "set_number": "60430",
+      "name": "Interstellar Spaceship",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 240,
+      "retail_price_us": 19.99,
+      "rating": 4.4
+    },
+    {
+      "set_number": "60445",
+      "name": "F1 Truck with RB20 & AMR24 F1 Cars",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 1086,
+      "retail_price_us": 99.99,
+      "rating": 3.7
+    },
+    {
+      "set_number": "60447",
+      "name": "Off-Road Mountain Truck",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 221,
+      "retail_price_us": 19.99,
+      "rating": 4.0
+    },
+    {
+      "set_number": "60457",
+      "name": "Custom Police Garage",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 489,
+      "retail_price_us": 54.99,
+      "rating": 4.3
+    },
+    {
+      "set_number": "60463",
+      "name": "Fire Truck",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 82,
+      "retail_price_us": 19.99,
+      "rating": 3.4
+    },
+    {
+      "set_number": "60464",
+      "name": "F1 Williams Racing & Haas F1 Race Cars",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 92,
+      "retail_price_us": 19.99,
+      "rating": 3.6
+    },
+    {
+      "set_number": "60465",
+      "name": "Air Ambulance",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 403,
+      "retail_price_us": 54.99,
+      "rating": 4.2
+    },
+    {
+      "set_number": "60466",
+      "name": "Bulldozer",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 682,
+      "retail_price_us": 64.99,
+      "rating": 4.2
+    },
+    {
+      "set_number": "60469",
+      "name": "Central Train Station",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 752,
+      "retail_price_us": 99.99,
+      "rating": 3.7
+    },
+    {
+      "set_number": "60470",
+      "name": "Explorer Train",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 1517,
+      "retail_price_us": 209.99,
+      "rating": 4.2
+    },
+    {
+      "set_number": "60471",
+      "name": "Arctic Truck",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 1057,
+      "retail_price_us": 119.99,
+      "rating": 4.3
+    },
+    {
+      "set_number": "60482",
+      "name": "Fire Engine",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 67,
+      "retail_price_us": 9.99,
+      "rating": 4.1
+    },
+    {
+      "set_number": "60484",
+      "name": "Gaming Car",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 64,
+      "retail_price_us": 9.99,
+      "rating": 4.2
+    },
+    {
+      "set_number": "60489",
+      "name": "Jet vs. Car",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 259,
+      "retail_price_us": 29.99,
+      "rating": 3.8
+    },
+    {
+      "set_number": "60490",
+      "name": "Snowplough",
+      "theme": "City",
+      "exit_date": "2026-12-31",
+      "pieces": 263,
+      "retail_price_us": 27.99,
+      "rating": 4.2
+    },
+    {
+      "set_number": "77053",
+      "name": "Stargazing with Celeste",
+      "theme": "Animal Crossing",
+      "exit_date": "2026-12-31",
+      "pieces": 78,
+      "retail_price_us": 9.99,
+      "rating": 4.1
+    },
+    {
+      "set_number": "77056",
+      "name": "Blathers's Museum Collection",
+      "theme": "Animal Crossing",
+      "exit_date": "2026-12-31",
+      "pieces": 543,
+      "retail_price_us": 79.99,
+      "rating": 3.8
+    },
+    {
+      "set_number": "77058",
+      "name": "Goldie's Cosy House",
+      "theme": "Animal Crossing",
+      "exit_date": "2026-12-31",
+      "pieces": 149,
+      "retail_price_us": 22.99,
+      "rating": 4.0
+    }
+  ],
+  "kdx_enthusiasm": [
+    {
+      "video_id": "tlM5XAKw2Ww",
+      "video_title": "AVOID These LEGO Sets In 2026 For Investing (But Not All!) | The latest NEWS and DATA",
+      "video_url": "https://www.youtube.com/watch?v=tlM5XAKw2Ww",
+      "published_at": "2026-05-18T14:01:24+00:00",
+      "table_kind": "against",
+      "sets": [
+        {
+          "set_number": "42154",
+          "name": "2022 Ford GT",
+          "score": null,
+          "mentions": 10,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75391",
+          "name": "Captain Rex Y-wing Microfighter",
+          "score": null,
+          "mentions": 10,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42204",
+          "name": "Fast & Furious Toyota Supra MK4",
+          "score": null,
+          "mentions": 8,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "43217",
+          "name": "‘Up’ House",
+          "score": null,
+          "mentions": 8,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75373",
+          "name": "Ambush on Mandalore Battle Pack",
+          "score": null,
+          "mentions": 7,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75372",
+          "name": "Clone Trooper & Battle Droid Battle Pack",
+          "score": null,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31213",
+          "name": "Mona Lisa",
+          "score": null,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "43247",
+          "name": "Young Simba the Lion King",
+          "score": null,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75325",
+          "name": "The Mandalorian's N-1 Starfighter",
+          "score": null,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75345",
+          "name": "501st Clone Troopers Battle Pack",
+          "score": null,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10281",
+          "name": "Bonsai Tree",
+          "score": null,
+          "mentions": 6,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "42170",
+          "name": "Kawasaki Ninja H2R",
+          "score": null,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75388",
+          "name": "Jedi Bob's Starfighter",
+          "score": null,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10300",
+          "name": "Back to the Future Time Machine",
+          "score": null,
+          "mentions": 5,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "31136",
+          "name": "Exotic Parrot",
+          "score": null,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40743",
+          "name": "Christmas Table Decoration (Lego)",
+          "score": null,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75333",
+          "name": "Obi-Wan Kenobi's Jedi Starfighter",
+          "score": null,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40708",
+          "name": "Mini Disney Ariel's Castle (Lego)",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75192",
+          "name": "Millennium Falcon",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75328",
+          "name": "The Mandalorian Helmet",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75412",
+          "name": "Death Trooper & Night Trooper Battle Pack",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77077",
+          "name": "Klombo",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42151",
+          "name": "Bugatti Bolide",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "71438",
+          "name": "Super Mario World: Mario & Yoshi",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75347",
+          "name": "TIE Bomber",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75405",
+          "name": "Home One Starcruiser",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76297",
+          "name": "Dancing Groot",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76448",
+          "name": "Fawkes: Dumbledore's Phoenix",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42210",
+          "name": "2 Fast 2 Furious Nissan Skyline GT-R (R34) Car",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "71513",
+          "name": "Nightmare Scorpion Digger",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75400",
+          "name": "Plo Koon's Jedi Starfighter Microfighter",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76303",
+          "name": "Batman Tumbler vs. Two-Face & The Joker",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76316",
+          "name": "Fantastic Four vs. Galactus Construction Figure",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76972",
+          "name": "Raptor Off-Road Escape",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10331",
+          "name": "Kingfisher",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10359",
+          "name": "Fountain Garden",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21271",
+          "name": "The Trial Chamber",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31162",
+          "name": "Cute Bunny",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42161",
+          "name": "Lamborghini Huracán Tecnica",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "71426",
+          "name": "Piranha Plant",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75337",
+          "name": "AT-TE Walker",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75404",
+          "name": "Acclamator-class Assault Ship",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75682",
+          "name": "Elphaba & Glinda Figures",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77092",
+          "name": "Great Deku Tree 2-in-1",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10328",
+          "name": "Bouquet of Roses",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10329",
+          "name": "Tiny Plants",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10349",
+          "name": "Happy Plants",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "21034",
+          "name": "London",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "42212",
+          "name": "Ferrari FXX K",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75403",
+          "name": "Grogu with Hover Pram",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75447",
+          "name": "The Razor Crest",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": false
+        }
+      ]
+    },
+    {
+      "video_id": "fR0dj2JzPBw",
+      "video_title": "Top 2026 Retiring LEGO Sets For Investment - New Data & Analysis!!! | July Retirements - SW, HP, etc",
+      "video_url": "https://www.youtube.com/watch?v=fR0dj2JzPBw",
+      "published_at": "2026-05-04T14:01:05+00:00",
+      "table_kind": "enthusiasm",
+      "sets": [
+        {
+          "set_number": "75389",
+          "name": "The Dark Falcon",
+          "score": 2.6,
+          "mentions": 24,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76934",
+          "name": "Ferrari F40",
+          "score": 2.1,
+          "mentions": 23,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21333",
+          "name": "Vincent van Gogh - The Starry Night",
+          "score": 2.6,
+          "mentions": 18,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75349",
+          "name": "Captain Rex Helmet",
+          "score": 2.2,
+          "mentions": 18,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75356",
+          "name": "Executor Super Star Destroyer (Walmart)",
+          "score": 2.2,
+          "mentions": 17,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76917",
+          "name": "2 Fast 2 Furious Nissan Skyline GT-R (R34)",
+          "score": 1.8,
+          "mentions": 17,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76327",
+          "name": "Iron Man MK4 Bust",
+          "score": 1.4,
+          "mentions": 17,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10338",
+          "name": "Bumblebee",
+          "score": 1.9,
+          "mentions": 16,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76429",
+          "name": "Talking Sorting Hat",
+          "score": 1.2,
+          "mentions": 16,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10367",
+          "name": "The Lord of the Rings: Balrog Book Nook",
+          "score": 3.0,
+          "mentions": 15,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10302",
+          "name": "Optimus Prime",
+          "score": 2.5,
+          "mentions": 15,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75408",
+          "name": "Jango Fett Helmet",
+          "score": 2.4,
+          "mentions": 14,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75405",
+          "name": "Home One Starcruiser",
+          "score": 1.2,
+          "mentions": 14,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75337",
+          "name": "AT-TE Walker",
+          "score": 2.5,
+          "mentions": 13,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75398",
+          "name": "C-3PO",
+          "score": 2.5,
+          "mentions": 13,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "71426",
+          "name": "Piranha Plant",
+          "score": 1.8,
+          "mentions": 13,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77242",
+          "name": "Ferrari SF-24",
+          "score": 1.7,
+          "mentions": 13,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76326",
+          "name": "Iron Spider-Man Bust",
+          "score": 1.4,
+          "mentions": 13,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75375",
+          "name": "Millennium Falcon",
+          "score": 2.3,
+          "mentions": 12,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "31173",
+          "name": "Tropical Toucan",
+          "score": 2.1,
+          "mentions": 12,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "31151",
+          "name": "T. rex",
+          "score": 1.9,
+          "mentions": 12,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76924",
+          "name": "Mercedes-AMG G 63 & Mercedes-AMG SL 63",
+          "score": 1.5,
+          "mentions": 12,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "71847",
+          "name": "The Guardian Dragon",
+          "score": 1.9,
+          "mentions": 10,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76450",
+          "name": "Book Nook: Hogwarts Express",
+          "score": 1.8,
+          "mentions": 10,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10327",
+          "name": "Dune Atreides Royal Ornithopter",
+          "score": 1.4,
+          "mentions": 10,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75379",
+          "name": "R2-D2",
+          "score": 1.3,
+          "mentions": 10,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75433",
+          "name": "Jango Fett's Starship",
+          "score": 1.3,
+          "mentions": 10,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "76313",
+          "name": "MARVEL Logo",
+          "score": 1.0,
+          "mentions": 10,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77078",
+          "name": "Mecha Team Leader",
+          "score": 2.6,
+          "mentions": 9,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77073",
+          "name": "Battle Bus",
+          "score": 2.3,
+          "mentions": 9,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "71438",
+          "name": "Super Mario World: Mario & Yoshi",
+          "score": 1.8,
+          "mentions": 9,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75416",
+          "name": "Chopper (C1-10P)",
+          "score": 1.7,
+          "mentions": 9,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "21042",
+          "name": "Statue of Liberty",
+          "score": 1.6,
+          "mentions": 9,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75404",
+          "name": "Acclamator-class Assault Ship",
+          "score": 1.2,
+          "mentions": 9,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76303",
+          "name": "Batman Tumbler vs. Two-Face & The Joker",
+          "score": 1.0,
+          "mentions": 9,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75429",
+          "name": "AT-AT Driver Helmet (Target)",
+          "score": 3.0,
+          "mentions": 8,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "11373",
+          "name": "The Lord of the Rings: Sauron's Helmet",
+          "score": 2.5,
+          "mentions": 8,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "76328",
+          "name": "Batman: The Classic TV Series Batmobile",
+          "score": 2.4,
+          "mentions": 8,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31215",
+          "name": "Vincent van Gogh – Sunflowers",
+          "score": 2.4,
+          "mentions": 8,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10334",
+          "name": "Retro Radio",
+          "score": 2.3,
+          "mentions": 8,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75397",
+          "name": "Jabba's Sail Barge",
+          "score": 2.1,
+          "mentions": 8,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21058",
+          "name": "Great Pyramid of Giza",
+          "score": 2.0,
+          "mentions": 8,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76452",
+          "name": "Quality Quidditch Supplies & Ice Cream Parlour",
+          "score": 1.9,
+          "mentions": 8,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10344",
+          "name": "Lucky Bamboo",
+          "score": 1.4,
+          "mentions": 8,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75431",
+          "name": "327th Star Corps Clone Troopers Battle Pack",
+          "score": 1.0,
+          "mentions": 8,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75415",
+          "name": "Kylo Ren Helmet (Walmart)",
+          "score": 2.6,
+          "mentions": 7,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76417",
+          "name": "Gringotts Wizarding Bank - Collectors' Edition (Lego)",
+          "score": 2.6,
+          "mentions": 7,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31208",
+          "name": "Hokusai – The Great Wave",
+          "score": 2.4,
+          "mentions": 7,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77092",
+          "name": "Great Deku Tree 2-in-1",
+          "score": 2.3,
+          "mentions": 7,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21350",
+          "name": "Jaws",
+          "score": 2.1,
+          "mentions": 7,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77239",
+          "name": "Porsche 911 GT3 RS",
+          "score": 2.0,
+          "mentions": 7,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75192",
+          "name": "Millennium Falcon",
+          "score": 1.9,
+          "mentions": 7,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75406",
+          "name": "Kylo Ren's Command Shuttle (Walmart)",
+          "score": 1.7,
+          "mentions": 7,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75388",
+          "name": "Jedi Bob's Starfighter",
+          "score": 1.3,
+          "mentions": 7,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76968",
+          "name": "Dinosaur Fossils: Tyrannosaurus rex",
+          "score": 2.8,
+          "mentions": 6,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "76329",
+          "name": "Miles Morales' Mask (Walmart)",
+          "score": 2.3,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10341",
+          "name": "NASA Artemis Space Launch System",
+          "score": 2.2,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76437",
+          "name": "The Burrow - Collectors' Edition",
+          "score": 2.2,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75328",
+          "name": "The Mandalorian Helmet",
+          "score": 1.5,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75401",
+          "name": "Ahsoka's Jedi Interceptor",
+          "score": 1.5,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76314",
+          "name": "Captain America: Civil War Action Battle",
+          "score": 1.3,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42158",
+          "name": "NASA Mars Perseverance Rover",
+          "score": 2.8,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76300",
+          "name": "Arkham Asylum",
+          "score": 2.8,
+          "mentions": 5,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10316",
+          "name": "THE LORD OF THE RINGS: RIVENDELL",
+          "score": 2.6,
+          "mentions": 5,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "71846",
+          "name": "The Fire Knight Mech",
+          "score": 2.2,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40797",
+          "name": "Eeyore (Lego)",
+          "score": 2.0,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75382",
+          "name": "TIE Interceptor",
+          "score": 2.0,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21352",
+          "name": "Magic of Disney (Target)",
+          "score": 2.0,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40752",
+          "name": "Carl, Russell & Kevin (Lego)",
+          "score": 1.8,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76323",
+          "name": "Avengers: Endgame Final Battle",
+          "score": 1.6,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75347",
+          "name": "TIE Bomber",
+          "score": 1.6,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "72153",
+          "name": "Venusaur, Charizard and Blastoise",
+          "score": 1.6,
+          "mentions": 5,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "76321",
+          "name": "Spider-Man vs. Doc Ock Subway Train Scene",
+          "score": 1.4,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "71832",
+          "name": "Thunderfang Dragon of Chaos",
+          "score": 1.4,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75407",
+          "name": "Brick-Built Star Wars Logo",
+          "score": 1.4,
+          "mentions": 5,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75399",
+          "name": "Rebel U-wing Starfighter",
+          "score": 1.2,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75414",
+          "name": "The Force Burner Snowspeeder",
+          "score": 1.2,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31213",
+          "name": "Mona Lisa",
+          "score": 1.2,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10343",
+          "name": "Mini Orchid",
+          "score": 1.2,
+          "mentions": 5,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "21034",
+          "name": "London",
+          "score": 1.0,
+          "mentions": 5,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "21357",
+          "name": "Disney Pixar Luxo Jr.",
+          "score": 1.0,
+          "mentions": 5,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75367",
+          "name": "Venator Class Republic Attack Cruiser",
+          "score": 2.8,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76294",
+          "name": "X-Men: The X-Mansion",
+          "score": 2.8,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10326",
+          "name": "Natural History Museum",
+          "score": 2.5,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21348",
+          "name": "Dungeons & Dragons: Red Dragon's Tale",
+          "score": 2.5,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10345",
+          "name": "Flower Arrangement",
+          "score": 2.3,
+          "mentions": 4,
+          "retiring_flag": true
+        }
+      ]
+    },
+    {
+      "video_id": "Kkq3oJkHVgg",
+      "video_title": "BAD LEGO Investments - I'm (mostly!) Avoiding These For 2026 [Star Wars, Marvel, Harry Potter, etc.]",
+      "video_url": "https://www.youtube.com/watch?v=Kkq3oJkHVgg",
+      "published_at": "2026-04-01T00:57:52+00:00",
+      "table_kind": "against",
+      "sets": [
+        {
+          "set_number": "75391",
+          "name": "Captain Rex Y-wing Microfighter",
+          "score": null,
+          "mentions": 6,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42154",
+          "name": "2022 Ford GT",
+          "score": null,
+          "mentions": 5,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42204",
+          "name": "Fast & Furious Toyota Supra MK4",
+          "score": null,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "43217",
+          "name": "‘Up’ House",
+          "score": null,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75372",
+          "name": "Clone Trooper & Battle Droid Battle Pack",
+          "score": null,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75345",
+          "name": "501st Clone Troopers Battle Pack",
+          "score": null,
+          "mentions": 4,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75412",
+          "name": "Death Trooper & Night Trooper Battle Pack",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75325",
+          "name": "The Mandalorian's N-1 Starfighter",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75347",
+          "name": "TIE Bomber",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75373",
+          "name": "Ambush on Mandalore Battle Pack",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75388",
+          "name": "Jedi Bob's Starfighter",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10300",
+          "name": "Back to the Future Time Machine",
+          "score": null,
+          "mentions": 3,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "40743",
+          "name": "Christmas Table Decoration (Lego)",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77077",
+          "name": "Klombo",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10331",
+          "name": "Kingfisher",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31213",
+          "name": "Mona Lisa",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42151",
+          "name": "Bugatti Bolide",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75333",
+          "name": "Obi-Wan Kenobi's Jedi Starfighter",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75404",
+          "name": "Acclamator-class Assault Ship",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75405",
+          "name": "Home One Starcruiser",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10281",
+          "name": "Bonsai Tree",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10329",
+          "name": "Tiny Plants",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75447",
+          "name": "The Razor Crest",
+          "score": null,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "31136",
+          "name": "Exotic Parrot",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40674",
+          "name": "Stitch (Lego)",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42170",
+          "name": "Kawasaki Ninja H2R",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "43249",
+          "name": "Stitch",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "60470",
+          "name": "Explorer Train",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75192",
+          "name": "Millennium Falcon",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75328",
+          "name": "The Mandalorian Helmet",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75399",
+          "name": "Rebel U-wing Starfighter",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75400",
+          "name": "Plo Koon's Jedi Starfighter Microfighter",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75410",
+          "name": "Mando and Grogu's N-1 Starfighter",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75414",
+          "name": "The Force Burner Snowspeeder",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75428",
+          "name": "Battle Droid with STAP (Amazon)",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76307",
+          "name": "Iron Man Mech vs. Ultron",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76329",
+          "name": "Miles Morales' Mask (Walmart)",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77076",
+          "name": "Durrr Burger Restaurant",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10307",
+          "name": "Eiffel Tower (Lego)",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31152",
+          "name": "Space Astronaut",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42158",
+          "name": "NASA Mars Perseverance Rover",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "43243",
+          "name": "Simba the Lion King Cub",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "43247",
+          "name": "Young Simba the Lion King",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "71426",
+          "name": "Piranha Plant",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "71438",
+          "name": "Super Mario World: Mario & Yoshi",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75401",
+          "name": "Ahsoka's Jedi Interceptor",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77092",
+          "name": "Great Deku Tree 2-in-1",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10328",
+          "name": "Bouquet of Roses",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10360",
+          "name": "Shuttle Carrier Aircraft",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10369",
+          "name": "Plum Blossom",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10374",
+          "name": "Bouquet of Pink Roses (???)",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "11203",
+          "name": "Bluey's Family House",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "42172",
+          "name": "McLaren P1",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "42206",
+          "name": "Oracle Red Bull Racing RB20 F1 Car",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "42208",
+          "name": "Aston Martin Valkyrie",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "42213",
+          "name": "Ford Bronco SUV",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "42219",
+          "name": "Monster Jam Grave Digger",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "42223",
+          "name": "1966 Ford GT40 MKII",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "43008",
+          "name": "Nike Dunk",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "43020",
+          "name": "FIFA World Cup Official Trophy",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75403",
+          "name": "Grogu with Hover Pram",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75407",
+          "name": "Brick-Built Star Wars Logo",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75436",
+          "name": "The Mandalorian & Grogu's Speeder Bike",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75437",
+          "name": "Cobb Vanth's Speeder",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75443",
+          "name": "Grogu's Homestead",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75444",
+          "name": "AT-RT Attack",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75445",
+          "name": "Anzellan Starship",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75446",
+          "name": "Grogu (Mandalorian Apprentice)",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75449",
+          "name": "Siege of Mandalore Battle Pack",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "76269",
+          "name": "Avengers Tower",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "76444",
+          "name": "Diagon Alley Wizarding Shops",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "80054",
+          "name": "Megapolis City (Lego)",
+          "score": null,
+          "mentions": 1,
+          "retiring_flag": false
+        }
+      ]
+    },
+    {
+      "video_id": "WvjdgKNZikc",
+      "video_title": "Great 2026 Retiring LEGO Sets For Investment - New Data & Analysis!!!",
+      "video_url": "https://www.youtube.com/watch?v=WvjdgKNZikc",
+      "published_at": "2026-03-22T21:19:05+00:00",
+      "table_kind": "enthusiasm",
+      "sets": [
+        {
+          "set_number": "75367",
+          "name": "Venator Class Republic Attack Cruiser",
+          "score": 2.7,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76300",
+          "name": "Arkham Asylum",
+          "score": 2.7,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10307",
+          "name": "Eiffel Tower (Lego)",
+          "score": 2.7,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77078",
+          "name": "Mecha Team Leader",
+          "score": 2.3,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21348",
+          "name": "Dungeons & Dragons: Red Dragon's Tale",
+          "score": 2.3,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77092",
+          "name": "Great Deku Tree 2-in-1",
+          "score": 2.0,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31215",
+          "name": "Vincent van Gogh – Sunflowers",
+          "score": 2.0,
+          "mentions": 3,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "40619",
+          "name": "EVE & WALL-E (Lego)",
+          "score": 2.0,
+          "mentions": 3,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75441",
+          "name": "Venator-class Attack Cruiser",
+          "score": 2.0,
+          "mentions": 3,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "76419",
+          "name": "Hogwarts Castle and Grounds",
+          "score": 2.0,
+          "mentions": 3,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "77073",
+          "name": "Battle Bus",
+          "score": 2.0,
+          "mentions": 3,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "76450",
+          "name": "Book Nook: Hogwarts Express",
+          "score": 1.7,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76452",
+          "name": "Quality Quidditch Supplies & Ice Cream Parlour",
+          "score": 1.7,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21358",
+          "name": "Minifigure Vending Machine",
+          "score": 1.7,
+          "mentions": 3,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75402",
+          "name": "ARC-170 Starfighter",
+          "score": 1.7,
+          "mentions": 3,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75388",
+          "name": "Jedi Bob's Starfighter",
+          "score": 1.3,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "11370",
+          "name": "Stranger Things: The Creel House",
+          "score": 1.3,
+          "mentions": 3,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "76303",
+          "name": "Batman Tumbler vs. Two-Face & The Joker",
+          "score": 1.0,
+          "mentions": 3,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42158",
+          "name": "NASA Mars Perseverance Rover",
+          "score": 3.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10326",
+          "name": "Natural History Museum",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40803",
+          "name": "Optimus Prime Robot & Vehicle (Lego)",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40879",
+          "name": "Eleven, Max, Demogorgon and Holly Figures (Lego)",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "43217",
+          "name": "‘Up’ House",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75382",
+          "name": "TIE Interceptor",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10323",
+          "name": "PAC-MAN Arcade",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "60440",
+          "name": "LEGO Delivery Truck",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "71438",
+          "name": "Super Mario World: Mario & Yoshi",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76328",
+          "name": "Batman: The Classic TV Series Batmobile",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10365",
+          "name": "Captain Jack Sparrow's Pirate Ship",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "11373",
+          "name": "The Lord of the Rings: Sauron's Helmet",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "40921",
+          "name": "Up-Scaled Blue Astronaut Minifigure",
+          "score": 2.5,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10341",
+          "name": "NASA Artemis Space Launch System",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40804",
+          "name": "Bumblebee Robot & Vehicle (Lego)",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21352",
+          "name": "Magic of Disney (Target)",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31151",
+          "name": "T. rex",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "43247",
+          "name": "Young Simba the Lion King",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76312",
+          "name": "The Hulk Truck vs. Thanos",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31218",
+          "name": "Japanese Cherry Blossom Landscape",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "40922",
+          "name": "Angel",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "71837",
+          "name": "NINJAGO City Workshops",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "71861",
+          "name": "The Old Town",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75416",
+          "name": "Chopper (C1-10P)",
+          "score": 2.0,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "21268",
+          "name": "The Baby Pig House",
+          "score": 1.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40819",
+          "name": "Up-Scaled Racing Driver Minifigure (Lego)",
+          "score": 1.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "43263",
+          "name": "Beauty and the Beast Castle",
+          "score": 1.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76437",
+          "name": "The Burrow - Collectors' Edition",
+          "score": 1.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10327",
+          "name": "Dune Atreides Royal Ornithopter",
+          "score": 1.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21042",
+          "name": "Statue of Liberty",
+          "score": 1.5,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10348",
+          "name": "Japanese Maple Tree",
+          "score": 1.5,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "21354",
+          "name": "Twilight The Cullen House",
+          "score": 1.5,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "77256",
+          "name": "Time Machine from Back to the Future",
+          "score": 1.5,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "71847",
+          "name": "The Guardian Dragon",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75328",
+          "name": "The Mandalorian Helmet",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10331",
+          "name": "Kingfisher",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "31213",
+          "name": "Mona Lisa",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "60368",
+          "name": "Arctic Research Ship",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "71426",
+          "name": "Piranha Plant",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75345",
+          "name": "501st Clone Troopers Battle Pack",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10369",
+          "name": "Plum Blossom",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "42208",
+          "name": "Aston Martin Valkyrie",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "42209",
+          "name": "Volvo L120 Electric Wheel Loader",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "75431",
+          "name": "327th Star Corps Clone Troopers Battle Pack",
+          "score": 1.0,
+          "mentions": 2,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10335",
+          "name": "The Endurance",
+          "score": 3.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "21345",
+          "name": "Polaroid OneStep SX-70 Camera",
+          "score": 3.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40752",
+          "name": "Carl, Russell & Kevin (Lego)",
+          "score": 3.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76294",
+          "name": "X-Men: The X-Mansion",
+          "score": 3.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "71848",
+          "name": "The Temple Bounty",
+          "score": 3.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75638",
+          "name": "Battle at Arlong Park",
+          "score": 3.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "10356",
+          "name": "Star Trek: U.S.S. Enterprise NCC-1701-D",
+          "score": 3.0,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "10372",
+          "name": "Hibiscus (???)",
+          "score": 3.0,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "21359",
+          "name": "Italian Riviera",
+          "score": 3.0,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "71860",
+          "name": "Lloyd's Titan Mech",
+          "score": 3.0,
+          "mentions": 1,
+          "retiring_flag": false
+        },
+        {
+          "set_number": "40674",
+          "name": "Stitch (Lego)",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40791",
+          "name": "The Goblet of Fire Figures (Lego)",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "40805",
+          "name": "Arcade Machine (Lego)",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42200",
+          "name": "Monster Jam ThunderROARus Pull-Back",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42217",
+          "name": "Chevrolet Corvette Stingray - Blue (Costco)",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75394",
+          "name": "Imperial Star Destroyer (Amazon)",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75413",
+          "name": "Republic Juggernaut",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "75639",
+          "name": "The Going Merry Pirate Ship",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76451",
+          "name": "Privet Drive: Aunt Marge's Visit",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "77245",
+          "name": "Aston Martin Aramco F1 AMR24",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42143",
+          "name": "Ferrari Daytona SP3",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "42151",
+          "name": "Bugatti Bolide",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "43243",
+          "name": "Simba the Lion King Cub",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "60467",
+          "name": "Tow Truck",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76453",
+          "name": "Malfoy Manor",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        },
+        {
+          "set_number": "76970",
+          "name": "Baby Dinosaur Dolores: Aquilops",
+          "score": 2.0,
+          "mentions": 1,
+          "retiring_flag": true
+        }
+      ]
+    }
+  ],
+  "mentioned_sets": [
+    {
+      "set_number": "75337",
+      "mention_count": 7,
+      "creators": [
+        "Brick Domain",
+        "Brick Investing",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "71426",
+      "mention_count": 6,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "71438",
+      "mention_count": 6,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75192",
+      "mention_count": 6,
+      "creators": [
+        "BrickBucks",
+        "DG Bricks",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75328",
+      "mention_count": 6,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75367",
+      "mention_count": 6,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75388",
+      "mention_count": 6,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75404",
+      "mention_count": 6,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75405",
+      "mention_count": 6,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75415",
+      "mention_count": 6,
+      "creators": [
+        "Brick Domain",
+        "Brick Investing",
+        "DG Bricks",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "76329",
+      "mention_count": 6,
+      "creators": [
+        "Brick Domain",
+        "Brick Investing",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10326",
+      "mention_count": 5,
+      "creators": [
+        "Investabrick",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10338",
+      "mention_count": 5,
+      "creators": [
+        "Brick Investing",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10341",
+      "mention_count": 5,
+      "creators": [
+        "DG Bricks",
+        "Investabrick",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31213",
+      "mention_count": 5,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42158",
+      "mention_count": 5,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75325",
+      "mention_count": 5,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75345",
+      "mention_count": 5,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75347",
+      "mention_count": 5,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75349",
+      "mention_count": 5,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75356",
+      "mention_count": 5,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75382",
+      "mention_count": 5,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75401",
+      "mention_count": 5,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75413",
+      "mention_count": 5,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75414",
+      "mention_count": 5,
+      "creators": [
+        "Brick Investing",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75429",
+      "mention_count": 5,
+      "creators": [
+        "Brick Domain",
+        "Brick Investing",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "76294",
+      "mention_count": 5,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76437",
+      "mention_count": 5,
+      "creators": [
+        "DG Bricks",
+        "Investabrick",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77092",
+      "mention_count": 5,
+      "creators": [
+        "BrickBucks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "10307",
+      "mention_count": 4,
+      "creators": [
+        "BrickBucks",
+        "Investabrick",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "21348",
+      "mention_count": 4,
+      "creators": [
+        "BrickBucks",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "21351",
+      "mention_count": 4,
+      "creators": [
+        "Brick Investing",
+        "Investabrick",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21360",
+      "mention_count": 4,
+      "creators": [
+        "Brick Domain",
+        "Investabrick",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43247",
+      "mention_count": 4,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75333",
+      "mention_count": 4,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75389",
+      "mention_count": 4,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75391",
+      "mention_count": 4,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75397",
+      "mention_count": 4,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75399",
+      "mention_count": 4,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75406",
+      "mention_count": 4,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75428",
+      "mention_count": 4,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "76328",
+      "mention_count": 4,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76417",
+      "mention_count": 4,
+      "creators": [
+        "DG Bricks",
+        "Investabrick",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76452",
+      "mention_count": 4,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76917",
+      "mention_count": 4,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10302",
+      "mention_count": 3,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10312",
+      "mention_count": 3,
+      "creators": [
+        "BrickBucks",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "10327",
+      "mention_count": 3,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10331",
+      "mention_count": 3,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10335",
+      "mention_count": 3,
+      "creators": [
+        "Investabrick",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21042",
+      "mention_count": 3,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21333",
+      "mention_count": 3,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21352",
+      "mention_count": 3,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21353",
+      "mention_count": 3,
+      "creators": [
+        "Investabrick",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31151",
+      "mention_count": 3,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40752",
+      "mention_count": 3,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42151",
+      "mention_count": 3,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42154",
+      "mention_count": 3,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "43217",
+      "mention_count": 3,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75372",
+      "mention_count": 3,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75373",
+      "mention_count": 3,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75400",
+      "mention_count": 3,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75412",
+      "mention_count": 3,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75435",
+      "mention_count": 3,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "76303",
+      "mention_count": 3,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76321",
+      "mention_count": 3,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76429",
+      "mention_count": 3,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77077",
+      "mention_count": 3,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10280",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10281",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10300",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10305",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10328",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10329",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10351",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10356",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10359",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10369",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10996",
+      "mention_count": 2,
+      "creators": [
+        "Brick Bucks",
+        "Brick Domain"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "11370",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "11371",
+      "mention_count": 2,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "11373",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "11389",
+      "mention_count": 2,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21034",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "21058",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21281",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21344",
+      "mention_count": 2,
+      "creators": [
+        "BrickBucks",
+        "Investabrick"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "21350",
+      "mention_count": 2,
+      "creators": [
+        "Investabrick",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31136",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "31173",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31208",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31215",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31218",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40674",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "40743",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "40794",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40796",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40803",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40819",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40903",
+      "mention_count": 2,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40918",
+      "mention_count": 2,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42143",
+      "mention_count": 2,
+      "creators": [
+        "BrickBucks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "42170",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42204",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42208",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42223",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Lou's Bricks House"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42231",
+      "mention_count": 2,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42232",
+      "mention_count": 2,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42674",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43243",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "60466",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60470",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "71799",
+      "mention_count": 2,
+      "creators": [
+        "BrickBucks",
+        "DG Bricks"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "71832",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "71846",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "71847",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "71848",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "71860",
+      "mention_count": 2,
+      "creators": [
+        "Brick Investing",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "72153",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Lou's Bricks House"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75330",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75403",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75407",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75408",
+      "mention_count": 2,
+      "creators": [
+        "Brick Investing",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75410",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75416",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75430",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75431",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75433",
+      "mention_count": 2,
+      "creators": [
+        "Brick Investing",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75447",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76178",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks",
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76269",
+      "mention_count": 2,
+      "creators": [
+        "BrickBucks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "76300",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76307",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76313",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76315",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "DG Bricks"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76316",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76317",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76323",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76326",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76327",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76340",
+      "mention_count": 2,
+      "creators": [
+        "Brick Domain",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76391",
+      "mention_count": 2,
+      "creators": [
+        "Investabrick",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76435",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks",
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76448",
+      "mention_count": 2,
+      "creators": [
+        "DG Bricks",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76450",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76453",
+      "mention_count": 2,
+      "creators": [
+        "Investabrick",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76923",
+      "mention_count": 2,
+      "creators": [
+        "Brick Investing",
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77073",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77078",
+      "mention_count": 2,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10179",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10182",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10316",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10323",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10325",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10334",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10337",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10339",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10340",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10343",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10344",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10345",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10348",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10349",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10360",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10361",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10362",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10365",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10367",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10372",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10374",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "10497",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "10548",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "11198",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "11200",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "11203",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "11207",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "11374",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "11377",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "11378",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "11388",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "12302",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "12305",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "12325",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "17555",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21065",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "21268",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21271",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "21282",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21329",
+      "mention_count": 1,
+      "creators": [
+        "Brick Bucks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21330",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21335",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21336",
+      "mention_count": 1,
+      "creators": [
+        "Brick Bucks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21340",
+      "mention_count": 1,
+      "creators": [
+        "Brick Bucks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21341",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21342",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21345",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21347",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21354",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21355",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21356",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21357",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21358",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21359",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21366",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21367",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21368",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21370",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21373",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31126",
+      "mention_count": 1,
+      "creators": [
+        "Brick Bucks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31144",
+      "mention_count": 1,
+      "creators": [
+        "Brick Bucks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31149",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31152",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "31156",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31162",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "31171",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31172",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "31378",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40499",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40619",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40622",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40651",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40654",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40701",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40708",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "40746",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40776",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40778",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40791",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40793",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40797",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40804",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40805",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40814",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40879",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40899",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40902",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40904",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40914",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40921",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40922",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42111",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42130",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42161",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42162",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42172",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42173",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42200",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42201",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42206",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42209",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42210",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42212",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42213",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42217",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42219",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "42221",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42222",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42224",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42226",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42228",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42229",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42239",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42242",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42633",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42670",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "42671",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43008",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "43020",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "43032",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43033",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43222",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43242",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43249",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "43263",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43268",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43277",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43278",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "43307",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60368",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60378",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60405",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60420",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60421",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60425",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60440",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60444",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60453",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60457",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60467",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60471",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60473",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "60495",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "71043",
+      "mention_count": 1,
+      "creators": [
+        "BrickBucks"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "71436",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "71513",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "71803",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "71814",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "71817",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "71837",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "71861",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "72036",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "72045",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "72423",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75019",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75129",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75194",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75304",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75334",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75339",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75342",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75354",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75355",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75357",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75368",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75375",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75379",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75383",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75387",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75394",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75398",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75402",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75421",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75423",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75427",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": "recommends"
+    },
+    {
+      "set_number": "75436",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75437",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75441",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75442",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75443",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75444",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75445",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75446",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75449",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75458",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75577",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75578",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75638",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75639",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75646",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75682",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "75978",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75979",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76023",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76191",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76240",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76261",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76271",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76295",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76297",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76308",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76309",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76312",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76314",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76319",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76320",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76322",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76324",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76325",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76354",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76394",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76403",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76419",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76423",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76430",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76439",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76444",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76447",
+      "mention_count": 1,
+      "creators": [
+        "Investabrick"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76451",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76924",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76925",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76934",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76935",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76960",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76968",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76969",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76970",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76972",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "76974",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "76991",
+      "mention_count": 1,
+      "creators": [
+        "Brick Bucks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77052",
+      "mention_count": 1,
+      "creators": [
+        "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77076",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    },
+    {
+      "set_number": "77239",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77242",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77245",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77248",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77255",
+      "mention_count": 1,
+      "creators": [
+        "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "77256",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "80054",
+      "mention_count": 1,
+      "creators": [
+        "KDX Bricks Analytics"
+      ],
+      "decisive": "against"
+    }
+  ],
   "failures": [
     {
       "video_id": null,
@@ -1682,6 +7505,156 @@
       "video_id": null,
       "creator": "Investabrick",
       "reason": "article https://investabrick.com/articles/lego-ideas-top-5-sets-retiring-2026-investment: direct fetch HTTP 403; reader proxy HTTP 403"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-City/retiringin-2026-12 page 2 HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Creator/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-DC-Comics-Super-Heroes/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Disney/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Dreamzzz/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Duplo/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Editions/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Education/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Fortnite/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Friends/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Harry-Potter/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Icons/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Ideas/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Jurassic-World/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Marvel-Super-Heroes/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Minecraft/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Miscellaneous/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Nike/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Ninjago/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-One-Piece/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Pokemon/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Promotional/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Seasonal/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Sonic-the-Hedgehog/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Speed-Champions/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Star-Wars/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Super-Mario/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Technic/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Wednesday/retiringin-2026-12 fetch HTTP 429"
+    },
+    {
+      "video_id": null,
+      "creator": "Brickset",
+      "reason": "brickset theme-Wicked/retiringin-2026-12 fetch HTTP 429"
     }
   ],
   "skipped": [],
@@ -1693,5 +7666,5 @@
     "credits_fetched_this_run": 0,
     "disabled_this_run": false
   },
-  "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides. article_opinions are the written retiring-set lists (Investabrick, BrickBucks): each listed set counts as a recommends opinion for that creator, with the article URL as the source."
+  "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides. article_opinions are the written retiring-set lists (Investabrick, BrickBucks): each listed set counts as a recommends opinion for that creator, with the article URL as the source. retiring_universe is Brickset's retiring-soon list (current month onward): set number, name, theme, exit date, pieces, US retail price and community rating where parseable. kdx_enthusiasm is KDX Bricks Analytics' per-video data tables: enthusiasm rows carry an average score (0-3) and a mention count; 'against' rows carry a mentions-against count and score null. mentioned_sets ranks every 5-digit set by how many distinct videos/articles mention it across all sources, with the newest decisive stance or null."
 }
