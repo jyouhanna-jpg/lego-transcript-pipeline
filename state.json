@@ -1,4 +1,869 @@
 {
   "notes": "video_id -> {creator, checked_at, transcript_source, sets_found}. Videos already in here are skipped on later runs so each run only fetches captions for NEW videos.",
-  "processed": {}
+  "processed": {
+    "eQweP4NUytQ": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:00:32.386852+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] eQweP4NUytQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] eQweP4NUytQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "zXIp8mNCMhQ": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:00:37.551948+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] zXIp8mNCMhQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] zXIp8mNCMhQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "o7cP0-kXRoA": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:00:41.859604+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] o7cP0-kXRoA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] o7cP0-kXRoA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "NeyHYqalOjU": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:00:46.641280+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] NeyHYqalOjU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] NeyHYqalOjU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "C9l23M2CNkE": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:00:51.352756+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] C9l23M2CNkE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] C9l23M2CNkE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "5XyC6nNDSyg": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:00:56.096276+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 5XyC6nNDSyg: Sign in to confirm you're human. This helps protect our community from bots. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 5XyC6nNDSyg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "o3H1qkbEUrw": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:01:00.337664+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] o3H1qkbEUrw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] o3H1qkbEUrw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "a8Ttu_LsIDw": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:01:04.525474+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] a8Ttu_LsIDw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] a8Ttu_LsIDw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "jVTIpuyIAes": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:01:08.803774+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] jVTIpuyIAes: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] jVTIpuyIAes: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "Bvc0PIuOt_A": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:01:12.834394+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Bvc0PIuOt_A: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Bvc0PIuOt_A: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "UqZMs9BIa4U": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:01:17.007984+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] UqZMs9BIa4U: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] UqZMs9BIa4U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "zKSYS4lhYHw": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:01:21.169962+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] zKSYS4lhYHw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] zKSYS4lhYHw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "vOBiIgyNDLE": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:01:25.797559+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] vOBiIgyNDLE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] vOBiIgyNDLE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "rACSWsR58RA": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:01:29.960501+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] rACSWsR58RA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] rACSWsR58RA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "4baJ_bvsHgs": {
+      "creator": "DG Bricks",
+      "checked_at": "2026-12-05T15:01:34.585181+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 4baJ_bvsHgs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 4baJ_bvsHgs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "mheaHd39ADo": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:01:39.444932+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] mheaHd39ADo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] mheaHd39ADo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "XrLO-FuodPU": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:01:43.812786+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] XrLO-FuodPU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] XrLO-FuodPU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "Gu9BMw8GlDo": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:01:48.106019+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Gu9BMw8GlDo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Gu9BMw8GlDo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "EiYjYhlCoUc": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:01:52.638674+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] EiYjYhlCoUc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] EiYjYhlCoUc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "5ic-9_gztd4": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:01:57.093144+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 5ic-9_gztd4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 5ic-9_gztd4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "p3TyyD7i7bs": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:02:01.685743+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] p3TyyD7i7bs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] p3TyyD7i7bs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "33ONyy_NC34": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:02:06.137893+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 33ONyy_NC34: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 33ONyy_NC34: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "F966XnWJfD8": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:02:10.615773+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] F966XnWJfD8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] F966XnWJfD8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "2vS1qewwjuw": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:02:15.183973+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 2vS1qewwjuw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 2vS1qewwjuw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "u5R_kAQSZxY": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:02:19.711559+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] u5R_kAQSZxY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] u5R_kAQSZxY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "tlM5XAKw2Ww": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:02:24.453326+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] tlM5XAKw2Ww: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] tlM5XAKw2Ww: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "fR0dj2JzPBw": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:02:29.056402+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] fR0dj2JzPBw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] fR0dj2JzPBw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "l-ZaA5fLz2U": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:02:33.431813+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] l-ZaA5fLz2U: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] l-ZaA5fLz2U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "Kkq3oJkHVgg": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:02:37.944567+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Kkq3oJkHVgg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Kkq3oJkHVgg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "WvjdgKNZikc": {
+      "creator": "KDX Bricks Analytics",
+      "checked_at": "2026-12-05T15:02:42.515455+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] WvjdgKNZikc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] WvjdgKNZikc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "cWDEeCBAddE": {
+      "creator": "Brick Domain",
+      "checked_at": "2026-12-05T15:02:46.690822+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] cWDEeCBAddE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] cWDEeCBAddE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "sKb5LYBwReA": {
+      "creator": "Brick Domain",
+      "checked_at": "2026-12-05T15:02:51.014838+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] sKb5LYBwReA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] sKb5LYBwReA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "dS_yojjfQKk": {
+      "creator": "Brick Domain",
+      "checked_at": "2026-12-05T15:02:55.760733+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] dS_yojjfQKk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] dS_yojjfQKk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "Vizpp4oLhj8": {
+      "creator": "Brick Domain",
+      "checked_at": "2026-12-05T15:03:00.092766+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Vizpp4oLhj8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Vizpp4oLhj8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "wyvVLCCJvxQ": {
+      "creator": "Brick Domain",
+      "checked_at": "2026-12-05T15:03:04.421199+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] wyvVLCCJvxQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] wyvVLCCJvxQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "D9AIQ2DL914": {
+      "creator": "Brick Domain",
+      "checked_at": "2026-12-05T15:03:09.145217+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] D9AIQ2DL914: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] D9AIQ2DL914: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "RpwgS6sbFpQ": {
+      "creator": "Brick Domain",
+      "checked_at": "2026-12-05T15:03:13.250331+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] RpwgS6sbFpQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] RpwgS6sbFpQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "0flllqrUimA": {
+      "creator": "Brick Domain",
+      "checked_at": "2026-12-05T15:03:17.635270+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 0flllqrUimA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 0flllqrUimA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "GS7MSi6g4jQ": {
+      "creator": "Brick Domain",
+      "checked_at": "2026-12-05T15:03:21.898102+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] GS7MSi6g4jQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] GS7MSi6g4jQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "poPWW8QcIaA": {
+      "creator": "Brick Domain",
+      "checked_at": "2026-12-05T15:03:26.238916+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] poPWW8QcIaA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] poPWW8QcIaA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "eT-XaV4NJ1U": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:03:31.035315+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] eT-XaV4NJ1U: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] eT-XaV4NJ1U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "PQZD7bInh3I": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:03:35.255259+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] PQZD7bInh3I: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] PQZD7bInh3I: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "tdUgSSQ66Ro": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:03:39.802374+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] tdUgSSQ66Ro: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] tdUgSSQ66Ro: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "I90AxH-W9nc": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:03:44.547558+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] I90AxH-W9nc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] I90AxH-W9nc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "y11ycxXDuYE": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:03:49.053511+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] y11ycxXDuYE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] y11ycxXDuYE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "VP5PF2gnVqk": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:03:53.614339+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] VP5PF2gnVqk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] VP5PF2gnVqk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "Hh-89Mm0k-s": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:03:58.028466+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Hh-89Mm0k-s: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Hh-89Mm0k-s: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "XrCkyx3Q5e8": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:04:02.334640+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] XrCkyx3Q5e8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] XrCkyx3Q5e8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "1Zu2oJkgZp4": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:04:06.522786+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 1Zu2oJkgZp4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 1Zu2oJkgZp4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "A7qr5j7p1vU": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:04:10.794557+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] A7qr5j7p1vU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] A7qr5j7p1vU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "lr11Rr8R_vU": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:04:15.237989+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] lr11Rr8R_vU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] lr11Rr8R_vU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "3itF2pZIrUs": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:04:19.603427+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 3itF2pZIrUs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 3itF2pZIrUs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "lcUKIJbG80Y": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:04:23.867002+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] lcUKIJbG80Y: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] lcUKIJbG80Y: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "pYyqeNr45a0": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:04:28.233867+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] pYyqeNr45a0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] pYyqeNr45a0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "iAGKw9hip9M": {
+      "creator": "Brick Investing",
+      "checked_at": "2026-12-05T15:04:32.255027+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] iAGKw9hip9M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] iAGKw9hip9M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "npXdu-hHfGs": {
+      "creator": "Brick Bucks",
+      "checked_at": "2026-12-05T15:04:37.049993+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] npXdu-hHfGs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] npXdu-hHfGs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "M1XWIyw6DRY": {
+      "creator": "Brick Bucks",
+      "checked_at": "2026-12-05T15:04:41.071436+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] M1XWIyw6DRY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] M1XWIyw6DRY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "cVH0CNpEyAs": {
+      "creator": "Brick Bucks",
+      "checked_at": "2026-12-05T15:04:45.195025+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] cVH0CNpEyAs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] cVH0CNpEyAs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "ZN6uSfSGrZc": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:04:49.531180+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] ZN6uSfSGrZc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] ZN6uSfSGrZc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "FNgbzLRKeFc": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:04:53.546288+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] FNgbzLRKeFc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] FNgbzLRKeFc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "-w6dMEIvXH4": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:04:57.870576+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] -w6dMEIvXH4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] -w6dMEIvXH4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "6LMYidCPY3E": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:01.928763+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 6LMYidCPY3E: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 6LMYidCPY3E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "jTJWlYeU6aM": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:05.928936+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] jTJWlYeU6aM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] jTJWlYeU6aM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "X7mMcGEagPU": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:09.887871+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] X7mMcGEagPU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] X7mMcGEagPU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "-HhL5_wuTng": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:13.901489+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] -HhL5_wuTng: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] -HhL5_wuTng: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "ZgzdAuwKhBU": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:18.207493+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] ZgzdAuwKhBU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] ZgzdAuwKhBU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "zHMtoiAzqSc": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:22.596807+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] zHMtoiAzqSc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] zHMtoiAzqSc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "MMCTea41JoA": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:26.710559+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] MMCTea41JoA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] MMCTea41JoA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "-L2A_pNv_Eg": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:31.108422+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] -L2A_pNv_Eg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] -L2A_pNv_Eg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "vpArM51qxHE": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:35.445335+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] vpArM51qxHE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] vpArM51qxHE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "GritRX3elrE": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:39.601647+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] GritRX3elrE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] GritRX3elrE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "BG8vqonEg_4": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:43.951980+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] BG8vqonEg_4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] BG8vqonEg_4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "LLhH74QzQpk": {
+      "creator": "Valente Productions",
+      "checked_at": "2026-12-05T15:05:48.303511+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] LLhH74QzQpk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] LLhH74QzQpk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "1G_p9PLEDlw": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:05:52.490693+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 1G_p9PLEDlw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 1G_p9PLEDlw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "48aZF7ob1NU": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:05:56.615058+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 48aZF7ob1NU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 48aZF7ob1NU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "ngy4iLhGUs8": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:02.745214+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] ngy4iLhGUs8: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] ngy4iLhGUs8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "tqDaRje3-aA": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:07.085621+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] tqDaRje3-aA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] tqDaRje3-aA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "5CbxxZ_E948": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:17.729865+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 5CbxxZ_E948: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 5CbxxZ_E948: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "AzWLMao0pzo": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:23.343724+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] AzWLMao0pzo: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] AzWLMao0pzo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "O3YwMhb-n40": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:29.134028+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] O3YwMhb-n40: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] O3YwMhb-n40: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "6HnKJNJ0mj0": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:33.526962+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 6HnKJNJ0mj0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 6HnKJNJ0mj0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "lRdQtIvASmw": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:37.954016+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] lRdQtIvASmw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] lRdQtIvASmw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "sqOjrdOHHAk": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:42.341297+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] sqOjrdOHHAk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] sqOjrdOHHAk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "oePGJRtpSdA": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:46.373793+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] oePGJRtpSdA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] oePGJRtpSdA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "pbvOi8Y71-M": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:50.844534+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] pbvOi8Y71-M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] pbvOi8Y71-M: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "Ud82W84WGyc": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:06:54.968435+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Ud82W84WGyc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Ud82W84WGyc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "cRE14hIRQ6c": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:07:00.503426+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] cRE14hIRQ6c: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] cRE14hIRQ6c: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "1xDgLSP0ydY": {
+      "creator": "Lou's Bricks House",
+      "checked_at": "2026-12-05T15:07:04.910442+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 1xDgLSP0ydY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 1xDgLSP0ydY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "KNaiHrFgplU": {
+      "creator": "Investabrick",
+      "checked_at": "2026-12-05T15:07:09.263261+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] KNaiHrFgplU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] KNaiHrFgplU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "y8_TkNWQFo0": {
+      "creator": "Investabrick",
+      "checked_at": "2026-12-05T15:07:13.684960+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] y8_TkNWQFo0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] y8_TkNWQFo0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "FMKizWQ-ChQ": {
+      "creator": "Investabrick",
+      "checked_at": "2026-12-05T15:07:18.095069+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] FMKizWQ-ChQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] FMKizWQ-ChQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "plch31eKCLg": {
+      "creator": "Investabrick",
+      "checked_at": "2026-12-05T15:07:22.391215+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] plch31eKCLg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] plch31eKCLg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "S4jxSM5ejzA": {
+      "creator": "Investabrick",
+      "checked_at": "2026-12-05T15:07:26.671767+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] S4jxSM5ejzA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] S4jxSM5ejzA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "HfuMiLBiKIk": {
+      "creator": "Investabrick",
+      "checked_at": "2026-12-05T15:07:30.771931+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] HfuMiLBiKIk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] HfuMiLBiKIk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "Ac9ZT9RoVC4": {
+      "creator": "Investabrick",
+      "checked_at": "2026-12-05T15:07:35.032953+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] Ac9ZT9RoVC4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] Ac9ZT9RoVC4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    },
+    "97I0J1YyGGs": {
+      "creator": "Investabrick",
+      "checked_at": "2026-12-05T15:07:39.309381+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "fetch_failed": true,
+      "fail_count": 1,
+      "failure_reason": "yt-dlp web: yt-dlp rc=1: ERROR: [youtube] 97I0J1YyGGs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-d; yt-dlp android: yt-dlp rc=1: ERROR: [youtube] 97I0J1YyGGs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-; yt-dlp ios: yt-dlp rc=1: ERROR: [youtube] "
+    }
+  }
 }
