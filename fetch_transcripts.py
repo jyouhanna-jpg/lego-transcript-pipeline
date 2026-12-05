@@ -13,6 +13,12 @@ Design notes
 ------------
 * Only NEW videos are fetched each run. state.json records every video ID
   already processed, so the 96-video window is not re-downloaded each time.
+* Channel listing: primary method is the channel's YouTube RSS feed
+  (feeds/videos.xml?channel_id=...), plain HTTP with a browser
+  User-Agent — the same feeds the Base44 app already reads fine. yt-dlp
+  --flat-playlist listings returned 0 videos when YouTube throttles the
+  runner (first Actions run: 0 videos checked across all 8 channels),
+  so yt-dlp listing is now only the fallback if RSS fails or is empty.
 * Caption fetch fallbacks, per video, in order:
     (a) yt-dlp with the default (web) player client
     (b) yt-dlp with --extractor-args youtube:player_client=android
@@ -42,6 +48,7 @@ import sys
 import tempfile
 import urllib.request
 import urllib.error
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 # ---------------------------------------------------------------- config ---
@@ -338,11 +345,80 @@ def fetch_transcript(video_id):
 
 # --------------------------------------------------------- channel videos --
 
-def channel_videos(channel):
-    """Latest videos for a channel via its uploads playlist.
+RSS_NS = {
+    "a": "http://www.w3.org/2005/Atom",
+    "yt": "http://www.youtube.com/xml/schemas/2015",
+}
 
-    Returns [{video_id, title, published_at}] (newest first), or
-    ([], error_reason).
+
+def parse_rss_feed(xml_text, lookback_days=365):
+    """Parse a YouTube channel RSS feed (Atom) into video dicts.
+
+    Returns [{video_id, title, published_at}] (newest first, past
+    lookback_days only, capped at 15), or ([], error_reason).
+    """
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError as e:
+        return [], f"RSS feed did not parse as XML: {e}"
+    cutoff = datetime.now(timezone.utc) - timedelta(days=lookback_days)
+    videos = []
+    for entry in root.findall("a:entry", RSS_NS):
+        video_id_el = entry.find("yt:videoId", RSS_NS)
+        title_el = entry.find("a:title", RSS_NS)
+        published_el = entry.find("a:published", RSS_NS)
+        if video_id_el is None or not video_id_el.text:
+            continue
+        video_id = video_id_el.text.strip()
+        title = title_el.text.strip() if title_el is not None and title_el.text else ""
+        published_at = ""
+        if published_el is not None and published_el.text:
+            try:
+                published = datetime.fromisoformat(
+                    published_el.text.replace("Z", "+00:00"))
+                if published.tzinfo is None:
+                    published = published.replace(tzinfo=timezone.utc)
+                if published < cutoff:
+                    continue
+                published_at = published.isoformat()
+            except ValueError:
+                published_at = published_el.text.strip()
+        videos.append({
+            "video_id": video_id,
+            "title": title,
+            "published_at": published_at,
+        })
+    return videos[:15], ""
+
+
+def rss_channel_videos(channel, lookback_days=365):
+    """Latest videos for a channel from its YouTube RSS feed.
+
+    Returns ([{video_id, title, published_at}], error_reason).
+    Plain HTTP, no yt-dlp — the feed carries the newest 15 entries with
+    video ID, title and publish date.
+    """
+    channel_id = channel["channel_id"]
+    url = (f"https://www.youtube.com/feeds/videos.xml?"
+           f"channel_id={channel_id}")
+    try:
+        status, body = http_get(url, timeout=30)
+    except Exception as e:  # noqa: BLE001 - record and fall back
+        return [], f"RSS fetch failed: {type(e).__name__}: {e}"
+    if status != 200:
+        return [], f"RSS fetch returned HTTP {status}"
+    videos, err = parse_rss_feed(body.decode("utf-8", errors="ignore"),
+                                 lookback_days)
+    if err:
+        return [], err
+    return videos, ""
+
+
+def ytdlp_channel_videos(channel, lookback_days=365):
+    """Latest videos for a channel via its uploads playlist (yt-dlp).
+
+    Fallback when the RSS feed fails or is empty. Returns
+    ([{video_id, title, published_at}], error_reason).
     """
     channel_id = channel["channel_id"]
     uploads = "UU" + channel_id[2:]
@@ -354,7 +430,7 @@ def channel_videos(channel):
     if rc != 0:
         return [], f"yt-dlp flat-playlist rc={rc}: {(err or out).strip()[:200]}"
     videos = []
-    cutoff = datetime.now(timezone.utc) - timedelta(days=365)
+    cutoff = datetime.now(timezone.utc) - timedelta(days=lookback_days)
     for line in out.splitlines():
         try:
             item = json.loads(line)
@@ -381,6 +457,26 @@ def channel_videos(channel):
                              else upload_date),
         })
     return videos[:15], ""
+
+
+def channel_videos(channel):
+    """Latest videos for a channel: RSS feed first, yt-dlp listing as
+    fallback.
+
+    Returns [{video_id, title, published_at}] (newest first), or
+    ([], error_reason). A listing that returns nothing from BOTH methods
+    is reported as an error, not an empty channel.
+    """
+    videos, err = rss_channel_videos(channel)
+    if videos:
+        return videos, ""
+    log(f"  RSS listing empty/failed for {channel['creator']}: "
+        f"{err or 'no entries'} — falling back to yt-dlp listing")
+    videos, err2 = ytdlp_channel_videos(channel)
+    if videos:
+        return videos, ""
+    reason = err2 or "yt-dlp listing also returned no videos"
+    return [], f"RSS: {err or 'no entries'}; yt-dlp: {reason}"
 
 
 # ------------------------------------------------------------------ main ---
