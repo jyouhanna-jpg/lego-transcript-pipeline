@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:29:30.663316+00:00",
+  "generated_at": "2026-12-07T22:34:35.280990+00:00",
   "videos_checked": 96,
   "transcripts_fetched": 0,
   "screened_in": 0,
@@ -10489,7 +10489,23 @@
       "reason": "eBay rejected the App ID (HTTP 418). Check that EBAY_APP_ID is a Production App ID."
     }
   ],
-  "skipped": [],
+  "skipped": [
+    {
+      "video_id": "Z60ENhDcbDA",
+      "creator": "Brick Investing",
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    {
+      "video_id": "MRBXjo1RUcw",
+      "creator": "Valente Productions",
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    {
+      "video_id": "owk-fYF17nc",
+      "creator": "Valente Productions",
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
+    }
+  ],
   "ebay": {
     "key_configured": true,
     "sets_with_data": 0
