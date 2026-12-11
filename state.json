@@ -1239,11 +1239,120 @@
       "transcript_source": null,
       "sets_found": {},
       "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "WDBP0FTSSJg": {
+      "creator": "DG Bricks",
+      "title": "I turned this LEGO Star Wars Swamp Speeder into a BEAST #legostarwars",
+      "published_at": "2026-12-08T04:20:22+00:00",
+      "checked_at": "2026-12-11T02:23:50.206586+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "Amc_SuHgY-A": {
+      "creator": "Brick Investing",
+      "title": "Lego Gift With Purchase And Promo Code - Let's Review",
+      "published_at": "2026-12-10T03:15:05+00:00",
+      "checked_at": "2026-12-11T02:24:03.212048+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "2757": "neutral",
+        "4334": "neutral",
+        "2103": "neutral",
+        "2987": "neutral",
+        "71006": "neutral",
+        "71016": "neutral",
+        "40891": "neutral",
+        "71202": "neutral"
+      }
+    },
+    "CugDX7Zhwho": {
+      "creator": "Brick Investing",
+      "title": "Lego Sets Are About To Hit 40% Off At This Store In A Few Hours",
+      "published_at": "2026-12-09T03:15:21+00:00",
+      "checked_at": "2026-12-11T02:24:03.212166+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "qvAnt2hydjk": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Is On SALE And Retiring Soon - Also Get 2x Points",
+      "published_at": "2026-12-08T03:15:03+00:00",
+      "checked_at": "2026-12-11T02:24:08.695713+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "77076": "neutral",
+        "77070": "neutral",
+        "77072": "neutral",
+        "2195": "neutral",
+        "77073": "neutral",
+        "7160": "recommends",
+        "6886": "recommends"
+      }
+    },
+    "jDCiuvWM_Qs": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 10 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-10T15:13:56+00:00",
+      "checked_at": "2026-12-11T02:24:09.381121+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "uU5opWI51V8": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 9 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-09T14:43:04+00:00",
+      "checked_at": "2026-12-11T02:24:09.381194+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "YSphg25NoDE": {
+      "creator": "Valente Productions",
+      "title": "LEGO MARKET TUESDAY! | 2026 GWP Edition! | Collecting, Investing December 2026 News Update",
+      "published_at": "2026-12-08T18:35:06+00:00",
+      "checked_at": "2026-12-11T02:24:11.763714+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "40903": "neutral",
+        "40917": "neutral",
+        "40888": "neutral",
+        "40914": "neutral",
+        "40889": "neutral"
+      }
+    },
+    "LVhzlKmBTrQ": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 8 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-08T15:05:51+00:00",
+      "checked_at": "2026-12-11T02:24:11.763824+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "bUnYDcxmBQw": {
+      "creator": "Lou's Bricks House",
+      "title": "LEGO Douglas DC-3 PAN AM - Did LEGO Get It Right?",
+      "published_at": "2026-12-09T23:00:16+00:00",
+      "checked_at": "2026-12-11T02:24:11.934146+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "-ROGUPmOdjU": {
+      "creator": "Lou's Bricks House",
+      "title": "Is LEGO Project Hail Mary Worth $100? Honest Review",
+      "published_at": "2026-12-09T19:36:59+00:00",
+      "checked_at": "2026-12-11T02:24:17.518166+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {}
     }
   },
   "supadata_usage": {
     "cycle_reset": "2027-01-05",
-    "used": 55
+    "used": 59
   },
   "articles": {
     "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch": {
@@ -2241,6 +2350,30 @@
       "published_at": "2026-12-05T18:00:01+00:00",
       "sets": {
         "7000": "neutral"
+      }
+    },
+    "WDBP0FTSSJg": {
+      "creator": "DG Bricks",
+      "title": "I turned this LEGO Star Wars Swamp Speeder into a BEAST #legostarwars",
+      "published_at": "2026-12-08T04:20:22+00:00",
+      "sets": {
+        "7260": "neutral"
+      }
+    },
+    "YSphg25NoDE": {
+      "creator": "Valente Productions",
+      "title": "LEGO MARKET TUESDAY! | 2026 GWP Edition! | Collecting, Investing December 2026 News Update",
+      "published_at": "2026-12-08T18:35:06+00:00",
+      "sets": {
+        "7000": "neutral"
+      }
+    },
+    "bUnYDcxmBQw": {
+      "creator": "Lou's Bricks House",
+      "title": "LEGO Douglas DC-3 PAN AM - Did LEGO Get It Right?",
+      "published_at": "2026-12-09T23:00:16+00:00",
+      "sets": {
+        "11378": "neutral"
       }
     }
   },
