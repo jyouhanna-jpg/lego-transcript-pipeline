@@ -1,9 +1,39 @@
 {
-  "generated_at": "2026-12-14T00:39:05.899665+00:00",
+  "generated_at": "2026-12-16T19:20:00.252235+00:00",
   "videos_checked": 97,
-  "transcripts_fetched": 4,
-  "screened_in": 4,
+  "transcripts_fetched": 1,
+  "screened_in": 1,
   "opinions": [
+    {
+      "creator": "Valente Productions",
+      "video_id": "3BiSFnxj60I",
+      "video_title": "UNDERRATED LEGO Sets RETIRING in 2027! | LEGO Investing, Collecting News for 2027",
+      "video_url": "https://www.youtube.com/watch?v=3BiSFnxj60I",
+      "published_at": "2026-12-14T18:00:07+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "10361",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76477",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21362",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75407",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "21589",
+          "stance": "neutral"
+        }
+      ]
+    },
     {
       "creator": "Brick Investing",
       "video_id": "HKN67-7Gvp0",
@@ -7921,6 +7951,15 @@
       "decisive": "against"
     },
     {
+      "set_number": "75407",
+      "mention_count": 3,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": "against"
+    },
+    {
       "set_number": "75412",
       "mention_count": 3,
       "creators": [
@@ -8075,6 +8114,15 @@
         "KDX Bricks Analytics"
       ],
       "decisive": "against"
+    },
+    {
+      "set_number": "10361",
+      "mention_count": 2,
+      "creators": [
+        "Brick Investing",
+        "Valente Productions"
+      ],
+      "decisive": null
     },
     {
       "set_number": "10369",
@@ -8469,14 +8517,6 @@
       "decisive": "against"
     },
     {
-      "set_number": "75407",
-      "mention_count": 2,
-      "creators": [
-        "KDX Bricks Analytics"
-      ],
-      "decisive": "against"
-    },
-    {
       "set_number": "75408",
       "mention_count": 2,
       "creators": [
@@ -8851,14 +8891,6 @@
       "decisive": "against"
     },
     {
-      "set_number": "10361",
-      "mention_count": 1,
-      "creators": [
-        "Brick Investing"
-      ],
-      "decisive": null
-    },
-    {
       "set_number": "10362",
       "mention_count": 1,
       "creators": [
@@ -9155,6 +9187,14 @@
       "decisive": null
     },
     {
+      "set_number": "21362",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "21363",
       "mention_count": 1,
       "creators": [
@@ -9199,6 +9239,14 @@
       "mention_count": 1,
       "creators": [
         "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21589",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -10603,6 +10651,14 @@
       "decisive": null
     },
     {
+      "set_number": "76477",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "76478",
       "mention_count": 1,
       "creators": [
@@ -10796,32 +10852,27 @@
   ],
   "skipped": [
     {
-      "video_id": "1yafAeS9IHU",
+      "video_id": "yY87HCPmbZE",
       "creator": "Brick Investing",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "ywmas_G0bdU",
+      "video_id": "6ef7B17fiB4",
       "creator": "Brick Investing",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "x1YosIz9GC0",
-      "creator": "Brick Investing",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "zNxXX_KV5S8",
+      "video_id": "Y3z2GrM20tk",
       "creator": "Valente Productions",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "axyrkUtp3fU",
+      "video_id": "IGzyOFYJfuA",
       "creator": "Valente Productions",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "Ygm5HaSKpT0",
+      "video_id": "chl_7ZCdjwQ",
       "creator": "Valente Productions",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     }
@@ -10834,8 +10885,8 @@
     "key_configured": true,
     "cycle_reset": "2027-01-05",
     "cycle_cap": 98,
-    "credits_used_this_cycle": 63,
-    "credits_fetched_this_run": 4,
+    "credits_used_this_cycle": 64,
+    "credits_fetched_this_run": 1,
     "disabled_this_run": false
   },
   "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides. article_opinions are the written retiring-set lists (Investabrick, BrickBucks): each listed set counts as a recommends opinion for that creator, with the article URL as the source. retiring_universe is Brickset's retiring-soon list (current month onward): set number, name, theme, exit date, pieces, US retail price and community rating where parseable. kdx_enthusiasm is KDX Bricks Analytics' per-video data tables: enthusiasm rows carry an average score (0-3) and a mention count; 'against' rows carry a mentions-against count and score null. mentioned_sets ranks every 5-digit set by how many distinct videos/articles mention it across all sources, with the newest decisive stance or null. resale is eBay sold prices (Finding API findCompletedItems, free App ID): median / count / min / max of the most recent sold listings whose title names the set as a standalone token, USD only — sold_count 0 means no qualifying sold listings were found, not missing data. For Best Offer sales eBay reports the listed price, not the accepted offer price."

@@ -1447,11 +1447,70 @@
       "checked_at": "2026-12-14T00:37:30.377187+00:00",
       "transcript_source": "supadata native",
       "sets_found": {}
+    },
+    "yY87HCPmbZE": {
+      "creator": "Brick Investing",
+      "title": "This Lego Is SOLD OUT But There Is Still A Chance And It's On Sale",
+      "published_at": "2026-12-16T03:15:32+00:00",
+      "checked_at": "2026-12-16T19:19:56.762356+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "6ef7B17fiB4": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Was Loved By All And Is Gone - The Sale NEVER CAME",
+      "published_at": "2026-12-15T03:15:02+00:00",
+      "checked_at": "2026-12-16T19:19:56.762452+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "Y3z2GrM20tk": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 16 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-16T15:52:55+00:00",
+      "checked_at": "2026-12-16T19:19:57.046108+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "IGzyOFYJfuA": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 15 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-15T15:18:31+00:00",
+      "checked_at": "2026-12-16T19:19:57.046212+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "3BiSFnxj60I": {
+      "creator": "Valente Productions",
+      "title": "UNDERRATED LEGO Sets RETIRING in 2027! | LEGO Investing, Collecting News for 2027",
+      "published_at": "2026-12-14T18:00:07+00:00",
+      "checked_at": "2026-12-16T19:19:59.172955+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "10361": "neutral",
+        "76477": "neutral",
+        "21362": "neutral",
+        "75407": "neutral",
+        "21589": "neutral"
+      }
+    },
+    "chl_7ZCdjwQ": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 14 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-14T15:48:57+00:00",
+      "checked_at": "2026-12-16T19:19:59.173042+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     }
   },
   "supadata_usage": {
     "cycle_reset": "2027-01-05",
-    "used": 63
+    "used": 64
   },
   "articles": {
     "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch": {
@@ -2489,6 +2548,14 @@
       "published_at": "2026-12-12T21:28:05+00:00",
       "sets": {
         "11370": "neutral"
+      }
+    },
+    "3BiSFnxj60I": {
+      "creator": "Valente Productions",
+      "title": "UNDERRATED LEGO Sets RETIRING in 2027! | LEGO Investing, Collecting News for 2027",
+      "published_at": "2026-12-14T18:00:07+00:00",
+      "sets": {
+        "7000": "neutral"
       }
     }
   },
