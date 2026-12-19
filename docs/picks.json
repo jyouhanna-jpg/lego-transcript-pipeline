@@ -1,9 +1,75 @@
 {
-  "generated_at": "2026-12-16T19:20:00.252235+00:00",
+  "generated_at": "2026-12-19T14:53:49.416217+00:00",
   "videos_checked": 97,
   "transcripts_fetched": 1,
   "screened_in": 1,
   "opinions": [
+    {
+      "creator": "Valente Productions",
+      "video_id": "w886jPB4uIQ",
+      "video_title": "LEGO Set Retirement Updates! | LEGO Investing, Collecting News | LEGO Sets Brought Back to 2027!",
+      "video_url": "https://www.youtube.com/watch?v=w886jPB4uIQ",
+      "published_at": "2026-12-17T18:00:14+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "21063",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "41843",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "11372",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10352",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "10350",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "11387",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "11381",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40865",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40957",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40863",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40954",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40871",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40920",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40883",
+          "stance": "neutral"
+        }
+      ]
+    },
     {
       "creator": "Valente Productions",
       "video_id": "3BiSFnxj60I",
@@ -8089,6 +8155,14 @@
       "decisive": null
     },
     {
+      "set_number": "10350",
+      "mention_count": 2,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "10351",
       "mention_count": 2,
       "creators": [
@@ -8867,7 +8941,7 @@
       "decisive": "against"
     },
     {
-      "set_number": "10350",
+      "set_number": "10352",
       "mention_count": 1,
       "creators": [
         "Valente Productions"
@@ -8979,6 +9053,14 @@
       "decisive": null
     },
     {
+      "set_number": "11372",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "11374",
       "mention_count": 1,
       "creators": [
@@ -8993,6 +9075,22 @@
         "Lou's Bricks House"
       ],
       "decisive": "against"
+    },
+    {
+      "set_number": "11381",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "11387",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
     },
     {
       "set_number": "11388",
@@ -9031,6 +9129,14 @@
       "mention_count": 1,
       "creators": [
         "DG Bricks"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21063",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -9236,6 +9342,14 @@
     },
     {
       "set_number": "21373",
+      "mention_count": 1,
+      "creators": [
+        "Lou's Bricks House"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "21375",
       "mention_count": 1,
       "creators": [
         "Lou's Bricks House"
@@ -9467,10 +9581,42 @@
       "decisive": null
     },
     {
+      "set_number": "40863",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40865",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40871",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "40879",
       "mention_count": 1,
       "creators": [
         "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40883",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -9531,6 +9677,14 @@
       "decisive": null
     },
     {
+      "set_number": "40920",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "40921",
       "mention_count": 1,
       "creators": [
@@ -9543,6 +9697,30 @@
       "mention_count": 1,
       "creators": [
         "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40954",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40957",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "41843",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -10852,28 +11030,33 @@
   ],
   "skipped": [
     {
-      "video_id": "yY87HCPmbZE",
+      "video_id": "VVOF56evRBA",
       "creator": "Brick Investing",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "6ef7B17fiB4",
+      "video_id": "Pg_lYZLOQow",
       "creator": "Brick Investing",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "Y3z2GrM20tk",
+      "video_id": "d0r4gsFOLYo",
+      "creator": "Brick Investing",
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    {
+      "video_id": "AiZLzU7I6P0",
       "creator": "Valente Productions",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "IGzyOFYJfuA",
+      "video_id": "3SGf7LNn8-k",
       "creator": "Valente Productions",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "chl_7ZCdjwQ",
-      "creator": "Valente Productions",
+      "video_id": "VAs-sDpwyOg",
+      "creator": "Lou's Bricks House",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     }
   ],
@@ -10885,7 +11068,7 @@
     "key_configured": true,
     "cycle_reset": "2027-01-05",
     "cycle_cap": 98,
-    "credits_used_this_cycle": 64,
+    "credits_used_this_cycle": 65,
     "credits_fetched_this_run": 1,
     "disabled_this_run": false
   },

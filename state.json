@@ -1506,11 +1506,88 @@
       "transcript_source": null,
       "sets_found": {},
       "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "VVOF56evRBA": {
+      "creator": "Brick Investing",
+      "title": "This Lego Hunt Is About To Begin - Are You Going To Be Searching",
+      "published_at": "2026-12-18T21:00:11+00:00",
+      "checked_at": "2026-12-19T14:53:44.590841+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "Pg_lYZLOQow": {
+      "creator": "Brick Investing",
+      "title": "Lego GIFT WITH PURCHASE Unlocks If You Spend $130 - Are We Buying",
+      "published_at": "2026-12-18T03:15:20+00:00",
+      "checked_at": "2026-12-19T14:53:44.590901+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "d0r4gsFOLYo": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Is On Sale And Stock Is Dwindling - People Love These",
+      "published_at": "2026-12-17T03:15:35+00:00",
+      "checked_at": "2026-12-19T14:53:44.590950+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "AiZLzU7I6P0": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 18 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-18T15:45:13+00:00",
+      "checked_at": "2026-12-19T14:53:44.838758+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "w886jPB4uIQ": {
+      "creator": "Valente Productions",
+      "title": "LEGO Set Retirement Updates! | LEGO Investing, Collecting News | LEGO Sets Brought Back to 2027!",
+      "published_at": "2026-12-17T18:00:14+00:00",
+      "checked_at": "2026-12-19T14:53:48.049712+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "21063": "neutral",
+        "41843": "neutral",
+        "11372": "neutral",
+        "10352": "neutral",
+        "10350": "neutral",
+        "11387": "neutral",
+        "11381": "neutral",
+        "40865": "neutral",
+        "40957": "neutral",
+        "40863": "neutral",
+        "40954": "neutral",
+        "40871": "neutral",
+        "40920": "neutral",
+        "40883": "neutral"
+      }
+    },
+    "3SGf7LNn8-k": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 17 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-17T15:42:25+00:00",
+      "checked_at": "2026-12-19T14:53:48.049788+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "VAs-sDpwyOg": {
+      "creator": "Lou's Bricks House",
+      "title": "LEGO 2026 – GODZILLA! Biggest LEGO Ideas Set Ever!",
+      "published_at": "2026-12-18T22:34:52+00:00",
+      "checked_at": "2026-12-19T14:53:48.163952+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     }
   },
   "supadata_usage": {
     "cycle_reset": "2027-01-05",
-    "used": 64
+    "used": 65
   },
   "articles": {
     "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch": {
@@ -2556,6 +2633,22 @@
       "published_at": "2026-12-14T18:00:07+00:00",
       "sets": {
         "7000": "neutral"
+      }
+    },
+    "w886jPB4uIQ": {
+      "creator": "Valente Productions",
+      "title": "LEGO Set Retirement Updates! | LEGO Investing, Collecting News | LEGO Sets Brought Back to 2027!",
+      "published_at": "2026-12-17T18:00:14+00:00",
+      "sets": {
+        "7000": "neutral"
+      }
+    },
+    "VAs-sDpwyOg": {
+      "creator": "Lou's Bricks House",
+      "title": "LEGO 2026 – GODZILLA! Biggest LEGO Ideas Set Ever!",
+      "published_at": "2026-12-18T22:34:52+00:00",
+      "sets": {
+        "21375": "neutral"
       }
     }
   },
