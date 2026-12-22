@@ -1583,18 +1583,110 @@
       "transcript_source": null,
       "sets_found": {},
       "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "2uOwGcsTHgw": {
+      "creator": "Brick Investing",
+      "title": "These Lego Sets Have Dropped In Price And Selling Fast",
+      "published_at": "2026-12-22T03:15:11+00:00",
+      "checked_at": "2026-12-22T16:31:41.400943+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "vG9w7bLmi-M": {
+      "creator": "Brick Investing",
+      "title": "Lego Sales This Week - These Are Great Prices But Can They Go Lower",
+      "published_at": "2026-12-20T19:00:08+00:00",
+      "checked_at": "2026-12-22T16:31:41.401025+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "oJqOquvFTm0": {
+      "creator": "Brick Investing",
+      "title": "These Lego Sets Have A Bigger Sale - Are They Worth It At This Price",
+      "published_at": "2026-12-19T22:00:27+00:00",
+      "checked_at": "2026-12-22T16:31:46.861181+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "75448": "neutral",
+        "75441": "neutral",
+        "30726": "neutral",
+        "75377": "neutral",
+        "2199": "neutral",
+        "2260": "neutral",
+        "4480": "neutral",
+        "6188": "neutral",
+        "5953": "neutral",
+        "5495": "neutral",
+        "7254": "neutral"
+      }
+    },
+    "9dzadLa8QdI": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 22 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-22T15:23:02+00:00",
+      "checked_at": "2026-12-22T16:31:47.205149+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "V9lttkotmzw": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 21 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-21T14:39:55+00:00",
+      "checked_at": "2026-12-22T16:31:47.205186+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "ZlINWZ7pnvs": {
+      "creator": "Valente Productions",
+      "title": "LEGO Set Retirement Updates | LEGO Investing, Collecting News | LEGO Sets Extended to 2028 and More!",
+      "published_at": "2026-12-20T18:00:16+00:00",
+      "checked_at": "2026-12-22T16:31:51.592985+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "76300": "neutral",
+        "76355": "neutral",
+        "40519": "neutral",
+        "40813": "neutral",
+        "40817": "neutral",
+        "40820": "neutral",
+        "40809": "neutral",
+        "40518": "neutral",
+        "40569": "neutral"
+      }
+    },
+    "J7roLVutXio": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 20 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-20T15:47:41+00:00",
+      "checked_at": "2026-12-22T16:31:51.593083+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "kavgMWB0yBk": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 19 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-19T16:20:38+00:00",
+      "checked_at": "2026-12-22T16:31:51.593122+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     }
   },
   "supadata_usage": {
     "cycle_reset": "2027-01-05",
-    "used": 65
+    "used": 67
   },
   "articles": {
     "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch": {
       "creator": "BrickBucks",
       "article_title": "Top 10 LEGO Sets Retiring in 2026: An Investment Analysis",
       "article_url": "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch",
-      "fetched_at": "2026-12-14T00:37:30.562776+00:00",
+      "fetched_at": "2026-12-22T16:31:51.905298+00:00",
       "sets": [
         "75192",
         "10307",
@@ -2649,6 +2741,14 @@
       "published_at": "2026-12-18T22:34:52+00:00",
       "sets": {
         "21375": "neutral"
+      }
+    },
+    "ZlINWZ7pnvs": {
+      "creator": "Valente Productions",
+      "title": "LEGO Set Retirement Updates | LEGO Investing, Collecting News | LEGO Sets Extended to 2028 and More!",
+      "published_at": "2026-12-20T18:00:16+00:00",
+      "sets": {
+        "7000": "neutral"
       }
     }
   },
@@ -4770,7 +4870,7 @@
     }
   },
   "retiring_universe_cache": {
-    "fetched_at": "2026-12-14T00:37:31.859376+00:00",
+    "fetched_at": "2026-12-22T16:31:52.971543+00:00",
     "sets": [
       {
         "set_number": "40904",
@@ -4779,7 +4879,7 @@
         "exit_date": "2026-12-16",
         "pieces": 126,
         "retail_price_us": null,
-        "rating": null
+        "rating": 4.4
       },
       {
         "set_number": "10309",
@@ -4851,7 +4951,7 @@
         "exit_date": "2026-12-31",
         "pieces": 1161,
         "retail_price_us": 109.99,
-        "rating": 4.3
+        "rating": 4.2
       },
       {
         "set_number": "10351",
@@ -5076,7 +5176,7 @@
         "exit_date": "2026-12-31",
         "pieces": 133,
         "retail_price_us": 29.99,
-        "rating": 3.7
+        "rating": 3.9
       },
       {
         "set_number": "11207",
@@ -5274,7 +5374,7 @@
         "exit_date": "2026-12-31",
         "pieces": 2025,
         "retail_price_us": 219.99,
-        "rating": 4.0
+        "rating": 3.9
       },
       {
         "set_number": "21584",
@@ -5382,7 +5482,7 @@
         "exit_date": "2026-12-31",
         "pieces": 46,
         "retail_price_us": 4.99,
-        "rating": 2.9
+        "rating": 3.1
       },
       {
         "set_number": "30723",
@@ -5409,7 +5509,7 @@
         "exit_date": "2026-12-31",
         "pieces": 31,
         "retail_price_us": 4.99,
-        "rating": 3.3
+        "rating": 3.2
       },
       {
         "set_number": "30726",
@@ -5427,7 +5527,7 @@
         "exit_date": "2026-12-31",
         "pieces": 68,
         "retail_price_us": 4.99,
-        "rating": 3.4
+        "rating": 3.5
       },
       {
         "set_number": "30728",
@@ -5625,7 +5725,7 @@
         "exit_date": "2026-12-31",
         "pieces": 433,
         "retail_price_us": 39.99,
-        "rating": 4.0
+        "rating": 3.9
       },
       {
         "set_number": "40749",
@@ -5805,7 +5905,7 @@
         "exit_date": "2026-12-31",
         "pieces": 584,
         "retail_price_us": 39.99,
-        "rating": 4.1
+        "rating": 4.2
       },
       {
         "set_number": "40881",
@@ -6129,7 +6229,7 @@
         "exit_date": "2026-12-31",
         "pieces": 462,
         "retail_price_us": 49.99,
-        "rating": 3.9
+        "rating": 4.0
       },
       {
         "set_number": "42204",
@@ -6237,7 +6337,7 @@
         "exit_date": "2026-12-31",
         "pieces": 220,
         "retail_price_us": 19.99,
-        "rating": 3.6
+        "rating": 3.7
       },
       {
         "set_number": "42661",
@@ -6255,7 +6355,7 @@
         "exit_date": "2026-12-31",
         "pieces": 778,
         "retail_price_us": 59.99,
-        "rating": 4.0
+        "rating": 4.1
       },
       {
         "set_number": "42664",
@@ -6381,7 +6481,7 @@
         "exit_date": "2026-12-31",
         "pieces": 107,
         "retail_price_us": 9.99,
-        "rating": 3.4
+        "rating": 3.3
       },
       {
         "set_number": "42695",
@@ -6435,7 +6535,7 @@
         "exit_date": "2026-12-31",
         "pieces": 298,
         "retail_price_us": 24.99,
-        "rating": 4.5
+        "rating": 4.4
       },
       {
         "set_number": "43033",
@@ -6462,7 +6562,7 @@
         "exit_date": "2026-12-31",
         "pieces": 175,
         "retail_price_us": 19.99,
-        "rating": 3.7
+        "rating": 3.6
       },
       {
         "set_number": "43262",
@@ -6516,7 +6616,7 @@
         "exit_date": "2026-12-31",
         "pieces": 834,
         "retail_price_us": 89.99,
-        "rating": 4.2
+        "rating": 4.1
       },
       {
         "set_number": "43270",
@@ -6714,7 +6814,7 @@
         "exit_date": "2026-12-31",
         "pieces": 1086,
         "retail_price_us": 99.99,
-        "rating": 3.8
+        "rating": 3.7
       },
       {
         "set_number": "60447",
@@ -6741,7 +6841,7 @@
         "exit_date": "2026-12-31",
         "pieces": 82,
         "retail_price_us": 19.99,
-        "rating": 3.4
+        "rating": 3.6
       },
       {
         "set_number": "60464",
@@ -6840,7 +6940,7 @@
         "exit_date": "2026-12-31",
         "pieces": 88,
         "retail_price_us": 19.99,
-        "rating": 3.1
+        "rating": 3.4
       },
       {
         "set_number": "60493",
@@ -7092,7 +7192,7 @@
         "exit_date": "2026-12-31",
         "pieces": 79,
         "retail_price_us": 9.99,
-        "rating": 3.9
+        "rating": 3.8
       },
       {
         "set_number": "71839",
@@ -7155,7 +7255,7 @@
         "exit_date": "2026-12-31",
         "pieces": 364,
         "retail_price_us": 34.99,
-        "rating": 3.6
+        "rating": 3.7
       },
       {
         "set_number": "71856",
@@ -7407,7 +7507,7 @@
         "exit_date": "2026-12-31",
         "pieces": 1518,
         "retail_price_us": 159.99,
-        "rating": 4.3
+        "rating": 4.4
       },
       {
         "set_number": "76294",
@@ -7461,7 +7561,7 @@
         "exit_date": "2026-12-31",
         "pieces": 107,
         "retail_price_us": 14.99,
-        "rating": 3.4
+        "rating": 3.3
       },
       {
         "set_number": "76309",
@@ -7488,7 +7588,7 @@
         "exit_date": "2026-12-31",
         "pieces": 384,
         "retail_price_us": 54.99,
-        "rating": 3.3
+        "rating": 3.2
       },
       {
         "set_number": "76316",
@@ -7605,7 +7705,7 @@
         "exit_date": "2026-12-31",
         "pieces": 317,
         "retail_price_us": 44.99,
-        "rating": 2.9
+        "rating": 3.0
       },
       {
         "set_number": "76437",
@@ -7632,7 +7732,7 @@
         "exit_date": "2026-12-31",
         "pieces": 390,
         "retail_price_us": 49.99,
-        "rating": 3.8
+        "rating": 3.9
       },
       {
         "set_number": "76447",
@@ -7839,7 +7939,7 @@
         "exit_date": "2026-12-31",
         "pieces": 546,
         "retail_price_us": 64.99,
-        "rating": 3.6
+        "rating": 3.8
       },
       {
         "set_number": "77077",

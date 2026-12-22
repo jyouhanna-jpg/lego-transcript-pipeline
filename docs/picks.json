@@ -1,9 +1,109 @@
 {
-  "generated_at": "2026-12-19T14:53:49.416217+00:00",
+  "generated_at": "2026-12-22T16:33:28.528608+00:00",
   "videos_checked": 97,
-  "transcripts_fetched": 1,
-  "screened_in": 1,
+  "transcripts_fetched": 2,
+  "screened_in": 2,
   "opinions": [
+    {
+      "creator": "Valente Productions",
+      "video_id": "ZlINWZ7pnvs",
+      "video_title": "LEGO Set Retirement Updates | LEGO Investing, Collecting News | LEGO Sets Extended to 2028 and More!",
+      "video_url": "https://www.youtube.com/watch?v=ZlINWZ7pnvs",
+      "published_at": "2026-12-20T18:00:16+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "76300",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "76355",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40519",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40813",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40817",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40820",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40809",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40518",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "40569",
+          "stance": "neutral"
+        }
+      ]
+    },
+    {
+      "creator": "Brick Investing",
+      "video_id": "oJqOquvFTm0",
+      "video_title": "These Lego Sets Have A Bigger Sale - Are They Worth It At This Price",
+      "video_url": "https://www.youtube.com/watch?v=oJqOquvFTm0",
+      "published_at": "2026-12-19T22:00:27+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "75448",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75441",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "30726",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "75377",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2199",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "2260",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "4480",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "6188",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "5953",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "5495",
+          "stance": "neutral"
+        },
+        {
+          "set_number": "7254",
+          "stance": "neutral"
+        }
+      ]
+    },
     {
       "creator": "Valente Productions",
       "video_id": "w886jPB4uIQ",
@@ -2066,7 +2166,7 @@
       "creator": "BrickBucks",
       "article_title": "Top 10 LEGO Sets Retiring in 2026: An Investment Analysis",
       "article_url": "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch",
-      "fetched_at": "2026-12-14T00:37:30.562776+00:00",
+      "fetched_at": "2026-12-22T16:31:51.905298+00:00",
       "sets": [
         "75192",
         "10307",
@@ -2089,7 +2189,7 @@
       "exit_date": "2026-12-16",
       "pieces": 126,
       "retail_price_us": null,
-      "rating": null
+      "rating": 4.4
     },
     {
       "set_number": "10309",
@@ -2161,7 +2261,7 @@
       "exit_date": "2026-12-31",
       "pieces": 1161,
       "retail_price_us": 109.99,
-      "rating": 4.3
+      "rating": 4.2
     },
     {
       "set_number": "10351",
@@ -2386,7 +2486,7 @@
       "exit_date": "2026-12-31",
       "pieces": 133,
       "retail_price_us": 29.99,
-      "rating": 3.7
+      "rating": 3.9
     },
     {
       "set_number": "11207",
@@ -2584,7 +2684,7 @@
       "exit_date": "2026-12-31",
       "pieces": 2025,
       "retail_price_us": 219.99,
-      "rating": 4.0
+      "rating": 3.9
     },
     {
       "set_number": "21584",
@@ -2692,7 +2792,7 @@
       "exit_date": "2026-12-31",
       "pieces": 46,
       "retail_price_us": 4.99,
-      "rating": 2.9
+      "rating": 3.1
     },
     {
       "set_number": "30723",
@@ -2719,7 +2819,7 @@
       "exit_date": "2026-12-31",
       "pieces": 31,
       "retail_price_us": 4.99,
-      "rating": 3.3
+      "rating": 3.2
     },
     {
       "set_number": "30726",
@@ -2737,7 +2837,7 @@
       "exit_date": "2026-12-31",
       "pieces": 68,
       "retail_price_us": 4.99,
-      "rating": 3.4
+      "rating": 3.5
     },
     {
       "set_number": "30728",
@@ -2935,7 +3035,7 @@
       "exit_date": "2026-12-31",
       "pieces": 433,
       "retail_price_us": 39.99,
-      "rating": 4.0
+      "rating": 3.9
     },
     {
       "set_number": "40749",
@@ -3115,7 +3215,7 @@
       "exit_date": "2026-12-31",
       "pieces": 584,
       "retail_price_us": 39.99,
-      "rating": 4.1
+      "rating": 4.2
     },
     {
       "set_number": "40881",
@@ -3439,7 +3539,7 @@
       "exit_date": "2026-12-31",
       "pieces": 462,
       "retail_price_us": 49.99,
-      "rating": 3.9
+      "rating": 4.0
     },
     {
       "set_number": "42204",
@@ -3547,7 +3647,7 @@
       "exit_date": "2026-12-31",
       "pieces": 220,
       "retail_price_us": 19.99,
-      "rating": 3.6
+      "rating": 3.7
     },
     {
       "set_number": "42661",
@@ -3565,7 +3665,7 @@
       "exit_date": "2026-12-31",
       "pieces": 778,
       "retail_price_us": 59.99,
-      "rating": 4.0
+      "rating": 4.1
     },
     {
       "set_number": "42664",
@@ -3691,7 +3791,7 @@
       "exit_date": "2026-12-31",
       "pieces": 107,
       "retail_price_us": 9.99,
-      "rating": 3.4
+      "rating": 3.3
     },
     {
       "set_number": "42695",
@@ -3745,7 +3845,7 @@
       "exit_date": "2026-12-31",
       "pieces": 298,
       "retail_price_us": 24.99,
-      "rating": 4.5
+      "rating": 4.4
     },
     {
       "set_number": "43033",
@@ -3772,7 +3872,7 @@
       "exit_date": "2026-12-31",
       "pieces": 175,
       "retail_price_us": 19.99,
-      "rating": 3.7
+      "rating": 3.6
     },
     {
       "set_number": "43262",
@@ -3826,7 +3926,7 @@
       "exit_date": "2026-12-31",
       "pieces": 834,
       "retail_price_us": 89.99,
-      "rating": 4.2
+      "rating": 4.1
     },
     {
       "set_number": "43270",
@@ -4024,7 +4124,7 @@
       "exit_date": "2026-12-31",
       "pieces": 1086,
       "retail_price_us": 99.99,
-      "rating": 3.8
+      "rating": 3.7
     },
     {
       "set_number": "60447",
@@ -4051,7 +4151,7 @@
       "exit_date": "2026-12-31",
       "pieces": 82,
       "retail_price_us": 19.99,
-      "rating": 3.4
+      "rating": 3.6
     },
     {
       "set_number": "60464",
@@ -4150,7 +4250,7 @@
       "exit_date": "2026-12-31",
       "pieces": 88,
       "retail_price_us": 19.99,
-      "rating": 3.1
+      "rating": 3.4
     },
     {
       "set_number": "60493",
@@ -4402,7 +4502,7 @@
       "exit_date": "2026-12-31",
       "pieces": 79,
       "retail_price_us": 9.99,
-      "rating": 3.9
+      "rating": 3.8
     },
     {
       "set_number": "71839",
@@ -4465,7 +4565,7 @@
       "exit_date": "2026-12-31",
       "pieces": 364,
       "retail_price_us": 34.99,
-      "rating": 3.6
+      "rating": 3.7
     },
     {
       "set_number": "71856",
@@ -4717,7 +4817,7 @@
       "exit_date": "2026-12-31",
       "pieces": 1518,
       "retail_price_us": 159.99,
-      "rating": 4.3
+      "rating": 4.4
     },
     {
       "set_number": "76294",
@@ -4771,7 +4871,7 @@
       "exit_date": "2026-12-31",
       "pieces": 107,
       "retail_price_us": 14.99,
-      "rating": 3.4
+      "rating": 3.3
     },
     {
       "set_number": "76309",
@@ -4798,7 +4898,7 @@
       "exit_date": "2026-12-31",
       "pieces": 384,
       "retail_price_us": 54.99,
-      "rating": 3.3
+      "rating": 3.2
     },
     {
       "set_number": "76316",
@@ -4915,7 +5015,7 @@
       "exit_date": "2026-12-31",
       "pieces": 317,
       "retail_price_us": 44.99,
-      "rating": 2.9
+      "rating": 3.0
     },
     {
       "set_number": "76437",
@@ -4942,7 +5042,7 @@
       "exit_date": "2026-12-31",
       "pieces": 390,
       "retail_price_us": 49.99,
-      "rating": 3.8
+      "rating": 3.9
     },
     {
       "set_number": "76447",
@@ -5149,7 +5249,7 @@
       "exit_date": "2026-12-31",
       "pieces": 546,
       "retail_price_us": 64.99,
-      "rating": 3.6
+      "rating": 3.8
     },
     {
       "set_number": "77077",
@@ -7808,6 +7908,15 @@
       "decisive": "recommends"
     },
     {
+      "set_number": "76300",
+      "mention_count": 4,
+      "creators": [
+        "KDX Bricks Analytics",
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "76328",
       "mention_count": 4,
       "creators": [
@@ -8041,15 +8150,6 @@
         "DG Bricks"
       ],
       "decisive": "recommends"
-    },
-    {
-      "set_number": "76300",
-      "mention_count": 3,
-      "creators": [
-        "KDX Bricks Analytics",
-        "Valente Productions"
-      ],
-      "decisive": null
     },
     {
       "set_number": "76303",
@@ -8644,6 +8744,15 @@
     },
     {
       "set_number": "75433",
+      "mention_count": 2,
+      "creators": [
+        "Brick Investing",
+        "KDX Bricks Analytics"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "75441",
       "mention_count": 2,
       "creators": [
         "Brick Investing",
@@ -9365,6 +9474,14 @@
       "decisive": null
     },
     {
+      "set_number": "30726",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "31126",
       "mention_count": 1,
       "creators": [
@@ -9446,6 +9563,30 @@
     },
     {
       "set_number": "40499",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40518",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40519",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40569",
       "mention_count": 1,
       "creators": [
         "Valente Productions"
@@ -9573,10 +9714,42 @@
       "decisive": null
     },
     {
+      "set_number": "40809",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40813",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "40814",
       "mention_count": 1,
       "creators": [
         "Brick Domain"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40817",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
+      "set_number": "40820",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
       ],
       "decisive": null
     },
@@ -10389,6 +10562,14 @@
       "decisive": null
     },
     {
+      "set_number": "75377",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "75379",
       "mention_count": 1,
       "creators": [
@@ -10485,14 +10666,6 @@
       "decisive": "against"
     },
     {
-      "set_number": "75441",
-      "mention_count": 1,
-      "creators": [
-        "KDX Bricks Analytics"
-      ],
-      "decisive": null
-    },
-    {
       "set_number": "75442",
       "mention_count": 1,
       "creators": [
@@ -10531,6 +10704,14 @@
         "KDX Bricks Analytics"
       ],
       "decisive": "against"
+    },
+    {
+      "set_number": "75448",
+      "mention_count": 1,
+      "creators": [
+        "Brick Investing"
+      ],
+      "decisive": null
     },
     {
       "set_number": "75449",
@@ -10755,6 +10936,14 @@
         "Lou's Bricks House"
       ],
       "decisive": "against"
+    },
+    {
+      "set_number": "76355",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
     },
     {
       "set_number": "76394",
@@ -11030,33 +11219,33 @@
   ],
   "skipped": [
     {
-      "video_id": "VVOF56evRBA",
+      "video_id": "2uOwGcsTHgw",
       "creator": "Brick Investing",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "Pg_lYZLOQow",
+      "video_id": "vG9w7bLmi-M",
       "creator": "Brick Investing",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "d0r4gsFOLYo",
-      "creator": "Brick Investing",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "AiZLzU7I6P0",
+      "video_id": "9dzadLa8QdI",
       "creator": "Valente Productions",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "3SGf7LNn8-k",
+      "video_id": "V9lttkotmzw",
       "creator": "Valente Productions",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "VAs-sDpwyOg",
-      "creator": "Lou's Bricks House",
+      "video_id": "J7roLVutXio",
+      "creator": "Valente Productions",
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    {
+      "video_id": "kavgMWB0yBk",
+      "creator": "Valente Productions",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     }
   ],
@@ -11068,8 +11257,8 @@
     "key_configured": true,
     "cycle_reset": "2027-01-05",
     "cycle_cap": 98,
-    "credits_used_this_cycle": 65,
-    "credits_fetched_this_run": 1,
+    "credits_used_this_cycle": 67,
+    "credits_fetched_this_run": 2,
     "disabled_this_run": false
   },
   "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides. article_opinions are the written retiring-set lists (Investabrick, BrickBucks): each listed set counts as a recommends opinion for that creator, with the article URL as the source. retiring_universe is Brickset's retiring-soon list (current month onward): set number, name, theme, exit date, pieces, US retail price and community rating where parseable. kdx_enthusiasm is KDX Bricks Analytics' per-video data tables: enthusiasm rows carry an average score (0-3) and a mention count; 'against' rows carry a mentions-against count and score null. mentioned_sets ranks every 5-digit set by how many distinct videos/articles mention it across all sources, with the newest decisive stance or null. resale is eBay sold prices (Finding API findCompletedItems, free App ID): median / count / min / max of the most recent sold listings whose title names the set as a standalone token, USD only — sold_count 0 means no qualifying sold listings were found, not missing data. For Best Offer sales eBay reports the listed price, not the accepted offer price."
