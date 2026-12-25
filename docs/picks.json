@@ -1,9 +1,23 @@
 {
-  "generated_at": "2026-12-22T16:33:28.528608+00:00",
+  "generated_at": "2026-12-25T16:18:35.647454+00:00",
   "videos_checked": 97,
-  "transcripts_fetched": 2,
-  "screened_in": 2,
+  "transcripts_fetched": 1,
+  "screened_in": 1,
   "opinions": [
+    {
+      "creator": "Valente Productions",
+      "video_id": "iuY2YDLIlFM",
+      "video_title": "Upcoming LEGO Promotions! | Christmas Clearance Sale?! | Collecting and Investing News December 2026",
+      "video_url": "https://www.youtube.com/watch?v=iuY2YDLIlFM",
+      "published_at": "2026-12-23T17:59:59+00:00",
+      "transcript_source": "supadata native",
+      "sets": [
+        {
+          "set_number": "50028",
+          "stance": "neutral"
+        }
+      ]
+    },
     {
       "creator": "Valente Productions",
       "video_id": "ZlINWZ7pnvs",
@@ -10210,6 +10224,14 @@
       "decisive": null
     },
     {
+      "set_number": "50028",
+      "mention_count": 1,
+      "creators": [
+        "Valente Productions"
+      ],
+      "decisive": null
+    },
+    {
       "set_number": "60368",
       "mention_count": 1,
       "creators": [
@@ -11219,32 +11241,27 @@
   ],
   "skipped": [
     {
-      "video_id": "2uOwGcsTHgw",
+      "video_id": "Gy4H9g2EMZo",
       "creator": "Brick Investing",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "vG9w7bLmi-M",
+      "video_id": "hN2sD7bf2n8",
       "creator": "Brick Investing",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "9dzadLa8QdI",
+      "video_id": "OY6aGz8pRy8",
+      "creator": "Brick Investing",
+      "reason": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    {
+      "video_id": "Y0_XOUV26eU",
       "creator": "Valente Productions",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     },
     {
-      "video_id": "V9lttkotmzw",
-      "creator": "Valente Productions",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "J7roLVutXio",
-      "creator": "Valente Productions",
-      "reason": "screened out: title (not a list/ranking/review/deals video)"
-    },
-    {
-      "video_id": "kavgMWB0yBk",
+      "video_id": "V_CBGMXgN6g",
       "creator": "Valente Productions",
       "reason": "screened out: title (not a list/ranking/review/deals video)"
     }
@@ -11257,8 +11274,8 @@
     "key_configured": true,
     "cycle_reset": "2027-01-05",
     "cycle_cap": 98,
-    "credits_used_this_cycle": 67,
-    "credits_fetched_this_run": 2,
+    "credits_used_this_cycle": 68,
+    "credits_fetched_this_run": 1,
     "disabled_this_run": false
   },
   "notes": "Opinions come from spoken audio (auto-captions). Stance: recommends / against / neutral. The Base44 app should merge these with its title/description/chapter matches; newest video per set per creator decides. article_opinions are the written retiring-set lists (Investabrick, BrickBucks): each listed set counts as a recommends opinion for that creator, with the article URL as the source. retiring_universe is Brickset's retiring-soon list (current month onward): set number, name, theme, exit date, pieces, US retail price and community rating where parseable. kdx_enthusiasm is KDX Bricks Analytics' per-video data tables: enthusiasm rows carry an average score (0-3) and a mention count; 'against' rows carry a mentions-against count and score null. mentioned_sets ranks every 5-digit set by how many distinct videos/articles mention it across all sources, with the newest decisive stance or null. resale is eBay sold prices (Finding API findCompletedItems, free App ID): median / count / min / max of the most recent sold listings whose title names the set as a standalone token, USD only — sold_count 0 means no qualifying sold listings were found, not missing data. For Best Offer sales eBay reports the listed price, not the accepted offer price."

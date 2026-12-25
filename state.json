@@ -1675,11 +1675,66 @@
       "transcript_source": null,
       "sets_found": {},
       "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "Gy4H9g2EMZo": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Is Finally On Sale In Store For $55 - I've Been Waiting",
+      "published_at": "2026-12-25T03:15:15+00:00",
+      "checked_at": "2026-12-25T16:18:25.257872+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "hN2sD7bf2n8": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Had A Short Shelf Life But The Sale Never Came",
+      "published_at": "2026-12-24T03:15:39+00:00",
+      "checked_at": "2026-12-25T16:18:25.258011+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "OY6aGz8pRy8": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Is Loved By All - One Store Has It In Stock",
+      "published_at": "2026-12-23T03:15:33+00:00",
+      "checked_at": "2026-12-25T16:18:25.258120+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "Y0_XOUV26eU": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 24 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-24T17:13:29+00:00",
+      "checked_at": "2026-12-25T16:18:25.675504+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "iuY2YDLIlFM": {
+      "creator": "Valente Productions",
+      "title": "Upcoming LEGO Promotions! | Christmas Clearance Sale?! | Collecting and Investing News December 2026",
+      "published_at": "2026-12-23T17:59:59+00:00",
+      "checked_at": "2026-12-25T16:18:34.328913+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "50028": "neutral"
+      }
+    },
+    "V_CBGMXgN6g": {
+      "creator": "Valente Productions",
+      "title": "LEGO Star Wars Advent Calendar 2026 | Day 23 #christmas #starwars #adventcalendar #lego #2026",
+      "published_at": "2026-12-23T15:33:44+00:00",
+      "checked_at": "2026-12-25T16:18:34.328995+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     }
   },
   "supadata_usage": {
     "cycle_reset": "2027-01-05",
-    "used": 67
+    "used": 68
   },
   "articles": {
     "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch": {
@@ -2747,6 +2802,14 @@
       "creator": "Valente Productions",
       "title": "LEGO Set Retirement Updates | LEGO Investing, Collecting News | LEGO Sets Extended to 2028 and More!",
       "published_at": "2026-12-20T18:00:16+00:00",
+      "sets": {
+        "7000": "neutral"
+      }
+    },
+    "iuY2YDLIlFM": {
+      "creator": "Valente Productions",
+      "title": "Upcoming LEGO Promotions! | Christmas Clearance Sale?! | Collecting and Investing News December 2026",
+      "published_at": "2026-12-23T17:59:59+00:00",
       "sets": {
         "7000": "neutral"
       }
