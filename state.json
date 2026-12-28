@@ -1730,11 +1730,90 @@
       "transcript_source": null,
       "sets_found": {},
       "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "pss1umyUQg0": {
+      "creator": "Brick Investing",
+      "title": "Lego Sales This Week - This May Be The Last Week Of These Sales",
+      "published_at": "2026-12-27T19:00:09+00:00",
+      "checked_at": "2026-12-28T19:50:11.562623+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "j6vS10kimvk": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Is Currently On Sale And We Got Double Points On Sets",
+      "published_at": "2026-12-26T23:00:25+00:00",
+      "checked_at": "2026-12-28T19:50:11.562676+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "HmI_JZCW24Q": {
+      "creator": "Brick Investing",
+      "title": "Lego Has Dropped A Massive Sale - Merry Christmas Everyone",
+      "published_at": "2026-12-26T01:16:19+00:00",
+      "checked_at": "2026-12-28T19:50:11.562721+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "tZTEwzEp8Zk": {
+      "creator": "Valente Productions",
+      "title": "LEGO Fortnite Minifigure Stand Series | Episode 9 #lego #fortnite #legofortnite #shorts",
+      "published_at": "2026-12-28T14:35:10+00:00",
+      "checked_at": "2026-12-28T19:50:11.807616+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "PJjCTpzZgVY": {
+      "creator": "Valente Productions",
+      "title": "NEW CREATOR GWP REVEALED! | Clock Tower GWP! | Collecting and Investing News December 2026",
+      "published_at": "2026-12-27T18:00:07+00:00",
+      "checked_at": "2026-12-28T19:50:15.688556+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "50038": "neutral",
+        "50029": "neutral"
+      }
+    },
+    "7eqsdF3EwzA": {
+      "creator": "Valente Productions",
+      "title": "LEGO Fortnite Minifigure Stand Series | Episode 8 #lego #fortnite #legofortnite #shorts",
+      "published_at": "2026-12-27T14:06:27+00:00",
+      "checked_at": "2026-12-28T19:50:15.688624+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "nZ-LXi-91p0": {
+      "creator": "Valente Productions",
+      "title": "DON'T FORGET THESE LEGO Sets RETIRING in 2027! | LEGO Investing, Collecting News for 2027",
+      "published_at": "2026-12-26T18:00:03+00:00",
+      "checked_at": "2026-12-28T19:50:19.153877+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "31215": "neutral",
+        "77985": "neutral",
+        "10307": "neutral",
+        "77081": "neutral",
+        "76344": "neutral"
+      }
+    },
+    "qNAHJongr58": {
+      "creator": "Valente Productions",
+      "title": "LEGO Fortnite Minifigure Stand Series | Episode 7 #lego #fortnite #legofortnite #shorts",
+      "published_at": "2026-12-26T13:42:21+00:00",
+      "checked_at": "2026-12-28T19:50:19.153964+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
     }
   },
   "supadata_usage": {
     "cycle_reset": "2027-01-05",
-    "used": 68
+    "used": 70
   },
   "articles": {
     "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch": {
@@ -2810,6 +2889,22 @@
       "creator": "Valente Productions",
       "title": "Upcoming LEGO Promotions! | Christmas Clearance Sale?! | Collecting and Investing News December 2026",
       "published_at": "2026-12-23T17:59:59+00:00",
+      "sets": {
+        "7000": "neutral"
+      }
+    },
+    "PJjCTpzZgVY": {
+      "creator": "Valente Productions",
+      "title": "NEW CREATOR GWP REVEALED! | Clock Tower GWP! | Collecting and Investing News December 2026",
+      "published_at": "2026-12-27T18:00:07+00:00",
+      "sets": {
+        "7000": "neutral"
+      }
+    },
+    "nZ-LXi-91p0": {
+      "creator": "Valente Productions",
+      "title": "DON'T FORGET THESE LEGO Sets RETIRING in 2027! | LEGO Investing, Collecting News for 2027",
+      "published_at": "2026-12-26T18:00:03+00:00",
       "sets": {
         "7000": "neutral"
       }
