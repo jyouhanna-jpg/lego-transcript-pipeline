@@ -1809,18 +1809,84 @@
       "transcript_source": null,
       "sets_found": {},
       "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "8CG8j8eELdU": {
+      "creator": "Brick Investing",
+      "title": "Lego Has One Set That Is 50% Off And Another Set That Is 20% Off",
+      "published_at": "2026-12-31T03:15:24+00:00",
+      "checked_at": "2026-12-31T17:00:04.134772+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "SL43Fkh5hmc": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Is On SALE At This Unknown Store - Almost Gone",
+      "published_at": "2026-12-30T03:15:37+00:00",
+      "checked_at": "2026-12-31T17:00:04.134865+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "e-Nv-X_Qvco": {
+      "creator": "Brick Investing",
+      "title": "This Lego Set Is Retiring And On Sale - Will It Hit 40% Off",
+      "published_at": "2026-12-29T03:15:08+00:00",
+      "checked_at": "2026-12-31T17:00:09.208062+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "40804": "neutral",
+        "40924": "neutral",
+        "40803": "neutral",
+        "10338": "neutral",
+        "10358": "neutral",
+        "10302": "neutral",
+        "2566": "neutral",
+        "6940": "neutral",
+        "3199": "neutral",
+        "2251": "neutral",
+        "2265": "neutral",
+        "3995": "neutral",
+        "3230": "neutral",
+        "2862": "neutral",
+        "6964": "neutral",
+        "7495": "neutral"
+      }
+    },
+    "DqT0RkrjwR4": {
+      "creator": "Valente Productions",
+      "title": "LEGO Fortnite Minifigure Stand Series | Episode 10 #lego #fortnite #legofortnite #shorts",
+      "published_at": "2026-12-31T11:33:55+00:00",
+      "checked_at": "2026-12-31T17:00:09.429480+00:00",
+      "transcript_source": null,
+      "sets_found": {},
+      "screened_out": "screened out: title (not a list/ranking/review/deals video)"
+    },
+    "aEtWr_7Wqyo": {
+      "creator": "Valente Productions",
+      "title": "LEGO Sets Releasing IN 2027 AND Retiring IN 2027! | LEGO Investing, Collecting News for 2027",
+      "published_at": "2026-12-30T18:00:09+00:00",
+      "checked_at": "2026-12-31T17:00:12.312510+00:00",
+      "transcript_source": "supadata native",
+      "sets_found": {
+        "71889": "neutral",
+        "40994": "neutral",
+        "67023": "neutral",
+        "80123": "neutral",
+        "60519": "neutral"
+      }
     }
   },
   "supadata_usage": {
     "cycle_reset": "2027-01-05",
-    "used": 70
+    "used": 72
   },
   "articles": {
     "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch": {
       "creator": "BrickBucks",
       "article_title": "Top 10 LEGO Sets Retiring in 2026: An Investment Analysis",
       "article_url": "https://www.brickbucks.com/blog/top-10-retiring-sets-to-watch",
-      "fetched_at": "2026-12-22T16:31:51.905298+00:00",
+      "fetched_at": "2026-12-31T17:00:12.507848+00:00",
       "sets": [
         "75192",
         "10307",
@@ -2905,6 +2971,14 @@
       "creator": "Valente Productions",
       "title": "DON'T FORGET THESE LEGO Sets RETIRING in 2027! | LEGO Investing, Collecting News for 2027",
       "published_at": "2026-12-26T18:00:03+00:00",
+      "sets": {
+        "7000": "neutral"
+      }
+    },
+    "aEtWr_7Wqyo": {
+      "creator": "Valente Productions",
+      "title": "LEGO Sets Releasing IN 2027 AND Retiring IN 2027! | LEGO Investing, Collecting News for 2027",
+      "published_at": "2026-12-30T18:00:09+00:00",
       "sets": {
         "7000": "neutral"
       }
@@ -5028,7 +5102,7 @@
     }
   },
   "retiring_universe_cache": {
-    "fetched_at": "2026-12-22T16:31:52.971543+00:00",
+    "fetched_at": "2026-12-31T17:00:13.282789+00:00",
     "sets": [
       {
         "set_number": "40904",
@@ -5037,22 +5111,22 @@
         "exit_date": "2026-12-16",
         "pieces": 126,
         "retail_price_us": null,
-        "rating": 4.4
+        "rating": 4.2
       },
       {
         "set_number": "10309",
         "name": "Succulents",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 771,
         "retail_price_us": 49.99,
-        "rating": 4.2
+        "rating": 4.1
       },
       {
         "set_number": "10315",
         "name": "Tranquil Garden",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1363,
         "retail_price_us": 109.99,
         "rating": 4.4
@@ -5061,7 +5135,7 @@
         "set_number": "10318",
         "name": "Concorde",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2083,
         "retail_price_us": 199.99,
         "rating": 4.5
@@ -5070,7 +5144,7 @@
         "set_number": "10335",
         "name": "The Endurance",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 3011,
         "retail_price_us": 269.99,
         "rating": 4.4
@@ -5079,7 +5153,7 @@
         "set_number": "10337",
         "name": "Lamborghini Countach 5000 Quattrovalvole",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1506,
         "retail_price_us": 179.99,
         "rating": 4.2
@@ -5088,7 +5162,7 @@
         "set_number": "10340",
         "name": "Wreath",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1194,
         "retail_price_us": 99.99,
         "rating": 3.8
@@ -5097,7 +5171,7 @@
         "set_number": "10341",
         "name": "NASA Artemis Space Launch System",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 3601,
         "retail_price_us": 259.99,
         "rating": 4.4
@@ -5106,7 +5180,7 @@
         "set_number": "10345",
         "name": "Flower Arrangement",
         "theme": "Botanicals",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1161,
         "retail_price_us": 109.99,
         "rating": 4.2
@@ -5115,7 +5189,7 @@
         "set_number": "10351",
         "name": "Sherlock Holmes: Book Nook",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1359,
         "retail_price_us": 129.99,
         "rating": 4.6
@@ -5124,7 +5198,7 @@
         "set_number": "10353",
         "name": "Williams Racing FW14B & Nigel Mansell",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 799,
         "retail_price_us": 79.99,
         "rating": 4.1
@@ -5133,7 +5207,7 @@
         "set_number": "10363",
         "name": "Leonardo da Vinci's Flying Machine",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 493,
         "retail_price_us": 49.99,
         "rating": 4.2
@@ -5142,7 +5216,7 @@
         "set_number": "10370",
         "name": "Poinsettia",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 608,
         "retail_price_us": 49.99,
         "rating": 3.9
@@ -5151,7 +5225,7 @@
         "set_number": "10412",
         "name": "Animal Train",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 19,
         "retail_price_us": 19.99,
         "rating": null
@@ -5160,7 +5234,7 @@
         "set_number": "10441",
         "name": "Shape Sorter: Puppy House",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 17,
         "retail_price_us": 34.99,
         "rating": null
@@ -5169,7 +5243,7 @@
         "set_number": "10442",
         "name": "Wild Animal Families: Penguins & Lions",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 10,
         "retail_price_us": 9.99,
         "rating": 3.9
@@ -5178,7 +5252,7 @@
         "set_number": "10443",
         "name": "First Time at the Airport",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 23,
         "retail_price_us": 34.99,
         "rating": null
@@ -5187,7 +5261,7 @@
         "set_number": "10444",
         "name": "Creative Garden & Flowers",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 45,
         "retail_price_us": 19.99,
         "rating": null
@@ -5196,7 +5270,7 @@
         "set_number": "10445",
         "name": "F1 Team Racing Cars & Drivers",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 70,
         "retail_price_us": 44.99,
         "rating": null
@@ -5205,7 +5279,7 @@
         "set_number": "10446",
         "name": "3in1 Wild Animal Families",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 92,
         "retail_price_us": 79.99,
         "rating": null
@@ -5214,7 +5288,7 @@
         "set_number": "10448",
         "name": "3in1 Animals on Wheels",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 58,
         "retail_price_us": 39.99,
         "rating": null
@@ -5223,7 +5297,7 @@
         "set_number": "10450",
         "name": "Hopsy's Castle Game",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 47,
         "retail_price_us": 44.99,
         "rating": null
@@ -5232,7 +5306,7 @@
         "set_number": "10451",
         "name": "3in1 Dinosaurs on Wheels",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 108,
         "retail_price_us": 74.99,
         "rating": null
@@ -5241,7 +5315,7 @@
         "set_number": "10452",
         "name": "Camping Trip",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 32,
         "retail_price_us": 19.99,
         "rating": null
@@ -5250,7 +5324,7 @@
         "set_number": "10453",
         "name": "Funfair",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 53,
         "retail_price_us": 49.99,
         "rating": null
@@ -5259,7 +5333,7 @@
         "set_number": "10455",
         "name": "Anna and Elsa's Frozen Castle Party",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 54,
         "retail_price_us": 64.99,
         "rating": null
@@ -5268,7 +5342,7 @@
         "set_number": "10456",
         "name": "McQueen's Visit to Doc's Garage",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 35,
         "retail_price_us": 29.99,
         "rating": null
@@ -5277,7 +5351,7 @@
         "set_number": "10458",
         "name": "Ice Cream Trip with Bluey",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 22,
         "retail_price_us": 29.99,
         "rating": null
@@ -5286,7 +5360,7 @@
         "set_number": "10459",
         "name": "Bluey's Family House with Memory Game",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 83,
         "retail_price_us": 69.99,
         "rating": null
@@ -5295,7 +5369,7 @@
         "set_number": "10461",
         "name": "Grandpa Pig's Garden and Greenhouse",
         "theme": "Duplo",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 102,
         "retail_price_us": 89.99,
         "rating": null
@@ -5304,7 +5378,7 @@
         "set_number": "11198",
         "name": "Spin and Electro Dinosaur Vehicle Chase",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 124,
         "retail_price_us": 19.99,
         "rating": 3.4
@@ -5313,7 +5387,7 @@
         "set_number": "11200",
         "name": "Spidey and Gobby's Raptor Battle at Tree House HQ",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 143,
         "retail_price_us": 54.99,
         "rating": 3.6
@@ -5322,25 +5396,25 @@
         "set_number": "11201",
         "name": "Playground Fun with Bluey and Chloe",
         "theme": "Bluey",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 104,
         "retail_price_us": 19.99,
-        "rating": 3.6
+        "rating": 3.4
       },
       {
         "set_number": "11202",
         "name": "Bluey's Beach & Family Car Trip",
         "theme": "Bluey",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 133,
         "retail_price_us": 29.99,
-        "rating": 3.9
+        "rating": 3.8
       },
       {
         "set_number": "11207",
         "name": "Spidey: Underwater Vehicles",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 154,
         "retail_price_us": 34.99,
         "rating": null
@@ -5349,7 +5423,7 @@
         "set_number": "21266",
         "name": "The Nether Lava Battle",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 99,
         "retail_price_us": 9.99,
         "rating": 3.9
@@ -5358,7 +5432,7 @@
         "set_number": "21267",
         "name": "The Illager Desert Patrol",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 105,
         "retail_price_us": 14.99,
         "rating": 4.2
@@ -5367,7 +5441,7 @@
         "set_number": "21268",
         "name": "The Baby Pig House",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 238,
         "retail_price_us": 19.99,
         "rating": 4.1
@@ -5376,7 +5450,7 @@
         "set_number": "21269",
         "name": "The Armadillo Mine Expedition",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 247,
         "retail_price_us": 29.99,
         "rating": 3.8
@@ -5385,7 +5459,7 @@
         "set_number": "21270",
         "name": "The Mooshroom House",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 500,
         "retail_price_us": 49.99,
         "rating": 3.6
@@ -5394,16 +5468,16 @@
         "set_number": "21272",
         "name": "Woodland Mansion Fighting Ring",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 491,
         "retail_price_us": 49.99,
-        "rating": 3.9
+        "rating": 3.8
       },
       {
         "set_number": "21273",
         "name": "The Ghast Balloon Village Attack",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 555,
         "retail_price_us": 69.99,
         "rating": 3.8
@@ -5412,7 +5486,7 @@
         "set_number": "21274",
         "name": "The Warden Encounter",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 238,
         "retail_price_us": 19.99,
         "rating": 4.2
@@ -5421,7 +5495,7 @@
         "set_number": "21275",
         "name": "The TNT Jungle House",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 287,
         "retail_price_us": 29.99,
         "rating": 4.0
@@ -5430,7 +5504,7 @@
         "set_number": "21277",
         "name": "The Pickaxe Mine",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 530,
         "retail_price_us": 54.99,
         "rating": 3.6
@@ -5439,16 +5513,16 @@
         "set_number": "21278",
         "name": "The Pillager Outpost and Ravager",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 665,
         "retail_price_us": 79.99,
-        "rating": 4.1
+        "rating": 4.0
       },
       {
         "set_number": "21279",
         "name": "The Enderman Tower",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 867,
         "retail_price_us": 99.99,
         "rating": 4.6
@@ -5457,7 +5531,7 @@
         "set_number": "21282",
         "name": "The Parrot Houses",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 535,
         "retail_price_us": 69.99,
         "rating": 5.0
@@ -5466,7 +5540,7 @@
         "set_number": "21323",
         "name": "Grand Piano",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 3662,
         "retail_price_us": 399.99,
         "rating": 4.4
@@ -5475,7 +5549,7 @@
         "set_number": "21333",
         "name": "Vincent van Gogh - The Starry Night",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2316,
         "retail_price_us": 169.99,
         "rating": 4.5
@@ -5484,7 +5558,7 @@
         "set_number": "21345",
         "name": "Polaroid OneStep SX-70 Camera",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 516,
         "retail_price_us": 79.99,
         "rating": 4.0
@@ -5493,7 +5567,7 @@
         "set_number": "21351",
         "name": "Disney Tim Burton's The Nightmare Before Christmas",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2193,
         "retail_price_us": 199.99,
         "rating": 4.3
@@ -5502,7 +5576,7 @@
         "set_number": "21353",
         "name": "The Botanical Garden",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 3792,
         "retail_price_us": 329.99,
         "rating": 4.4
@@ -5511,16 +5585,16 @@
         "set_number": "21355",
         "name": "The Evolution of STEM",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 879,
         "retail_price_us": 79.99,
-        "rating": 4.1
+        "rating": 4.2
       },
       {
         "set_number": "21356",
         "name": "River Steamboat",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 4090,
         "retail_price_us": 329.99,
         "rating": 4.3
@@ -5529,7 +5603,7 @@
         "set_number": "21360",
         "name": "Willy Wonka & the Chocolate Factory",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2025,
         "retail_price_us": 219.99,
         "rating": 3.9
@@ -5538,7 +5612,7 @@
         "set_number": "21584",
         "name": "Nether & End Portal Journey",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 192,
         "retail_price_us": 14.99,
         "rating": 3.7
@@ -5547,16 +5621,16 @@
         "set_number": "30687",
         "name": "Bluey Tea Party",
         "theme": "Bluey",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 33,
         "retail_price_us": 4.99,
-        "rating": 3.9
+        "rating": 3.8
       },
       {
         "set_number": "30692",
         "name": "Christmas Chimney Fun with Santa",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 60,
         "retail_price_us": 4.99,
         "rating": 3.4
@@ -5565,7 +5639,7 @@
         "set_number": "30700",
         "name": "Arin vs. Dragonian Battle",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 48,
         "retail_price_us": null,
         "rating": 3.9
@@ -5574,16 +5648,16 @@
         "set_number": "30701",
         "name": "Field Flowers",
         "theme": "Botanicals",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 77,
         "retail_price_us": 4.99,
-        "rating": 3.9
+        "rating": 3.8
       },
       {
         "set_number": "30714",
         "name": "Orange Cat",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 79,
         "retail_price_us": 4.99,
         "rating": 3.8
@@ -5592,16 +5666,16 @@
         "set_number": "30715",
         "name": "Cute Animal Birthday Party",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 64,
         "retail_price_us": 4.99,
-        "rating": 3.4
+        "rating": 3.3
       },
       {
         "set_number": "30716",
         "name": "Cute Easter Bunny",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 66,
         "retail_price_us": 4.99,
         "rating": 3.6
@@ -5610,25 +5684,25 @@
         "set_number": "30719",
         "name": "Go-Kart Racer",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 48,
         "retail_price_us": 4.99,
-        "rating": 4.0
+        "rating": 3.9
       },
       {
         "set_number": "30720",
         "name": "Ariel & Flounder's Birthday Music Fun",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 39,
         "retail_price_us": 4.99,
-        "rating": 4.4
+        "rating": 4.5
       },
       {
         "set_number": "30721",
         "name": "Flower Stand with Roses",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 55,
         "retail_price_us": 4.99,
         "rating": 4.1
@@ -5637,7 +5711,7 @@
         "set_number": "30722",
         "name": "Garden Bunny House",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 46,
         "retail_price_us": 4.99,
         "rating": 3.1
@@ -5646,16 +5720,16 @@
         "set_number": "30723",
         "name": "Cole's Car",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 39,
         "retail_price_us": 4.99,
-        "rating": 3.9
+        "rating": 4.0
       },
       {
         "set_number": "30724",
         "name": "Dumbledore's Office with Harry Potter",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 42,
         "retail_price_us": 4.99,
         "rating": 3.8
@@ -5664,7 +5738,7 @@
         "set_number": "30725",
         "name": "Spider-Man vs. Anti-Venom Heist",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 31,
         "retail_price_us": 4.99,
         "rating": 3.2
@@ -5673,7 +5747,7 @@
         "set_number": "30726",
         "name": "Bruce Wayne and the Batsuit",
         "theme": "DC Comics Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 35,
         "retail_price_us": 4.99,
         "rating": 4.0
@@ -5682,7 +5756,7 @@
         "set_number": "30727",
         "name": "TIE Advanced",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 68,
         "retail_price_us": 4.99,
         "rating": 3.5
@@ -5691,7 +5765,7 @@
         "set_number": "30728",
         "name": "The Razor Crest",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 74,
         "retail_price_us": 4.99,
         "rating": 3.8
@@ -5700,7 +5774,7 @@
         "set_number": "30731",
         "name": "Tom Nook and Flying Present",
         "theme": "Animal Crossing",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 33,
         "retail_price_us": 4.99,
         "rating": 3.9
@@ -5709,16 +5783,16 @@
         "set_number": "30732",
         "name": "Alex's Campfire Conflict",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 31,
         "retail_price_us": 4.99,
-        "rating": 3.4
+        "rating": 3.5
       },
       {
         "set_number": "30733",
         "name": "Badnik: Skorp",
         "theme": "Sonic the Hedgehog",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 80,
         "retail_price_us": 4.99,
         "rating": 4.2
@@ -5727,7 +5801,7 @@
         "set_number": "30734",
         "name": "Mini F1 ACADEMY Car",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 58,
         "retail_price_us": 4.99,
         "rating": 3.8
@@ -5736,7 +5810,7 @@
         "set_number": "30735",
         "name": "Hot Rod Car",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 83,
         "retail_price_us": 4.99,
         "rating": 4.2
@@ -5745,16 +5819,16 @@
         "set_number": "30736",
         "name": "White Seaplane",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 82,
         "retail_price_us": 4.99,
-        "rating": 4.0
+        "rating": 4.1
       },
       {
         "set_number": "31136",
         "name": "Exotic Parrot",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 253,
         "retail_price_us": 19.99,
         "rating": 4.0
@@ -5763,7 +5837,7 @@
         "set_number": "31148",
         "name": "Retro Roller Skate",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 342,
         "retail_price_us": 29.99,
         "rating": 3.9
@@ -5772,7 +5846,7 @@
         "set_number": "31151",
         "name": "T. rex",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 626,
         "retail_price_us": 59.99,
         "rating": 4.0
@@ -5781,7 +5855,7 @@
         "set_number": "31169",
         "name": "Typewriter with Flowers",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 363,
         "retail_price_us": 29.99,
         "rating": 4.0
@@ -5790,7 +5864,7 @@
         "set_number": "31171",
         "name": "Majestic Rhino",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 780,
         "retail_price_us": 59.99,
         "rating": 4.0
@@ -5799,7 +5873,7 @@
         "set_number": "31172",
         "name": "Record Player with Flowers",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 366,
         "retail_price_us": 29.99,
         "rating": 4.1
@@ -5808,7 +5882,7 @@
         "set_number": "31174",
         "name": "Retro Telephone",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 383,
         "retail_price_us": 29.99,
         "rating": 3.9
@@ -5817,7 +5891,7 @@
         "set_number": "31175",
         "name": "Unicorn Castle",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 390,
         "retail_price_us": 44.99,
         "rating": 3.7
@@ -5826,7 +5900,7 @@
         "set_number": "31378",
         "name": "Space Exploration Telescope",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 278,
         "retail_price_us": 34.99,
         "rating": 4.0
@@ -5835,7 +5909,7 @@
         "set_number": "40468",
         "name": "Yellow Taxi",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 124,
         "retail_price_us": 9.99,
         "rating": 3.6
@@ -5844,7 +5918,7 @@
         "set_number": "40504",
         "name": "A Minifigure Tribute",
         "theme": "Promotional",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1041,
         "retail_price_us": 84.99,
         "rating": 4.5
@@ -5853,7 +5927,7 @@
         "set_number": "40516",
         "name": "Everyone Is Awesome",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 346,
         "retail_price_us": 34.99,
         "rating": 4.2
@@ -5862,7 +5936,7 @@
         "set_number": "40674",
         "name": "Stitch",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 152,
         "retail_price_us": 12.99,
         "rating": 4.0
@@ -5871,7 +5945,7 @@
         "set_number": "40708",
         "name": "Mini Disney Ariel's Castle",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 557,
         "retail_price_us": 39.99,
         "rating": 4.1
@@ -5880,7 +5954,7 @@
         "set_number": "40743",
         "name": "Christmas Table Decoration",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 433,
         "retail_price_us": 39.99,
         "rating": 3.9
@@ -5889,7 +5963,7 @@
         "set_number": "40749",
         "name": "Joy, Sadness & Anxiety",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 300,
         "retail_price_us": 24.99,
         "rating": 3.8
@@ -5898,7 +5972,7 @@
         "set_number": "40752",
         "name": "Carl, Russell & Kevin",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 308,
         "retail_price_us": 24.99,
         "rating": 3.9
@@ -5907,7 +5981,7 @@
         "set_number": "40779",
         "name": "Year of the Horse",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 133,
         "retail_price_us": null,
         "rating": 3.5
@@ -5916,16 +5990,16 @@
         "set_number": "40791",
         "name": "The Goblet of Fire Figures",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 671,
         "retail_price_us": 49.99,
-        "rating": 4.0
+        "rating": 4.1
       },
       {
         "set_number": "40795",
         "name": "Luke Skywalker (Rebel Pilot)",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 138,
         "retail_price_us": 12.99,
         "rating": 4.2
@@ -5934,7 +6008,7 @@
         "set_number": "40797",
         "name": "Eeyore",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 156,
         "retail_price_us": 12.99,
         "rating": 4.1
@@ -5943,7 +6017,7 @@
         "set_number": "40801",
         "name": "Mike, Dustin, Lucas and Will Figures",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 542,
         "retail_price_us": 39.99,
         "rating": 4.3
@@ -5952,7 +6026,7 @@
         "set_number": "40802",
         "name": "Luna Lovegood & Thestral Figures",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 292,
         "retail_price_us": 24.99,
         "rating": 4.1
@@ -5961,16 +6035,16 @@
         "set_number": "40804",
         "name": "Bumblebee Robot & Vehicle",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 253,
         "retail_price_us": 24.99,
-        "rating": 4.3
+        "rating": 4.2
       },
       {
         "set_number": "40805",
         "name": "Arcade Machine",
         "theme": "Miscellaneous",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 468,
         "retail_price_us": 39.99,
         "rating": 4.1
@@ -5979,7 +6053,7 @@
         "set_number": "40807",
         "name": "Birthday Numbers",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 281,
         "retail_price_us": 19.99,
         "rating": null
@@ -5988,7 +6062,7 @@
         "set_number": "40808",
         "name": "Easter Bunny and Chick Egg Hunt",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 140,
         "retail_price_us": 12.99,
         "rating": 3.5
@@ -5997,16 +6071,16 @@
         "set_number": "40812",
         "name": "Snowman Ornaments",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 168,
         "retail_price_us": 12.99,
-        "rating": 4.2
+        "rating": 4.1
       },
       {
         "set_number": "40814",
         "name": "Baby Elephant in the Sky",
         "theme": "Miscellaneous",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 402,
         "retail_price_us": 29.99,
         "rating": null
@@ -6015,7 +6089,7 @@
         "set_number": "40815",
         "name": "Birthday Party Cake",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 219,
         "retail_price_us": 14.99,
         "rating": 3.3
@@ -6024,7 +6098,7 @@
         "set_number": "40816",
         "name": "Decorative Easter Egg",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 386,
         "retail_price_us": 19.99,
         "rating": 3.5
@@ -6033,25 +6107,25 @@
         "set_number": "40817",
         "name": "Yellow Travel Suitcase",
         "theme": "Miscellaneous",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 184,
         "retail_price_us": 14.99,
-        "rating": 4.0
+        "rating": 3.8
       },
       {
         "set_number": "40822",
         "name": "Jack-O'-Lantern Pickup Truck",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 177,
         "retail_price_us": 14.99,
-        "rating": 3.6
+        "rating": 3.7
       },
       {
         "set_number": "40824",
         "name": "Sweetheart Tweety Bird",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 412,
         "retail_price_us": 34.99,
         "rating": 4.0
@@ -6060,16 +6134,16 @@
         "set_number": "40879",
         "name": "Eleven, Max, Demogorgon and Holly Figures",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 584,
         "retail_price_us": 39.99,
-        "rating": 4.2
+        "rating": 4.1
       },
       {
         "set_number": "40881",
         "name": "Supply Llama & Fishstick",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 300,
         "retail_price_us": 24.99,
         "rating": 4.1
@@ -6078,7 +6152,7 @@
         "set_number": "40884",
         "name": "Drift & Raven",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 280,
         "retail_price_us": 24.99,
         "rating": 4.5
@@ -6087,7 +6161,7 @@
         "set_number": "40885",
         "name": "Duck Family",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 262,
         "retail_price_us": null,
         "rating": 3.8
@@ -6096,7 +6170,7 @@
         "set_number": "40887",
         "name": "Ditto as Squirtle: Movie Night",
         "theme": "Pokemon",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 185,
         "retail_price_us": null,
         "rating": 3.9
@@ -6105,16 +6179,16 @@
         "set_number": "40889",
         "name": "Build, Paint and Play!",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 158,
         "retail_price_us": null,
-        "rating": 4.2
+        "rating": 4.1
       },
       {
         "set_number": "40892",
         "name": "Kanto Region Badge Collection",
         "theme": "Pokemon",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 312,
         "retail_price_us": null,
         "rating": 4.2
@@ -6123,7 +6197,7 @@
         "set_number": "40896",
         "name": "The X-Files: Scully's Lab",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 221,
         "retail_price_us": null,
         "rating": 4.5
@@ -6132,16 +6206,16 @@
         "set_number": "40897",
         "name": "Darth Vader's Lightsaber",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 174,
         "retail_price_us": null,
-        "rating": 3.9
+        "rating": 3.8
       },
       {
         "set_number": "40898",
         "name": "Venetian Water Taxi",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 322,
         "retail_price_us": null,
         "rating": 5.0
@@ -6150,7 +6224,7 @@
         "set_number": "40900",
         "name": "Scary Haunted Tree",
         "theme": "Creator",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 218,
         "retail_price_us": null,
         "rating": 3.5
@@ -6159,7 +6233,7 @@
         "set_number": "40902",
         "name": "Tribute to Leonardo da Vinci",
         "theme": "Promotional",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 251,
         "retail_price_us": null,
         "rating": 4.2
@@ -6168,7 +6242,7 @@
         "set_number": "40905",
         "name": "Birthday Cupcake",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 174,
         "retail_price_us": null,
         "rating": null
@@ -6177,7 +6251,7 @@
         "set_number": "40908",
         "name": "Restaurants of the World: Greece",
         "theme": "Promotional",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 254,
         "retail_price_us": null,
         "rating": 4.3
@@ -6186,16 +6260,16 @@
         "set_number": "40909",
         "name": "Restaurants of the World: Italy",
         "theme": "Promotional",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 317,
         "retail_price_us": null,
-        "rating": 4.6
+        "rating": 4.5
       },
       {
         "set_number": "40910",
         "name": "Beef Boss & Skye",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 288,
         "retail_price_us": null,
         "rating": 4.4
@@ -6204,16 +6278,16 @@
         "set_number": "40911",
         "name": "Mini Pokémon Centre",
         "theme": "Pokemon",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 233,
         "retail_price_us": null,
-        "rating": 4.2
+        "rating": 4.3
       },
       {
         "set_number": "40912",
         "name": "Sea Serpent",
         "theme": "Ideas",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 241,
         "retail_price_us": null,
         "rating": 4.1
@@ -6222,7 +6296,7 @@
         "set_number": "40913",
         "name": "Vintage Parade Car",
         "theme": "Icons",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 243,
         "retail_price_us": null,
         "rating": 3.9
@@ -6231,7 +6305,7 @@
         "set_number": "40915",
         "name": "Lion Dance",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 480,
         "retail_price_us": null,
         "rating": 3.9
@@ -6240,7 +6314,7 @@
         "set_number": "40916",
         "name": "Floral Picture Frame",
         "theme": "Botanicals",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 310,
         "retail_price_us": null,
         "rating": 3.8
@@ -6249,7 +6323,7 @@
         "set_number": "40924",
         "name": "Megatron Robot & Vehicle",
         "theme": "BrickHeadz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 224,
         "retail_price_us": 24.99,
         "rating": 4.3
@@ -6258,7 +6332,7 @@
         "set_number": "42154",
         "name": "2022 Ford GT",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1466,
         "retail_price_us": 119.99,
         "rating": 4.1
@@ -6267,7 +6341,7 @@
         "set_number": "42170",
         "name": "Kawasaki Ninja H2R",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 643,
         "retail_price_us": 84.99,
         "rating": 4.2
@@ -6276,7 +6350,7 @@
         "set_number": "42171",
         "name": "Mercedes-AMG F1 W14 E Performance",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1642,
         "retail_price_us": 219.99,
         "rating": 4.0
@@ -6285,7 +6359,7 @@
         "set_number": "42173",
         "name": "Koenigsegg Jesko Absolut Grey",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 801,
         "retail_price_us": 49.99,
         "rating": 4.0
@@ -6294,34 +6368,34 @@
         "set_number": "42175",
         "name": "Volvo FMX Truck & EC230 Electric Excavator",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2274,
         "retail_price_us": 199.99,
-        "rating": 4.2
+        "rating": 4.1
       },
       {
         "set_number": "42176",
         "name": "Porsche GT4 e-Performance",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 834,
         "retail_price_us": 169.99,
-        "rating": 3.9
+        "rating": 3.8
       },
       {
         "set_number": "42177",
         "name": "Mercedes-Benz G 500 PROFESSIONAL Line",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2891,
         "retail_price_us": 249.99,
-        "rating": 4.4
+        "rating": 4.3
       },
       {
         "set_number": "42179",
         "name": "Planet Earth and Moon in Orbit",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 526,
         "retail_price_us": 74.99,
         "rating": 4.2
@@ -6330,7 +6404,7 @@
         "set_number": "42197",
         "name": "Backhoe Loader",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 104,
         "retail_price_us": 9.99,
         "rating": 4.0
@@ -6339,7 +6413,7 @@
         "set_number": "42198",
         "name": "Bush Plane",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 333,
         "retail_price_us": 27.99,
         "rating": 4.4
@@ -6348,7 +6422,7 @@
         "set_number": "42199",
         "name": "Monster Jam DIGatron Pull-Back",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 218,
         "retail_price_us": 27.99,
         "rating": 3.6
@@ -6357,7 +6431,7 @@
         "set_number": "42200",
         "name": "Monster Jam ThunderROARus Pull-Back",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 232,
         "retail_price_us": 27.99,
         "rating": 3.8
@@ -6366,7 +6440,7 @@
         "set_number": "42201",
         "name": "Deep-Sea Research Submarine",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 413,
         "retail_price_us": 39.99,
         "rating": 3.9
@@ -6375,7 +6449,7 @@
         "set_number": "42202",
         "name": "Ducati Panigale V4 S",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1603,
         "retail_price_us": 199.99,
         "rating": 4.3
@@ -6384,16 +6458,16 @@
         "set_number": "42203",
         "name": "Tipping Dump Truck",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 462,
         "retail_price_us": 49.99,
-        "rating": 4.0
+        "rating": 3.9
       },
       {
         "set_number": "42204",
         "name": "Fast & Furious Toyota Supra MK4",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 810,
         "retail_price_us": 59.99,
         "rating": 3.8
@@ -6402,7 +6476,7 @@
         "set_number": "42205",
         "name": "Chevrolet Corvette Stingray",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 732,
         "retail_price_us": 59.99,
         "rating": 3.9
@@ -6411,7 +6485,7 @@
         "set_number": "42208",
         "name": "Aston Martin Valkyrie",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 707,
         "retail_price_us": 64.99,
         "rating": 3.9
@@ -6420,7 +6494,7 @@
         "set_number": "42209",
         "name": "Volvo L120 Electric Wheel Loader",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 973,
         "retail_price_us": 119.99,
         "rating": 4.2
@@ -6429,16 +6503,16 @@
         "set_number": "42215",
         "name": "Volvo EC500 Hybrid Excavator",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2359,
         "retail_price_us": 429.99,
-        "rating": 4.3
+        "rating": 4.4
       },
       {
         "set_number": "42217",
         "name": "Chevrolet Corvette Stingray",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 732,
         "retail_price_us": 59.99,
         "rating": 3.8
@@ -6447,7 +6521,7 @@
         "set_number": "42233",
         "name": "Mighty Machines  - Series 1 {Random pack}",
         "theme": "Technic",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": null,
         "retail_price_us": 4.99,
         "rating": null
@@ -6456,7 +6530,7 @@
         "set_number": "42644",
         "name": "Heartlake City Ice Cream Truck",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 92,
         "retail_price_us": 19.99,
         "rating": null
@@ -6465,25 +6539,25 @@
         "set_number": "42648",
         "name": "Panda Sanctuary",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 243,
         "retail_price_us": 29.99,
-        "rating": 2.7
+        "rating": 3.1
       },
       {
         "set_number": "42649",
         "name": "Heartlake City Candy Store",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 376,
         "retail_price_us": 29.99,
-        "rating": 3.7
+        "rating": 3.8
       },
       {
         "set_number": "42650",
         "name": "Pet Accessories Shop",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 375,
         "retail_price_us": 39.99,
         "rating": 4.4
@@ -6492,16 +6566,16 @@
         "set_number": "42659",
         "name": "Friendship Road-Trip Travel Car",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 220,
         "retail_price_us": 19.99,
-        "rating": 3.7
+        "rating": 3.8
       },
       {
         "set_number": "42661",
         "name": "Costume Party",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 261,
         "retail_price_us": 39.99,
         "rating": 3.4
@@ -6510,7 +6584,7 @@
         "set_number": "42663",
         "name": "Friendship Camper Van Adventure",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 778,
         "retail_price_us": 59.99,
         "rating": 4.1
@@ -6519,7 +6593,7 @@
         "set_number": "42664",
         "name": "Travel Boat Adventure",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 685,
         "retail_price_us": 74.99,
         "rating": 3.8
@@ -6528,7 +6602,7 @@
         "set_number": "42665",
         "name": "Puppy Playground",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 66,
         "retail_price_us": 9.99,
         "rating": 4.1
@@ -6537,16 +6611,16 @@
         "set_number": "42666",
         "name": "Cat Birthday Party",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 321,
         "retail_price_us": 29.99,
-        "rating": 4.0
+        "rating": 4.1
       },
       {
         "set_number": "42671",
         "name": "Plant Café & Flower Shop",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1138,
         "retail_price_us": 99.99,
         "rating": 4.4
@@ -6555,7 +6629,7 @@
         "set_number": "42673",
         "name": "Family Vacation Beach Resort",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1140,
         "retail_price_us": 129.99,
         "rating": null
@@ -6564,16 +6638,16 @@
         "set_number": "42674",
         "name": "Comic Book and Game Store",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1005,
         "retail_price_us": 99.99,
-        "rating": 4.9
+        "rating": 4.8
       },
       {
         "set_number": "42677",
         "name": "Dog Treats Bakery",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 278,
         "retail_price_us": 29.99,
         "rating": 3.8
@@ -6582,7 +6656,7 @@
         "set_number": "42678",
         "name": "Pet Accessories Van",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 237,
         "retail_price_us": 19.99,
         "rating": 3.5
@@ -6591,7 +6665,7 @@
         "set_number": "42679",
         "name": "Heartlake City Bunny Hotel",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 161,
         "retail_price_us": 19.99,
         "rating": null
@@ -6600,16 +6674,16 @@
         "set_number": "42680",
         "name": "Heartlake City Mini Supermarket",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 176,
         "retail_price_us": 19.99,
-        "rating": 3.9
+        "rating": 4.0
       },
       {
         "set_number": "42685",
         "name": "Heartlake City Fashion Show",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 410,
         "retail_price_us": 49.99,
         "rating": 4.6
@@ -6618,7 +6692,7 @@
         "set_number": "42686",
         "name": "Fun Indoor Playground",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 668,
         "retail_price_us": 59.99,
         "rating": null
@@ -6627,7 +6701,7 @@
         "set_number": "42689",
         "name": "Heartlake City Friends Club House",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 794,
         "retail_price_us": 89.99,
         "rating": null
@@ -6636,7 +6710,7 @@
         "set_number": "42692",
         "name": "Ice Cream & Balloon Stand",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 107,
         "retail_price_us": 9.99,
         "rating": 3.3
@@ -6645,7 +6719,7 @@
         "set_number": "42695",
         "name": "Horse & Baby Foal Trailer",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 279,
         "retail_price_us": 29.99,
         "rating": null
@@ -6654,16 +6728,16 @@
         "set_number": "42698",
         "name": "LEGO Friends Advent Calendar 2026",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 211,
         "retail_price_us": 34.99,
-        "rating": null
+        "rating": 3.2
       },
       {
         "set_number": "42699",
         "name": "Beach House with Seals",
         "theme": "Friends",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 400,
         "retail_price_us": 49.99,
         "rating": null
@@ -6672,7 +6746,7 @@
         "set_number": "43010",
         "name": "Nike Slam Dunk",
         "theme": "Nike",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 809,
         "retail_price_us": 69.99,
         "rating": 3.4
@@ -6681,16 +6755,16 @@
         "set_number": "43021",
         "name": "Nike Dunk Trickshot",
         "theme": "Nike",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 454,
         "retail_price_us": 39.99,
-        "rating": 3.9
+        "rating": 3.8
       },
       {
         "set_number": "43032",
         "name": "FIFA World Cup 2026 Official Emblem",
         "theme": "Editions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 298,
         "retail_price_us": 24.99,
         "rating": 4.4
@@ -6699,7 +6773,7 @@
         "set_number": "43033",
         "name": "2026 U.S. Soccer National Team Jersey",
         "theme": "Editions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 167,
         "retail_price_us": 24.99,
         "rating": 3.7
@@ -6708,16 +6782,16 @@
         "set_number": "43258",
         "name": "Kakamora Barge",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 572,
         "retail_price_us": 99.99,
-        "rating": 4.2
+        "rating": 3.9
       },
       {
         "set_number": "43260",
         "name": "Moana's Island Fun",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 175,
         "retail_price_us": 19.99,
         "rating": 3.6
@@ -6726,7 +6800,7 @@
         "set_number": "43262",
         "name": "Maleficent's and Cruella De Vil's Dresses",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 524,
         "retail_price_us": 69.99,
         "rating": 4.0
@@ -6735,16 +6809,16 @@
         "set_number": "43263",
         "name": "Beauty and the Beast Castle",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2916,
         "retail_price_us": 279.99,
-        "rating": 4.2
+        "rating": 4.1
       },
       {
         "set_number": "43264",
         "name": "Toy Story Celebration Train & RC Car",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 206,
         "retail_price_us": 39.99,
         "rating": 3.5
@@ -6753,7 +6827,7 @@
         "set_number": "43265",
         "name": "Arendelle Frozen Castle",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 177,
         "retail_price_us": 29.99,
         "rating": 3.8
@@ -6762,7 +6836,7 @@
         "set_number": "43267",
         "name": "Princess Castle & Royal Pets",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 787,
         "retail_price_us": 129.99,
         "rating": null
@@ -6771,16 +6845,16 @@
         "set_number": "43268",
         "name": "Lilo and Stitch Beach House",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 834,
         "retail_price_us": 89.99,
-        "rating": 4.1
+        "rating": 4.2
       },
       {
         "set_number": "43270",
         "name": "Moana's Adventure Canoe",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 529,
         "retail_price_us": 59.99,
         "rating": null
@@ -6789,7 +6863,7 @@
         "set_number": "43272",
         "name": "Heihei",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 566,
         "retail_price_us": 39.99,
         "rating": 4.0
@@ -6798,7 +6872,7 @@
         "set_number": "43277",
         "name": "Cruella De Vil's Car",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 378,
         "retail_price_us": 49.99,
         "rating": 4.0
@@ -6807,7 +6881,7 @@
         "set_number": "43278",
         "name": "Mini Arendelle Castle & Elsa's Ice Palace",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 306,
         "retail_price_us": 49.99,
         "rating": null
@@ -6816,7 +6890,7 @@
         "set_number": "43284",
         "name": "Mini Anna & Elsa",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 65,
         "retail_price_us": 9.99,
         "rating": null
@@ -6825,7 +6899,7 @@
         "set_number": "43285",
         "name": "Ariel's Magical Mini Palace",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 179,
         "retail_price_us": 19.99,
         "rating": null
@@ -6834,7 +6908,7 @@
         "set_number": "43291",
         "name": "Mini Belle & Tiana with Castle",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 358,
         "retail_price_us": 39.99,
         "rating": null
@@ -6843,7 +6917,7 @@
         "set_number": "43298",
         "name": "LEGO Disney Advent Calendar 2026",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 290,
         "retail_price_us": 44.99,
         "rating": null
@@ -6852,7 +6926,7 @@
         "set_number": "43303",
         "name": "Mini Jasmine & Rapunzel",
         "theme": "Disney",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 59,
         "retail_price_us": 9.99,
         "rating": 4.0
@@ -6861,7 +6935,7 @@
         "set_number": "45832",
         "name": "FIRST LEGO League Challenge 2026",
         "theme": "Education",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": null,
         "retail_price_us": null,
         "rating": null
@@ -6870,7 +6944,7 @@
         "set_number": "45834",
         "name": "FIRST LEGO League Future Edition Key Stage 2-3 (KS2-3): Ages 7-14 (Years 3-9)",
         "theme": "Education",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": null,
         "retail_price_us": null,
         "rating": null
@@ -6879,7 +6953,7 @@
         "set_number": "60312",
         "name": "Police Car",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 94,
         "retail_price_us": 9.99,
         "rating": 3.8
@@ -6888,7 +6962,7 @@
         "set_number": "60316",
         "name": "Police Station",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 668,
         "retail_price_us": 69.99,
         "rating": 4.0
@@ -6897,7 +6971,7 @@
         "set_number": "60337",
         "name": "Express Passenger Train",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 764,
         "retail_price_us": 189.99,
         "rating": 4.1
@@ -6906,7 +6980,7 @@
         "set_number": "60400",
         "name": "Go-Karts and Race Drivers",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 99,
         "retail_price_us": 9.99,
         "rating": 3.7
@@ -6915,7 +6989,7 @@
         "set_number": "60402",
         "name": "Monster Truck",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 148,
         "retail_price_us": 15.99,
         "rating": 4.0
@@ -6924,7 +6998,7 @@
         "set_number": "60404",
         "name": "Burger Truck",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 194,
         "retail_price_us": 19.99,
         "rating": 4.0
@@ -6933,7 +7007,7 @@
         "set_number": "60407",
         "name": "Double-Decker Sightseeing Bus",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 384,
         "retail_price_us": 29.99,
         "rating": 4.1
@@ -6942,7 +7016,7 @@
         "set_number": "60419",
         "name": "Police Prison Island",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 980,
         "retail_price_us": 99.99,
         "rating": 4.2
@@ -6951,7 +7025,7 @@
         "set_number": "60423",
         "name": "Downtown Streetcar",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 811,
         "retail_price_us": 89.99,
         "rating": 4.0
@@ -6960,7 +7034,7 @@
         "set_number": "60430",
         "name": "Interstellar Spaceship",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 240,
         "retail_price_us": 19.99,
         "rating": 4.4
@@ -6969,7 +7043,7 @@
         "set_number": "60445",
         "name": "F1 Truck with RB20 & AMR24 F1 Cars",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1086,
         "retail_price_us": 99.99,
         "rating": 3.7
@@ -6978,7 +7052,7 @@
         "set_number": "60447",
         "name": "Off-Road Mountain Truck",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 221,
         "retail_price_us": 19.99,
         "rating": 4.0
@@ -6987,7 +7061,7 @@
         "set_number": "60457",
         "name": "Custom Police Garage",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 489,
         "retail_price_us": 54.99,
         "rating": 4.4
@@ -6996,7 +7070,7 @@
         "set_number": "60463",
         "name": "Fire Truck",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 82,
         "retail_price_us": 19.99,
         "rating": 3.6
@@ -7005,7 +7079,7 @@
         "set_number": "60464",
         "name": "F1 Williams Racing & Haas F1 Race Cars",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 92,
         "retail_price_us": 19.99,
         "rating": 3.6
@@ -7014,7 +7088,7 @@
         "set_number": "60465",
         "name": "Air Ambulance",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 403,
         "retail_price_us": 54.99,
         "rating": 4.2
@@ -7023,7 +7097,7 @@
         "set_number": "60466",
         "name": "Bulldozer",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 682,
         "retail_price_us": 64.99,
         "rating": 4.2
@@ -7032,16 +7106,16 @@
         "set_number": "60469",
         "name": "Central Train Station",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 752,
         "retail_price_us": 99.99,
-        "rating": 3.7
+        "rating": 3.6
       },
       {
         "set_number": "60470",
         "name": "Explorer Train",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1517,
         "retail_price_us": 209.99,
         "rating": 4.2
@@ -7050,7 +7124,7 @@
         "set_number": "60471",
         "name": "Arctic Truck",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1057,
         "retail_price_us": 119.99,
         "rating": 4.3
@@ -7059,16 +7133,16 @@
         "set_number": "60482",
         "name": "Fire Engine",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 67,
         "retail_price_us": 9.99,
-        "rating": 4.1
+        "rating": 4.2
       },
       {
         "set_number": "60484",
         "name": "Gaming Car",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 64,
         "retail_price_us": 9.99,
         "rating": 4.2
@@ -7077,7 +7151,7 @@
         "set_number": "60489",
         "name": "Jet vs. Car",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 259,
         "retail_price_us": 29.99,
         "rating": 3.8
@@ -7086,7 +7160,7 @@
         "set_number": "60490",
         "name": "Snowplough",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 263,
         "retail_price_us": 27.99,
         "rating": 4.2
@@ -7095,7 +7169,7 @@
         "set_number": "60491",
         "name": "Motorcycle Transporter",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 88,
         "retail_price_us": 19.99,
         "rating": 3.4
@@ -7104,16 +7178,16 @@
         "set_number": "60493",
         "name": "F1 Display Truck with Audi F1 Race Car",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 508,
         "retail_price_us": 44.99,
-        "rating": 4.1
+        "rating": 4.2
       },
       {
         "set_number": "60495",
         "name": "Recycling Truck",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 434,
         "retail_price_us": 39.99,
         "rating": 4.4
@@ -7122,7 +7196,7 @@
         "set_number": "60510",
         "name": "LEGO City Advent Calendar 2026",
         "theme": "City",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 252,
         "retail_price_us": 34.99,
         "rating": 4.4
@@ -7131,7 +7205,7 @@
         "set_number": "66818",
         "name": "Lionel Messi – Collector's Set",
         "theme": "Editions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": null,
         "retail_price_us": null,
         "rating": null
@@ -7140,7 +7214,7 @@
         "set_number": "66821",
         "name": "Star Wars: Trooper & Droid Battle Pack",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 592,
         "retail_price_us": null,
         "rating": null
@@ -7149,7 +7223,7 @@
         "set_number": "66822",
         "name": "Haunted Halloween Set",
         "theme": "Seasonal",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 947,
         "retail_price_us": null,
         "rating": null
@@ -7158,7 +7232,7 @@
         "set_number": "66823",
         "name": "Cristiano Ronaldo - CR7 Collectors Set",
         "theme": "Editions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1344,
         "retail_price_us": 109.98,
         "rating": null
@@ -7167,7 +7241,7 @@
         "set_number": "66833",
         "name": "Adventure Worlds Gift Set",
         "theme": "Minecraft",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 392,
         "retail_price_us": null,
         "rating": null
@@ -7176,7 +7250,7 @@
         "set_number": "71440",
         "name": "Adventures with Interactive LEGO Luigi",
         "theme": "Super Mario",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 210,
         "retail_price_us": 49.99,
         "rating": null
@@ -7185,7 +7259,7 @@
         "set_number": "71441",
         "name": "Adventures with Interactive LEGO Peach",
         "theme": "Super Mario",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 208,
         "retail_price_us": 49.99,
         "rating": 3.9
@@ -7194,7 +7268,7 @@
         "set_number": "71492",
         "name": "Mateo's Fire Chameleon",
         "theme": "Dreamzzz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 443,
         "retail_price_us": 54.99,
         "rating": 4.3
@@ -7203,7 +7277,7 @@
         "set_number": "71500",
         "name": "Nightmare Shark Submarine",
         "theme": "Dreamzzz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1413,
         "retail_price_us": 149.99,
         "rating": 4.2
@@ -7212,43 +7286,43 @@
         "set_number": "71508",
         "name": "Fox Guardian Mech",
         "theme": "Dreamzzz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 883,
         "retail_price_us": 79.99,
-        "rating": 4.1
+        "rating": 4.0
       },
       {
         "set_number": "71512",
         "name": "Crocodile Submarine",
         "theme": "Dreamzzz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1107,
         "retail_price_us": 69.99,
-        "rating": 4.6
+        "rating": 4.5
       },
       {
         "set_number": "71513",
         "name": "Nightmare Scorpion Digger",
         "theme": "Dreamzzz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 505,
         "retail_price_us": 49.99,
-        "rating": 4.1
+        "rating": 4.0
       },
       {
         "set_number": "71514",
         "name": "Dino Jet",
         "theme": "Dreamzzz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1007,
         "retail_price_us": 99.99,
-        "rating": 4.3
+        "rating": 4.4
       },
       {
         "set_number": "71515",
         "name": "Tiger Shark Tank",
         "theme": "Dreamzzz",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1548,
         "retail_price_us": 139.99,
         "rating": 4.5
@@ -7257,7 +7331,7 @@
         "set_number": "71780",
         "name": "Kai's Ninja Race Car EVO",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 94,
         "retail_price_us": 9.99,
         "rating": 3.5
@@ -7266,7 +7340,7 @@
         "set_number": "71808",
         "name": "Kai's Elemental Fire Mech",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 322,
         "retail_price_us": 29.99,
         "rating": 3.9
@@ -7275,7 +7349,7 @@
         "set_number": "71814",
         "name": "Tournament Temple City",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 3489,
         "retail_price_us": 249.99,
         "rating": 4.5
@@ -7284,7 +7358,7 @@
         "set_number": "71826",
         "name": "Dragon Spinjitzu Battle Pack",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 186,
         "retail_price_us": 19.99,
         "rating": 3.6
@@ -7293,7 +7367,7 @@
         "set_number": "71827",
         "name": "Zane's Battle Suit Mech",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 92,
         "retail_price_us": 9.99,
         "rating": 3.6
@@ -7302,7 +7376,7 @@
         "set_number": "71829",
         "name": "Lloyd's Green Forest Dragon",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 128,
         "retail_price_us": 19.99,
         "rating": 3.6
@@ -7311,7 +7385,7 @@
         "set_number": "71830",
         "name": "Kai's Mech Storm Rider",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 333,
         "retail_price_us": 49.99,
         "rating": 3.5
@@ -7320,7 +7394,7 @@
         "set_number": "71831",
         "name": "Ninja Spinjitzu Temple",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 158,
         "retail_price_us": 39.99,
         "rating": 3.6
@@ -7329,7 +7403,7 @@
         "set_number": "71834",
         "name": "Zane's Ultra Combiner Mech",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1187,
         "retail_price_us": 99.99,
         "rating": 4.2
@@ -7338,7 +7412,7 @@
         "set_number": "71836",
         "name": "Arc Dragon of Focus",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 869,
         "retail_price_us": 99.99,
         "rating": 3.9
@@ -7347,7 +7421,7 @@
         "set_number": "71838",
         "name": "Kai's Motorcycle Speed Race",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 79,
         "retail_price_us": 9.99,
         "rating": 3.8
@@ -7356,7 +7430,7 @@
         "set_number": "71839",
         "name": "Arin's Spinjitzu Battle Mech",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 213,
         "retail_price_us": 22.99,
         "rating": 3.8
@@ -7365,16 +7439,16 @@
         "set_number": "71840",
         "name": "Rogue vs. Drix Race Car Duel",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 111,
         "retail_price_us": 22.99,
-        "rating": 3.0
+        "rating": 2.9
       },
       {
         "set_number": "71846",
         "name": "The Fire Knight Mech",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 996,
         "retail_price_us": 119.99,
         "rating": 4.6
@@ -7383,7 +7457,7 @@
         "set_number": "71847",
         "name": "The Guardian Dragon",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1650,
         "retail_price_us": 149.99,
         "rating": 4.6
@@ -7392,34 +7466,34 @@
         "set_number": "71849",
         "name": "Nya vs. Mutation Monster Spinner",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 49,
         "retail_price_us": 9.99,
-        "rating": 3.6
+        "rating": 3.5
       },
       {
         "set_number": "71850",
         "name": "Lloyd vs. Earth Monster Spinner",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 52,
         "retail_price_us": 9.99,
-        "rating": 3.6
+        "rating": 3.5
       },
       {
         "set_number": "71854",
         "name": "Cole's Mission Mech",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 364,
         "retail_price_us": 34.99,
-        "rating": 3.7
+        "rating": 3.6
       },
       {
         "set_number": "71856",
         "name": "Jay's Transforming Car",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 387,
         "retail_price_us": 54.99,
         "rating": 4.0
@@ -7428,7 +7502,7 @@
         "set_number": "71857",
         "name": "Ninja Vehicle Tree House Battle",
         "theme": "Ninjago",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 642,
         "retail_price_us": 79.99,
         "rating": 3.5
@@ -7437,7 +7511,7 @@
         "set_number": "72043",
         "name": "Interactive LEGO Mario & Standard Kart",
         "theme": "Super Mario",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 278,
         "retail_price_us": 54.99,
         "rating": 4.3
@@ -7446,7 +7520,7 @@
         "set_number": "72045",
         "name": "Shy Guy & P-Wing",
         "theme": "Super Mario",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 249,
         "retail_price_us": 19.99,
         "rating": 3.8
@@ -7455,7 +7529,7 @@
         "set_number": "75192",
         "name": "Millennium Falcon",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 7541,
         "retail_price_us": 849.99,
         "rating": 4.4
@@ -7464,7 +7538,7 @@
         "set_number": "75328",
         "name": "The Mandalorian Helmet",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 584,
         "retail_price_us": 69.99,
         "rating": 4.1
@@ -7473,7 +7547,7 @@
         "set_number": "75367",
         "name": "Venator-class Republic Attack Cruiser",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 5374,
         "retail_price_us": 649.99,
         "rating": 4.4
@@ -7482,7 +7556,7 @@
         "set_number": "75372",
         "name": "Clone Trooper & Battle Droid Battle Pack",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 215,
         "retail_price_us": 29.99,
         "rating": 4.1
@@ -7491,16 +7565,16 @@
         "set_number": "75382",
         "name": "TIE Interceptor",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1931,
         "retail_price_us": 229.99,
-        "rating": 4.1
+        "rating": 4.2
       },
       {
         "set_number": "75389",
         "name": "The Dark Falcon",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1579,
         "retail_price_us": 179.99,
         "rating": 4.2
@@ -7509,7 +7583,7 @@
         "set_number": "75397",
         "name": "Jabba's Sail Barge",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 3942,
         "retail_price_us": 499.99,
         "rating": 4.4
@@ -7518,7 +7592,7 @@
         "set_number": "75399",
         "name": "Rebel U-wing Starfighter",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 594,
         "retail_price_us": 69.99,
         "rating": 4.0
@@ -7527,7 +7601,7 @@
         "set_number": "75400",
         "name": "Plo Koon's Jedi Starfighter Microfighter",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 89,
         "retail_price_us": 14.99,
         "rating": 3.9
@@ -7536,7 +7610,7 @@
         "set_number": "75406",
         "name": "Kylo Ren's Command Shuttle",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 386,
         "retail_price_us": 69.99,
         "rating": 3.7
@@ -7545,16 +7619,16 @@
         "set_number": "75410",
         "name": "Mando and Grogu's N-1 Starfighter",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 92,
         "retail_price_us": 29.99,
-        "rating": 3.1
+        "rating": 3.2
       },
       {
         "set_number": "75412",
         "name": "Death Trooper & Night Trooper Battle Pack",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 119,
         "retail_price_us": 22.99,
         "rating": 3.4
@@ -7563,7 +7637,7 @@
         "set_number": "75413",
         "name": "Republic Juggernaut",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 813,
         "retail_price_us": 159.99,
         "rating": 3.1
@@ -7572,7 +7646,7 @@
         "set_number": "75414",
         "name": "The Force Burner Snowspeeder",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 349,
         "retail_price_us": 54.99,
         "rating": 4.0
@@ -7581,7 +7655,7 @@
         "set_number": "75415",
         "name": "Kylo Ren Helmet",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 529,
         "retail_price_us": 69.99,
         "rating": 3.9
@@ -7590,7 +7664,7 @@
         "set_number": "75428",
         "name": "Battle Droid with STAP",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1088,
         "retail_price_us": 139.99,
         "rating": 4.1
@@ -7599,7 +7673,7 @@
         "set_number": "75429",
         "name": "AT-AT Driver Helmet",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 730,
         "retail_price_us": 69.99,
         "rating": 4.2
@@ -7608,7 +7682,7 @@
         "set_number": "75430",
         "name": "Wicket the Ewok",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1010,
         "retail_price_us": 129.99,
         "rating": 4.2
@@ -7617,7 +7691,7 @@
         "set_number": "75435",
         "name": "Battle of Felucia Separatist MTT",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 976,
         "retail_price_us": 159.99,
         "rating": 3.9
@@ -7626,7 +7700,7 @@
         "set_number": "75456",
         "name": "LEGO Star Wars Advent Calendar 2026",
         "theme": "Star Wars",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 293,
         "retail_price_us": 44.99,
         "rating": 3.6
@@ -7635,7 +7709,7 @@
         "set_number": "75636",
         "name": "Windmill Village Hut",
         "theme": "One Piece",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 299,
         "retail_price_us": 29.99,
         "rating": 4.1
@@ -7644,7 +7718,7 @@
         "set_number": "75637",
         "name": "Buggy the Clown's Circus Tent",
         "theme": "One Piece",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 573,
         "retail_price_us": 54.99,
         "rating": 3.7
@@ -7653,7 +7727,7 @@
         "set_number": "75684",
         "name": "Welcome to Emerald City",
         "theme": "Wicked",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 945,
         "retail_price_us": 99.99,
         "rating": 4.5
@@ -7662,7 +7736,7 @@
         "set_number": "75685",
         "name": "Emerald City Wall Art",
         "theme": "Wicked",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1518,
         "retail_price_us": 159.99,
         "rating": 4.4
@@ -7671,7 +7745,7 @@
         "set_number": "76294",
         "name": "X-Men: The X-Mansion",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 3093,
         "retail_price_us": 329.99,
         "rating": 4.2
@@ -7680,7 +7754,7 @@
         "set_number": "76300",
         "name": "Arkham Asylum",
         "theme": "DC Comics Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2953,
         "retail_price_us": 299.99,
         "rating": 4.4
@@ -7689,7 +7763,7 @@
         "set_number": "76303",
         "name": "Batman Tumbler vs. Two-Face & The Joker",
         "theme": "DC Comics Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 429,
         "retail_price_us": 59.99,
         "rating": 3.9
@@ -7698,7 +7772,7 @@
         "set_number": "76304",
         "name": "Batman Forever Batmobile",
         "theme": "DC Comics Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 909,
         "retail_price_us": 99.99,
         "rating": 4.1
@@ -7707,7 +7781,7 @@
         "set_number": "76307",
         "name": "Iron Man Mech vs. Ultron",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 101,
         "retail_price_us": 14.99,
         "rating": 3.5
@@ -7716,7 +7790,7 @@
         "set_number": "76308",
         "name": "Spider-Man Mech vs. Anti-Venom",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 107,
         "retail_price_us": 14.99,
         "rating": 3.3
@@ -7725,7 +7799,7 @@
         "set_number": "76309",
         "name": "Spider-Man vs. Venom Muscle Car",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 254,
         "retail_price_us": 29.99,
         "rating": 3.5
@@ -7734,7 +7808,7 @@
         "set_number": "76313",
         "name": "MARVEL Logo",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 931,
         "retail_price_us": 99.99,
         "rating": 4.1
@@ -7743,7 +7817,7 @@
         "set_number": "76315",
         "name": "Iron Man's Laboratory: Hall of Armor",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 384,
         "retail_price_us": 54.99,
         "rating": 3.2
@@ -7752,7 +7826,7 @@
         "set_number": "76316",
         "name": "Fantastic Four vs. Galactus Construction Figure",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 427,
         "retail_price_us": 59.99,
         "rating": 4.0
@@ -7761,7 +7835,7 @@
         "set_number": "76317",
         "name": "Peter Parker's Apartment",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 394,
         "retail_price_us": 54.99,
         "rating": 3.9
@@ -7770,16 +7844,16 @@
         "set_number": "76319",
         "name": "Captain America vs. Thanos",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 107,
         "retail_price_us": 39.99,
-        "rating": null
+        "rating": 3.8
       },
       {
         "set_number": "76320",
         "name": "Iron Man & War Machine vs. Hammer Drones",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 204,
         "retail_price_us": 22.99,
         "rating": 3.6
@@ -7788,7 +7862,7 @@
         "set_number": "76321",
         "name": "Spider-Man vs. Doc Ock Subway Train Scene",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 393,
         "retail_price_us": 54.99,
         "rating": 4.1
@@ -7797,7 +7871,7 @@
         "set_number": "76322",
         "name": "Avengers: Endgame Thor vs. Chitauri",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 373,
         "retail_price_us": 54.99,
         "rating": 3.5
@@ -7806,16 +7880,16 @@
         "set_number": "76323",
         "name": "Avengers: Endgame Final Battle",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 621,
         "retail_price_us": 99.99,
-        "rating": 3.4
+        "rating": 3.3
       },
       {
         "set_number": "76324",
         "name": "Spider-Man vs. Oscorp",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 808,
         "retail_price_us": 139.99,
         "rating": 4.0
@@ -7824,7 +7898,7 @@
         "set_number": "76325",
         "name": "Avengers: Age of Ultron Quinjet",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1131,
         "retail_price_us": 129.99,
         "rating": 4.4
@@ -7833,16 +7907,16 @@
         "set_number": "76326",
         "name": "Iron Spider-Man Bust",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 379,
         "retail_price_us": 59.99,
-        "rating": 4.3
+        "rating": 4.2
       },
       {
         "set_number": "76327",
         "name": "Iron Man MK4 Bust",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 436,
         "retail_price_us": 59.99,
         "rating": 3.9
@@ -7851,7 +7925,7 @@
         "set_number": "76329",
         "name": "Miles Morales' Mask",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 487,
         "retail_price_us": 69.99,
         "rating": 4.1
@@ -7860,16 +7934,16 @@
         "set_number": "76340",
         "name": "LEGO Marvel Advent Calendar 2026",
         "theme": "Marvel Super Heroes",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 317,
         "retail_price_us": 44.99,
-        "rating": 3.0
+        "rating": 3.1
       },
       {
         "set_number": "76437",
         "name": "The Burrow - Collectors' Edition",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2405,
         "retail_price_us": 259.99,
         "rating": 4.3
@@ -7878,25 +7952,25 @@
         "set_number": "76442",
         "name": "Hogwarts Castle: Charms Class",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 204,
         "retail_price_us": 19.99,
-        "rating": 3.7
+        "rating": 3.6
       },
       {
         "set_number": "76445",
         "name": "Hogwarts Castle: Herbology Class",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 390,
         "retail_price_us": 49.99,
-        "rating": 3.9
+        "rating": 3.8
       },
       {
         "set_number": "76447",
         "name": "Hogwarts Castle: Flying Lessons",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 651,
         "retail_price_us": 79.99,
         "rating": 3.8
@@ -7905,7 +7979,7 @@
         "set_number": "76449",
         "name": "Chomping Monster Book of Monsters",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 518,
         "retail_price_us": 59.99,
         "rating": 4.2
@@ -7914,16 +7988,16 @@
         "set_number": "76450",
         "name": "Book Nook: Hogwarts Express",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 832,
         "retail_price_us": 99.99,
-        "rating": 4.2
+        "rating": 4.1
       },
       {
         "set_number": "76451",
         "name": "Privet Drive: Aunt Marge's Visit",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 639,
         "retail_price_us": 89.99,
         "rating": 4.1
@@ -7932,25 +8006,25 @@
         "set_number": "76452",
         "name": "Quality Quidditch Supplies & Ice Cream Parlour",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 795,
         "retail_price_us": 99.99,
-        "rating": 4.0
+        "rating": 4.1
       },
       {
         "set_number": "76458",
         "name": "Thestral Family",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 548,
         "retail_price_us": 69.99,
-        "rating": 3.8
+        "rating": 3.7
       },
       {
         "set_number": "76467",
         "name": "Luna Lovegood's House",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 764,
         "retail_price_us": 89.99,
         "rating": 4.1
@@ -7959,16 +8033,16 @@
         "set_number": "76470",
         "name": "Enchanted Flying Ford Anglia",
         "theme": "Harry Potter",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 868,
         "retail_price_us": 79.99,
-        "rating": 3.7
+        "rating": 3.6
       },
       {
         "set_number": "76784",
         "name": "Black Dahlia Flower",
         "theme": "Wednesday",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 358,
         "retail_price_us": 27.99,
         "rating": 4.3
@@ -7977,16 +8051,16 @@
         "set_number": "76786",
         "name": "Morticia's Cottage",
         "theme": "Wednesday",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1002,
         "retail_price_us": 109.99,
-        "rating": 3.9
+        "rating": 3.8
       },
       {
         "set_number": "76924",
         "name": "Mercedes-AMG G 63 & Mercedes-AMG SL 63",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 808,
         "retail_price_us": 44.99,
         "rating": 4.2
@@ -7995,7 +8069,7 @@
         "set_number": "76969",
         "name": "Dinosaur Fossils: Triceratops Skull",
         "theme": "Jurassic World",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 468,
         "retail_price_us": 44.99,
         "rating": 3.9
@@ -8004,7 +8078,7 @@
         "set_number": "76972",
         "name": "Raptor Off-Road Escape",
         "theme": "Jurassic World",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 285,
         "retail_price_us": 39.99,
         "rating": 3.9
@@ -8013,7 +8087,7 @@
         "set_number": "76974",
         "name": "Brick-Built Mosasaurus Boat Mission",
         "theme": "Jurassic World",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 858,
         "retail_price_us": 59.99,
         "rating": 4.2
@@ -8022,16 +8096,16 @@
         "set_number": "77001",
         "name": "Sonic's Campfire Clash",
         "theme": "Sonic the Hedgehog",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 177,
         "retail_price_us": 19.99,
-        "rating": 3.5
+        "rating": 3.4
       },
       {
         "set_number": "77002",
         "name": "Cyclone vs. Metal Sonic",
         "theme": "Sonic the Hedgehog",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 290,
         "retail_price_us": 29.99,
         "rating": 4.0
@@ -8040,34 +8114,34 @@
         "set_number": "77005",
         "name": "Knuckles vs. Dr. Eggman Egg Crusher Mech",
         "theme": "Sonic the Hedgehog",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 350,
         "retail_price_us": 44.99,
-        "rating": 3.8
+        "rating": 3.7
       },
       {
         "set_number": "77006",
         "name": "Team Sonic Command Truck",
         "theme": "Sonic the Hedgehog",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 747,
         "retail_price_us": 69.99,
-        "rating": 4.0
+        "rating": 3.8
       },
       {
         "set_number": "77053",
         "name": "Stargazing with Celeste",
         "theme": "Animal Crossing",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 78,
         "retail_price_us": 9.99,
-        "rating": 4.1
+        "rating": 4.0
       },
       {
         "set_number": "77056",
         "name": "Blathers's Museum Collection",
         "theme": "Animal Crossing",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 543,
         "retail_price_us": 79.99,
         "rating": 3.8
@@ -8076,52 +8150,52 @@
         "set_number": "77058",
         "name": "Goldie's Cosy House",
         "theme": "Animal Crossing",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 149,
         "retail_price_us": 22.99,
-        "rating": 4.0
+        "rating": 3.9
       },
       {
         "set_number": "77075",
         "name": "Peely & Sparkplug's Camp",
         "theme": "Fortnite",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 250,
         "retail_price_us": 22.99,
-        "rating": 3.7
+        "rating": 3.6
       },
       {
         "set_number": "77076",
         "name": "Durrr Burger Restaurant",
         "theme": "Fortnite",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 546,
         "retail_price_us": 64.99,
-        "rating": 3.8
+        "rating": 3.7
       },
       {
         "set_number": "77077",
         "name": "Klombo",
         "theme": "Fortnite",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 1084,
         "retail_price_us": 109.99,
-        "rating": 4.4
+        "rating": 4.3
       },
       {
         "set_number": "77078",
         "name": "Mecha Team Leader",
         "theme": "Fortnite",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 2503,
         "retail_price_us": 249.99,
-        "rating": 4.5
+        "rating": 4.4
       },
       {
         "set_number": "77117",
         "name": "Sonic: Speedster Lightning",
         "theme": "Sonic the Hedgehog",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 126,
         "retail_price_us": 9.99,
         "rating": 4.3
@@ -8130,7 +8204,7 @@
         "set_number": "77118",
         "name": "Silver's Car vs. Knuckles' Monster Truck",
         "theme": "Sonic the Hedgehog",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 378,
         "retail_price_us": 39.99,
         "rating": 4.2
@@ -8139,7 +8213,7 @@
         "set_number": "77242",
         "name": "Ferrari SF-24",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 275,
         "retail_price_us": 26.99,
         "rating": 4.1
@@ -8148,7 +8222,7 @@
         "set_number": "77243",
         "name": "Oracle Red Bull Racing RB20",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 251,
         "retail_price_us": 26.99,
         "rating": 4.1
@@ -8157,7 +8231,7 @@
         "set_number": "77244",
         "name": "Mercedes-AMG PETRONAS F1 Team W15 E Performance",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 267,
         "retail_price_us": 26.99,
         "rating": 3.9
@@ -8166,25 +8240,25 @@
         "set_number": "77245",
         "name": "Aston Martin Aramco F1 AMR24",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 269,
         "retail_price_us": 26.99,
-        "rating": 4.0
+        "rating": 4.1
       },
       {
         "set_number": "77246",
         "name": "Visa Cash App VCARB 01",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 248,
         "retail_price_us": 26.99,
-        "rating": 4.1
+        "rating": 4.0
       },
       {
         "set_number": "77248",
         "name": "BWT Alpine F1 Team A524",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 258,
         "retail_price_us": 26.99,
         "rating": 4.0
@@ -8193,7 +8267,7 @@
         "set_number": "77249",
         "name": "Williams Racing FW46",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 263,
         "retail_price_us": 26.99,
         "rating": 4.1
@@ -8202,7 +8276,7 @@
         "set_number": "77250",
         "name": "MoneyGram Haas F1 Team VF-24",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 242,
         "retail_price_us": 26.99,
         "rating": 4.1
@@ -8211,7 +8285,7 @@
         "set_number": "77251",
         "name": "McLaren F1 Team MCL38",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 269,
         "retail_price_us": 26.99,
         "rating": 3.9
@@ -8220,7 +8294,7 @@
         "set_number": "77259",
         "name": "Audi Revolut F1 Team R26 Race Car",
         "theme": "Speed Champions",
-        "exit_date": "2026-12-31",
+        "exit_date": "December 2026",
         "pieces": 215,
         "retail_price_us": 27.99,
         "rating": 3.8
